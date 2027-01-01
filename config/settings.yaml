@@ -1,0 +1,43 @@
+# Fixed experiment settings. Nothing in this file changes between rounds: everything the
+# creator learns lives in outputs/<run>/creator_state.json.
+seed: 20270103
+
+llm:
+  provider: gemini            # gemini | openai_compatible | offline (no LLM, heuristic stand-in)
+  creator_model: gemini-3.8-flash
+  player_model: gemini-3.5-flash-lite
+  creator_thinking: low       # Gemini only. 3.8 Flash accepts low/medium/high
+  player_thinking: minimal    # Gemini only. 3.5 Flash-Lite accepts minimal/low/medium/high
+  temperature: null           # null = provider default
+  base_url: http://127.0.0.1:8089/v1   # openai_compatible only
+  requests_per_minute: 8      # client-side throttle, per process
+  timeout_seconds: 180
+  max_retries: 5
+  cache_dir: .cache/llm       # identical request -> stored response, so re-runs cost nothing
+
+news:
+  provider: guardian          # guardian | rss | fixture (made-up articles, tests only)
+  per_category: 8             # sports, entertainment, current_affairs
+  other: 6
+  max_chars: 2500             # article text both agents may see
+  min_chars: 500
+  cache_dir: data/raw
+  rss_feeds:
+    sports: [https://feeds.bbci.co.uk/sport/rss.xml]
+    entertainment: [https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml]
+    current_affairs:
+      - https://feeds.bbci.co.uk/news/politics/rss.xml
+      - https://feeds.bbci.co.uk/news/business/rss.xml
+      - https://feeds.bbci.co.uk/news/technology/rss.xml
+    other: [https://feeds.bbci.co.uk/news/rss.xml]
+
+creator:
+  articles_per_call: 6
+  candidates_per_article: 4
+  layouts: 1200               # valid layouts sampled per puzzle
+  refine_steps: 400           # remove-and-refill steps on the best layouts
+  max_words_per_article: 1
+  review_attempts: 3          # clue reviewer may send the puzzle back this many times
+
+player:
+  guesses_per_turn: 3         # answers written in before the persona looks at the grid again
