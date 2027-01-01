@@ -25,10 +25,11 @@ For every article in INPUT_JSON, propose entries: single-word answers with clues
 Answer rules:
 - One word, 3 to 9 letters, A-Z only, copied exactly as it appears in the article (title or text).
 - Central to the story and recognisable: a person's surname, team, place, company, product, work or
-  key term. Never filler such as SAID, YEAR, PEOPLE, and never half of a name that means nothing alone.
+  key term. Nouns and names only. Never filler such as SAID, YEAR, PEOPLE, and never one half of a fixed
+  name or phrase: not BOXING from Boxing Day, WORLD from World Championship or BEST from a best-of list.
 - `from_title` entries use a word that is in the title. `from_text` entries use a word that is in the
   text but NOT in the title. Aim for the requested count of each for every article and never exceed
-  it. Return fewer rather than an incidental word such as REASON, SPOILERS or CONTROL.
+  it. Return fewer, even none, rather than an incidental word such as REASON, SPOILERS or CONTROL.
 
 Clue rules:
 - Every fact in a clue must be stated in that article. Add nothing from your own knowledge.

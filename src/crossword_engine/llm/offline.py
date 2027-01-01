@@ -37,7 +37,7 @@ class OfflineClient(LLMClient):
         return {"entries": out}
 
     def _review(self, data):
-        return {"verdicts": [{"id": i["id"], "supported": True, "specific": True, "reason": "not reviewed offline"}
+        return {"verdicts": [{"id": i["id"], "good_answer": True, "supported": True, "specific": True, "reason": "not reviewed offline"}
                              for i in data["items"]]}
 
     def _play(self, data):

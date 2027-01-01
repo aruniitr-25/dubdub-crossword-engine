@@ -20,7 +20,8 @@ class LLMConfig(_Cfg):
     player_model: str
     creator_thinking: str | None = None
     player_thinking: str | None = None
-    temperature: float | None = None
+    creator_temperature: float | None = None
+    player_temperature: float | None = None
     base_url: str = ""
     json_mode: Literal["json_schema", "json_object"] = "json_schema"
     requests_per_minute: float = 8
@@ -51,6 +52,7 @@ class CreatorConfig(_Cfg):
 
 class PlayerConfig(_Cfg):
     guesses_per_turn: int = 3
+    votes: int = 1
 
 
 class Settings(_Cfg):

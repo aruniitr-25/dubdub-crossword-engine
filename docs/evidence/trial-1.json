@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trial",
+  "news_date": "2026-12-20",
+  "grid": [
+    "B#CARDIFF",
+    "O######R#",
+    "T####W#A#",
+    "T##VIASNA",
+    "O#A##V#C#",
+    "MCSWEENEY",
+    "##D######",
+    "#TAYLOR##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BOTTOM",
+      "clue": "Lower ranking position that Palace narrowly edged away from",
+      "topic": "sports",
+      "source": {
+        "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
+        "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "CARDIFF",
+      "clue": "Capital hosting a venue used for a previous fixture",
+      "topic": "sports",
+      "source": {
+        "title": "Bristol hold off Harlequins to move into title contention before Barrett era starts",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/bristol-harlequins-prem-rugby-union-match-report",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "FRANCE",
+      "clue": "Where a new version of a famous US institution was broadcast",
+      "topic": "entertainment",
+      "source": {
+        "title": "SNL France gets off to tepid start with crying rappers, crepes and a cost of afterlife crisis",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/snl-france-saturday-night-live-tepid-start-review",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "WAVE",
+      "clue": "Political momentum benefiting the Liberals",
+      "topic": "other",
+      "source": {
+        "title": "Meet the new generation of MPs riding the Liberal wave to Victoria’s most culturally diverse parliament ever",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/21/victoria-new-generation-liberal-mps-most-culturally-diverse-parliament-ever-ntwnfb",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "VIASNA",
+      "clue": "Activist group translating to spring in Belarus",
+      "topic": "other",
+      "source": {
+        "title": "‘Dictators are working better and better together’: Belarusian activist Ales Bialiatski on fight for democracy in Europe",
+        "url": "https://www.theguardian.com/world/2026/dec/20/belarusian-activist-ales-bialiatski-fight-democracy-europe",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "ASDA",
+      "clue": "Supermarket chain bought by the Issa brothers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
+        "url": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "MCSWEENEY",
+      "clue": "Aide who presented a choice of two candidates",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What happened next: the Peter Mandelson vetting scandal – and the downfall of Keir Starmer",
+        "url": "https://www.theguardian.com/politics/2026/dec/20/what-happened-next-peter-mandelson-vetting-scandal-downfall-keir-starmer",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "TAYLOR",
+      "clue": "Huddersfield player whose low and hard drive started a comeback",
+      "topic": "sports",
+      "source": {
+        "title": "Barnsley’s survival hopes take another ‘kick in the teeth’ after dramatic derby defeat",
+        "url": "https://www.theguardian.com/football/2026/dec/20/barnsley-league-one-huddersfield-feature",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "EIGHTH"
+        },
+        {
+          "word": "8A",
+          "guess": "TAYLOR"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "6D",
+          "guess": "ASDA"
+        },
+        {
+          "word": "5A",
+          "guess": "VIASNA"
+        },
+        {
+          "word": "4D",
+          "guess": "WAVE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BOTTOM"
+        },
+        {
+          "word": "3D",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "4D",
+          "guess": "WAVE"
+        },
+        {
+          "word": "5A",
+          "guess": "VIASNA"
+        },
+        {
+          "word": "6D",
+          "guess": "ASDA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "MCSWEENEY"
+        },
+        {
+          "word": "6D",
+          "guess": "ASDA"
+        },
+        {
+          "word": "1D",
+          "guess": "BOTTOM"
+        },
+        {
+          "word": "3D",
+          "guess": "PARISE"
+        },
+        {
+          "word": "4D",
+          "guess": "WAVE"
+        },
+        {
+          "word": "5A",
+          "guess": "VIASNA"
+        },
+        {
+          "word": "2A",
+          "guess": "VIASNA"
+        },
+        {
+          "word": "8A",
+          "guess": "NAVAS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

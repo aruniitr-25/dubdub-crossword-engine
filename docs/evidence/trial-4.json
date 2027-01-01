@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trial",
+  "news_date": "2026-12-20",
+  "grid": [
+    "K####O#C#",
+    "EISENBERG",
+    "E####I#E#",
+    "PARO#T#P#",
+    "#S###U#E#",
+    "#D#FEARS#",
+    "#A###R###",
+    "##KAHYASI",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "KEEP",
+      "clue": "Action companies perform with customer information over many years",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How long can organisations keep your data, and should you be concerned?",
+        "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "OBITUARY",
+      "clue": "Written notice detailing Geneviève Bujold's life and death",
+      "topic": "entertainment",
+      "source": {
+        "title": "Geneviève Bujold obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/20/genevieve-bujold-obituary",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "CREPES",
+      "clue": "Folded food items listed in a headline alongside crying rappers",
+      "topic": "entertainment",
+      "source": {
+        "title": "SNL France gets off to tepid start with crying rappers, crepes and a cost of afterlife crisis",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/snl-france-saturday-night-live-tepid-start-review",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "EISENBERG",
+      "clue": "Director casting Julianne Moore as a timid mother",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best (and worst) new films to watch on Boxing Day in Australia",
+        "url": "https://www.theguardian.com/film/2026/dec/21/the-best-and-worst-new-films-to-watch-on-boxing-day-in-australia",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "PARO",
+      "clue": "Australian southpaw knocked down by Devin Haney",
+      "topic": "sports",
+      "source": {
+        "title": "‘I want that get-back’: Haney dominates Paro to unify titles then calls out Garcia",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/devin-haney-liam-paro-fight-report-welterweight-unification-ryan-garcia",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "ASDA",
+      "clue": "Store backed in a 2020 deal by EG Group owners",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
+        "url": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "FEARS",
+      "clue": "Emotion heading a story about England's food plan stalling",
+      "topic": "other",
+      "source": {
+        "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+        "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "KAHYASI",
+      "clue": "First Derby champion trained for Aga Khan IV",
+      "topic": "sports",
+      "source": {
+        "title": "Luca Cumani obituary",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/luca-cumani-obituary",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "PARO"
+        },
+        {
+          "word": "8A",
+          "guess": "KAHYASI"
+        },
+        {
+          "word": "3D",
+          "guess": "CREPES"
+        },
+        {
+          "word": "2D",
+          "guess": "OBITUARY"
+        },
+        {
+          "word": "1D",
+          "guess": "KEEP"
+        },
+        {
+          "word": "7A",
+          "guess": "FEARS"
+        },
+        {
+          "word": "6D",
+          "guess": "ASDA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "OBITUARY"
+        },
+        {
+          "word": "3D",
+          "guess": "CREPES"
+        },
+        {
+          "word": "4A",
+          "guess": "EISENBERG"
+        },
+        {
+          "word": "1D",
+          "guess": "KEEP"
+        },
+        {
+          "word": "5A",
+          "guess": "PARO"
+        },
+        {
+          "word": "6D",
+          "guess": "ASDA"
+        },
+        {
+          "word": "7A",
+          "guess": "PANIC"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RETAIN"
+        },
+        {
+          "word": "2D",
+          "guess": "OBITUARY"
+        },
+        {
+          "word": "3D",
+          "guess": "CREPES"
+        },
+        {
+          "word": "6D",
+          "guess": "ASDA"
+        },
+        {
+          "word": "5A",
+          "guess": "PARO"
+        },
+        {
+          "word": "7A",
+          "guess": "FEARS"
+        },
+        {
+          "word": "4A",
+          "guess": "GREENBURG"
+        },
+        {
+          "word": "8A",
+          "guess": "SHERGAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trial",
+  "news_date": "2026-12-20",
+  "grid": [
+    "F#MAU#F##",
+    "A##U##R#C",
+    "C##S##A#H",
+    "EPSTEIN#E",
+    "B##R##C#L",
+    "O#RAPPERS",
+    "O##L####E",
+    "K##I####A",
+    "##BARRY##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "FACEBOOK",
+      "clue": "Virtual storefront scoured by a broke student looking for cheaper kit",
+      "topic": "entertainment",
+      "source": {
+        "title": "The gift that changed me: the DJ decks that redefined my student years",
+        "url": "https://www.theguardian.com/music/2026/dec/20/the-gift-that-changed-me-the-dj-decks-that-redefined-my-student-years",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "MAU",
+      "clue": "Alternative forest home alongside Mount Elgon for local elders",
+      "topic": "other",
+      "source": {
+        "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+        "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "AUSTRALIA",
+      "clue": "Country where new holiday film releases dropped on Boxing Day",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best (and worst) new films to watch on Boxing Day in Australia",
+        "url": "https://www.theguardian.com/film/2026/dec/21/the-best-and-worst-new-films-to-watch-on-boxing-day-in-australia",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "FRANCE",
+      "clue": "European country whose senate is elected indirectly by an electoral college",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How do ‘regional’ second chambers work in other countries – and what can they teach the UK?",
+        "url": "https://www.theguardian.com/politics/2026/dec/20/how-second-chambers-work-what-teach-uk",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "CHELSEA",
+      "clue": "Club that loaned Alejandro Garnacho to Aston Villa in July",
+      "topic": "sports",
+      "source": {
+        "title": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "EPSTEIN",
+      "clue": "Convicted sex offender connected to the transparency act files",
+      "topic": "other",
+      "source": {
+        "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "RAPPERS",
+      "clue": "Weepy figures appearing alongside crepes in a headline",
+      "topic": "entertainment",
+      "source": {
+        "title": "SNL France gets off to tepid start with crying rappers, crepes and a cost of afterlife crisis",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/snl-france-saturday-night-live-tepid-start-review",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "BARRY",
+      "clue": "Striker who missed a crucial chance inside the six-yard box",
+      "topic": "sports",
+      "source": {
+        "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "8A",
+          "guess": "BARRY"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "CRIERS"
+        },
+        {
+          "word": "6A",
+          "guess": "EPSTEIN"
+        },
+        {
+          "word": "3D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "2A",
+          "guess": "MAU"
+        },
+        {
+          "word": "4D",
+          "guess": "FRANCE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FACEBOOK"
+        },
+        {
+          "word": "7A",
+          "guess": "RAPPERS"
+        },
+        {
+          "word": "3D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "8A",
+          "guess": "DARWN"
+        },
+        {
+          "word": "6A",
+          "guess": "EPSTEIN"
+        },
+        {
+          "word": "5D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "2A",
+          "guess": "MAU"
+        },
+        {
+          "word": "4D",
+          "guess": "FRANCE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "6A",
+          "guess": "EPSTEIN"
+        },
+        {
+          "word": "1D",
+          "guess": "TURNTABLE"
+        },
+        {
+          "word": "7A",
+          "guess": "RAPPERS"
+        },
+        {
+          "word": "3D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "5D",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "2A",
+          "guess": "MAU"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

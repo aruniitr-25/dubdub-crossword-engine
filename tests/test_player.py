@@ -6,7 +6,7 @@ from pydantic import ValidationError
 from crossword_engine.player import referee
 from crossword_engine.player.personas import BY_NAME, PERSONAS
 from crossword_engine.player.referee import Session, build_view, fingerprint, play_all, play_persona, to_play
-from crossword_engine.player.worker import PlayerView
+from crossword_engine.player.worker import Guess, PlayerView, combine
 from crossword_engine.schemas import Puzzle, tokens
 
 
@@ -95,3 +95,11 @@ def test_real_processes_play_and_match_the_checker(settings, draft, edition):
 def test_fingerprint_changes_with_the_player(settings):
     other = settings.model_copy(update={"player": settings.player.model_copy(update={"guesses_per_turn": 1})})
     assert fingerprint(settings) == fingerprint(settings) != fingerprint(other)
+
+
+def test_votes_pick_the_most_common_guess_and_rank_by_confidence():
+    def ballot(*pairs):
+        return [Guess(clue_id=c, recall="", guess=g) for c, g in pairs]
+    merged = combine([ballot(("1A", "ROOT"), ("2D", "SPURS")), ballot(("2D", "Spurs"), ("1A", "")),
+                      ballot(("2D", "FOREST"), ("1A", "ROOT"))])
+    assert merged == [{"word": "2D", "guess": "SPURS"}, {"word": "1A", "guess": "ROOT"}]

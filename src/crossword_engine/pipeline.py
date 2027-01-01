@@ -23,10 +23,13 @@ log = logging.getLogger(__name__)
 ROUNDS, FINALS = 5, 3
 
 
-def schedule(submission: date) -> tuple[list[date], list[date]]:
-    """Final days are the three before submission; training uses the five days before those."""
+def schedule(submission: date, training_start: date | None = None) -> tuple[list[date], list[date]]:
+    """Final days are the three before submission. Training uses five days in a row, by default those just before the finals."""
     finals = [submission - timedelta(days=d) for d in (3, 2, 1)]
-    training = [finals[0] - timedelta(days=d) for d in range(ROUNDS, 0, -1)]
+    start = training_start or finals[0] - timedelta(days=ROUNDS)
+    training = [start + timedelta(days=d) for d in range(ROUNDS)]
+    if training[-1] >= finals[0]:
+        raise ValueError("training days must all come before the final days")
     return training, finals
 
 

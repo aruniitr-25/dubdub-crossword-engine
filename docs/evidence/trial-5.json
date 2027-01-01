@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trial",
+  "news_date": "2026-12-19",
+  "grid": [
+    "###LOKI##",
+    "####P##I#",
+    "#COVENTRY",
+    "H###R##A#",
+    "O###A##O#",
+    "U##H###L#",
+    "SUPERSTAR",
+    "E##A#####",
+    "#ALDERTON"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "LOKI",
+      "clue": "Devious god-like character involved in a universe-hopping journey",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
+        "url": "https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "OPERA",
+      "clue": "Musical art institution mounting a festive Dickensian production",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bonnets, bells and bah humbugs as Opera North sets Christmas Carol to music",
+        "url": "https://www.theguardian.com/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "IRAOLA",
+      "clue": "Boss who was grateful his club was unable to let a forward leave",
+      "topic": "sports",
+      "source": {
+        "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+        "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "COVENTRY",
+      "clue": "Team that grabbed a late point against Bournemouth thanks to Sakamoto",
+      "topic": "sports",
+      "source": {
+        "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
+        "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "HOUSE",
+      "clue": "Unelected second chamber subject to a proposed abolition by Andy Burnham",
+      "topic": "other",
+      "source": {
+        "title": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "HEAD",
+      "clue": "Travis who walked away with a Test century at Adelaide Oval",
+      "topic": "sports",
+      "source": {
+        "title": "Travis Head reigns supreme in Adelaide but natural home remains up for debate | Geoff Lemon",
+        "url": "https://www.theguardian.com/sport/2026/dec/19/travis-head-adelaide-oval-centuries-australia-opener-batting-order",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "SUPERSTAR",
+      "clue": "Status achieved by Hammed Animashaun thanks to Nigerian Wicked",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Oi, wizard!’ Nigerian Wicked made SNL UK’s Hammed Animashaun a superstar – and now he’s a troll",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/hammed-animashaun-interview-snl-uk",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ALDERTON",
+      "clue": "Official expected to receive a retirement peerage amidst political friction",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "4A",
+          "guess": "COVENTRY"
+        },
+        {
+          "word": "6D",
+          "guess": "HEAD"
+        },
+        {
+          "word": "7A",
+          "guess": "SUPERSTAR"
+        },
+        {
+          "word": "8A",
+          "guess": "LORDCHEF"
+        },
+        {
+          "word": "1A",
+          "guess": "LOKI"
+        },
+        {
+          "word": "2D",
+          "guess": "OPERA"
+        },
+        {
+          "word": "5D",
+          "guess": "LORDS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LOKI"
+        },
+        {
+          "word": "7A",
+          "guess": "SUPERSTAR"
+        },
+        {
+          "word": "4A",
+          "guess": "COVENTRY"
+        },
+        {
+          "word": "2D",
+          "guess": "OPERA"
+        },
+        {
+          "word": "6D",
+          "guess": "HEAD"
+        },
+        {
+          "word": "3D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "5D",
+          "guess": "LORDS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "LORDS"
+        },
+        {
+          "word": "8A",
+          "guess": "ALDERTON"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "COVENTRY"
+        },
+        {
+          "word": "2D",
+          "guess": "OPERA"
+        },
+        {
+          "word": "6D",
+          "guess": "HEAD"
+        },
+        {
+          "word": "3D",
+          "guess": "ORANGE"
+        },
+        {
+          "word": "7A",
+          "guess": "SUPERSTAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

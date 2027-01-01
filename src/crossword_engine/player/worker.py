@@ -8,7 +8,9 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
+from collections import Counter
 from typing import Literal
 
 from pydantic import BaseModel
@@ -63,19 +65,41 @@ pattern, and ordinary general knowledge. Do not pretend to have read more than y
   write a word just because it fits."""
 
 
-def play_turn(view: PlayerView, llm) -> list[Guess]:
+def play_turn(view: PlayerView, llm, votes: int = 1) -> list[dict]:
+    """Ranked guesses. One reply is noisy, so the same question is asked `votes` times and combined."""
     payload = {"task": "play", **view.model_dump(exclude={"persona", "description"})}
-    return llm.complete(SYSTEM.format(description=view.description), payload, Guesses).guesses
+    folder, ballots = llm.cache_dir, []
+    for i in range(votes):
+        if folder:
+            llm.cache_dir = folder / f"vote-{i + 1}"    # otherwise the second vote would be the first, cached
+        ballots.append(llm.complete(SYSTEM.format(description=view.description), payload, Guesses).guesses)
+    llm.cache_dir = folder
+    return combine(ballots)
+
+
+def combine(ballots: list[list[Guess]]) -> list[dict]:
+    """Most common guess per clue (ties go to the earliest vote), surest first by average rank."""
+    guesses: dict[str, list[str]] = {}
+    ranks: dict[str, list[int]] = {}
+    for ballot in ballots:
+        seen = set()
+        for rank, g in enumerate(ballot):
+            if g.clue_id not in seen:
+                seen.add(g.clue_id)
+                guesses.setdefault(g.clue_id, []).append(re.sub(r"[^A-Z]", "", g.guess.upper()))
+                ranks.setdefault(g.clue_id, []).append(rank)
+    order = sorted(guesses, key=lambda c: sum(ranks[c]) / len(ranks[c]))
+    return [{"word": c, "guess": Counter(guesses[c]).most_common(1)[0][0]} for c in order]
 
 
 def main() -> None:
     from ..config import LLMConfig
     from ..llm.providers import make_client
     llm = make_client(LLMConfig.model_validate_json(os.environ["CROSSWORD_PLAYER_LLM"]), "player")
+    votes = int(os.environ["CROSSWORD_PLAYER_VOTES"])
     for line in sys.stdin:
         try:
-            guesses = play_turn(PlayerView.model_validate_json(line), llm)
-            reply = {"guesses": [{"word": g.clue_id, "guess": g.guess} for g in guesses], "usage": llm.usage}
+            reply = {"guesses": play_turn(PlayerView.model_validate_json(line), llm, votes), "usage": llm.usage}
         except Exception as exc:        # reported to the referee, which aborts the round
             reply = {"error": f"{type(exc).__name__}: {exc}"}
         print(json.dumps(reply), flush=True)

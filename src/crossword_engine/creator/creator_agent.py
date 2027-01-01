@@ -26,6 +26,7 @@ class PuzzleGenerationError(RuntimeError):
 
 class Verdict(BaseModel):
     id: str
+    good_answer: bool
     supported: bool
     specific: bool
     reason: str
@@ -37,6 +38,8 @@ class Verdicts(BaseModel):
 
 REVIEW = """You check clues for a news crossword before it is printed.
 For each item in INPUT_JSON you get an answer, its clue and the article it came from.
+- good_answer: false if the answer is not a noun or name, or is one half of a name or phrase that is not
+  used alone (BOXING from Boxing Day), or is incidental to the story.
 - supported: true only if everything the clue says is stated in the article AND the clue describes the
   answer itself (not some other person or thing in the story).
 - specific: true only if someone who read the article would settle on this answer rather than many others.
@@ -103,18 +106,18 @@ class CreatorAgent:
                 return Draft(puzzle, by_id, dict(zip((p.name for p in PERSONAS), expected.round(2).tolist())), value,
                              {"candidates": len(pool), "rejected_candidates": rejected,
                               "clues_sent_back": sent_back, "review_attempts": attempt})
-            for word_id, reason in bad.items():
+            for word_id, verdict in bad.items():
                 word = next(w for w in puzzle.words if w.id == word_id)
-                sent_back.append({"answer": word.answer, "clue": word.clue, "reason": reason})
+                sent_back.append({"answer": word.answer, "clue": word.clue, "reason": verdict.reason})
                 clues = list(pool[word.answer].clues)
                 clues[clues.index(word.clue)] = None
-                if any(clues):
+                if verdict.good_answer and any(clues):
                     pool[word.answer] = pool[word.answer].model_copy(update={"clues": clues})
                 else:
                     del pool[word.answer]
         raise PuzzleGenerationError(f"{day}: clue review still failing after {attempt} attempts: {sent_back}")
 
-    def _review(self, words: list[Word], articles: dict[str, Article]) -> dict[str, str]:
+    def _review(self, words: list[Word], articles: dict[str, Article]) -> dict[str, Verdict]:
         by_url = {a.url: a for a in articles.values()}
         reply = self.llm.complete(REVIEW, {"task": "review", "items": [
             {"id": w.id, "answer": w.answer, "clue": w.clue, "title": w.source.title,
@@ -123,8 +126,9 @@ class CreatorAgent:
         missing = [w.id for w in words if w.id not in verdicts]
         if missing:
             raise LLMError(f"clue reviewer skipped {missing}")
-        return {i: v.reason for i, v in verdicts.items()
-                if i in {w.id for w in words} and not (v.supported and v.specific)}
+        ours = {w.id for w in words}
+        return {i: v for i, v in verdicts.items()
+                if i in ours and not (v.good_answer and v.supported and v.specific)}
 
     # --- grid search -------------------------------------------------------------------------
 

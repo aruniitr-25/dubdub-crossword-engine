@@ -8,10 +8,11 @@ llm:
   player_model: gemini-3.5-flash-lite
   creator_thinking: medium    # Gemini only. 3.5 Flash-Lite accepts minimal/low/medium/high
   player_thinking: minimal    # Gemini only. 3.5 Flash-Lite accepts minimal/low/medium/high
-  temperature: null           # null = provider default
+  creator_temperature: null   # null = provider default
+  player_temperature: null
   base_url: http://127.0.0.1:8089/v1   # openai_compatible only
   json_mode: json_schema      # json_object for servers without schema support (llama-cpp-python, some Groq models)
-  requests_per_minute: 8      # client-side throttle, per process
+  requests_per_minute: 9      # client-side throttle, per process
   timeout_seconds: 180
   max_output_tokens: 16000    # stops a runaway reply; includes thinking tokens
   max_retries: 8
@@ -42,4 +43,5 @@ creator:
   review_attempts: 8          # clue reviewer may send the puzzle back this many times
 
 player:
+  votes: 3                    # the model answers each turn this many times and the most common guess counts
   guesses_per_turn: 3         # answers written in before the persona looks at the grid again

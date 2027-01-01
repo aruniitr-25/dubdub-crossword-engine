@@ -147,6 +147,16 @@ def test_provider_requests(monkeypatch):
     assert sent[1][0] == "http://h/v1/chat/completions"
 
 
+def test_used_up_daily_quota_stops_at_once(monkeypatch):
+    calls = []
+    body = {"error": {"details": [{"violations": [{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]}]}}
+    monkeypatch.setattr(httpx, "post", lambda *a, **k: calls.append(1) or response(body, 429))
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    with pytest.raises(LLMError, match="daily request quota"):
+        GeminiClient("m").complete("s", {}, Reply)
+    assert len(calls) == 1
+
+
 def test_schema_has_no_refs():
     assert "$ref" not in json.dumps(inline_schema(Guesses))
 
@@ -203,3 +213,16 @@ def test_rejected_clues_are_replaced(settings, edition, draft):
     d = CreatorAgent(Picky("x"), settings.creator, 1).create("t", edition, initial_policy())
     assert victim.clue not in [w.clue for w in d.puzzle.words]
     assert d.stats["clues_sent_back"][0]["answer"] == victim.answer
+
+
+def test_a_poor_answer_is_dropped_with_all_its_clues(settings, edition, draft):
+    victim = draft.puzzle.words[0]
+
+    class Picky(OfflineClient):
+        def _review(self, data):
+            out = super()._review(data)
+            for item, v in zip(data["items"], out["verdicts"]):
+                v["good_answer"] = item["answer"] != victim.answer
+            return out
+    d = CreatorAgent(Picky("x"), settings.creator, 1).create("t", edition, initial_policy())
+    assert victim.answer not in [w.answer for w in d.puzzle.words]

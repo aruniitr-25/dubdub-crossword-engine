@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trial",
+  "news_date": "2026-12-19",
+  "grid": [
+    "#ALISON##",
+    "####P####",
+    "####O####",
+    "CORNISH##",
+    "O#E#L####",
+    "N#A#E###P",
+    "R#SCROOGE",
+    "A#O#S###R",
+    "DUNE####U"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "ALISON",
+      "clue": "Co-founder who once taught in south-east London",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘We’re having way too much fun’: the couple behind hit LaplandUK on why they won’t sell it",
+        "url": "https://www.theguardian.com/business/2026/dec/19/laplanduk-manchester-founders-interview",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SPOILERS",
+      "clue": "Warning term included at the end of the article title",
+      "topic": "entertainment",
+      "source": {
+        "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
+        "url": "https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "CORNISH",
+      "clue": "Administrator who issued an apology through a PR company",
+      "topic": "sports",
+      "source": {
+        "title": "Former Middlesex CCC chief fined for saying female employee had ‘a big bum’",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/former-middlesex-ccc-chief-andrew-cornish-fined-for-saying-female-employee-had-big-bum",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "CONRAD",
+      "clue": "Coach who told his guys they were expected to lose",
+      "topic": "sports",
+      "source": {
+        "title": "Ackerman makes explosive start as South Africa chase 551 against Root-inspired England",
+        "url": "https://www.theguardian.com/sport/2026/dec/19/ackerman-makes-explosive-start-as-south-africa-chase-551-against-root-inspired-england",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "REASON",
+      "clue": "Query word asking for the cause behind a documentary's impact",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elizabeth Holmes is attempting to take back control. Is You Can See Everything the reason?",
+        "url": "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "PERU",
+      "clue": "Country where a landslide killed more than 20 people",
+      "topic": "other",
+      "source": {
+        "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+        "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "SCROOGE",
+      "clue": "Dickens character who is a miser shown the error of his ways",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bonnets, bells and bah humbugs as Opera North sets Christmas Carol to music",
+        "url": "https://www.theguardian.com/music/2026/dec/19/bonnets-bells-and-bah-humbugs-as-opera-north-sets-christmas-carol-to-music",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "DUNE",
+      "clue": "Epic sci-fi film series part three featured in the entertainment guide",
+      "topic": "entertainment",
+      "source": {
+        "title": "From Dune to Anything Goes: your complete entertainment guide to the week ahead",
+        "url": "https://www.theguardian.com/culture/2026/dec/19/going-out-staying-in-entertainment-guide-week-ahead-dune-avengers-unthanks-gwen-john-anything-goes",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "CORNISH"
+        },
+        {
+          "word": "3D",
+          "guess": "CONRAD"
+        },
+        {
+          "word": "5D",
+          "guess": "PERU"
+        },
+        {
+          "word": "2D",
+          "guess": "CONTINUE"
+        },
+        {
+          "word": "6A",
+          "guess": "SCROOGE"
+        },
+        {
+          "word": "7A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "6A",
+          "guess": "SCROOGE"
+        },
+        {
+          "word": "4D",
+          "guess": "REASON"
+        },
+        {
+          "word": "5D",
+          "guess": "PERU"
+        },
+        {
+          "word": "2D",
+          "guess": "SPOILERS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ALISON"
+        },
+        {
+          "word": "2D",
+          "guess": "MAXEDOUT"
+        },
+        {
+          "word": "5D",
+          "guess": "PERU"
+        },
+        {
+          "word": "6A",
+          "guess": "SCROOGE"
+        },
+        {
+          "word": "7A",
+          "guess": "DUNE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

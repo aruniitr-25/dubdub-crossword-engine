@@ -1,0 +1,178 @@
+[
+ {
+  "puzzle": "trial 2026-12-20",
+  "setting": "null,minimal,1",
+  "scores": {
+   "sports_fan": [
+    6,
+    6,
+    7
+   ],
+   "entertainment_fan": [
+    7,
+    6,
+    7
+   ],
+   "current_affairs_fan": [
+    5,
+    5,
+    5
+   ]
+  },
+  "mean_sd": 0.38
+ },
+ {
+  "puzzle": "trial 2026-12-20",
+  "setting": "0,minimal,1",
+  "scores": {
+   "sports_fan": [
+    6,
+    7,
+    7
+   ],
+   "entertainment_fan": [
+    6,
+    7,
+    7
+   ],
+   "current_affairs_fan": [
+    5,
+    6,
+    6
+   ]
+  },
+  "mean_sd": 0.58
+ },
+ {
+  "puzzle": "trial 2026-12-19",
+  "setting": "null,minimal,1",
+  "scores": {
+   "sports_fan": [
+    5,
+    6,
+    6
+   ],
+   "entertainment_fan": [
+    5,
+    5,
+    5
+   ],
+   "current_affairs_fan": [
+    5,
+    5,
+    5
+   ]
+  },
+  "mean_sd": 0.19
+ },
+ {
+  "puzzle": "trial 2026-12-19",
+  "setting": "0,minimal,1",
+  "scores": {
+   "sports_fan": [
+    5,
+    6,
+    6
+   ],
+   "entertainment_fan": [
+    5,
+    5,
+    5
+   ],
+   "current_affairs_fan": [
+    6,
+    6,
+    5
+   ]
+  },
+  "mean_sd": 0.38
+ },
+ {
+  "puzzle": "trial1 2026-12-20",
+  "setting": "null,minimal,1",
+  "scores": {
+   "sports_fan": [
+    5,
+    3,
+    5
+   ],
+   "entertainment_fan": [
+    3,
+    5,
+    5
+   ],
+   "current_affairs_fan": [
+    5,
+    5,
+    6
+   ]
+  },
+  "mean_sd": 0.96
+ },
+ {
+  "puzzle": "trial1 2026-12-20",
+  "setting": "null,low,1",
+  "scores": {
+   "sports_fan": [
+    4,
+    3,
+    4
+   ],
+   "entertainment_fan": [
+    3,
+    5,
+    4
+   ],
+   "current_affairs_fan": [
+    4,
+    4,
+    3
+   ]
+  },
+  "mean_sd": 0.72
+ },
+ {
+  "puzzle": "trial3 2026-12-19",
+  "setting": "null,minimal,1",
+  "scores": {
+   "sports_fan": [
+    6,
+    6,
+    6
+   ],
+   "entertainment_fan": [
+    5,
+    5,
+    5
+   ],
+   "current_affairs_fan": [
+    4,
+    4,
+    4
+   ]
+  },
+  "mean_sd": 0.0
+ },
+ {
+  "puzzle": "trial3 2026-12-19",
+  "setting": "null,low,1",
+  "scores": {
+   "sports_fan": [
+    6,
+    6,
+    6
+   ],
+   "entertainment_fan": [
+    5,
+    3,
+    5
+   ],
+   "current_affairs_fan": [
+    4,
+    4,
+    4
+   ]
+  },
+  "mean_sd": 0.38
+ }
+]

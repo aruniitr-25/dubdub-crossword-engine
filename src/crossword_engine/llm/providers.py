@@ -15,6 +15,8 @@ def _post(url: str, headers: dict, body: dict, timeout: float) -> dict:
         r = httpx.post(url, headers=headers, json=body, timeout=timeout)
     except httpx.HTTPError as exc:
         raise TransientLLMError(type(exc).__name__) from exc
+    if r.status_code == 429 and "PerDay" in r.text:     # waiting a minute cannot help
+        raise LLMError("the daily request quota for this model is used up (HTTP 429)")
     if r.status_code == 429 or r.status_code >= 500:
         after = r.headers.get("retry-after", "")
         raise TransientLLMError(f"HTTP {r.status_code}", float(after) if after.isdigit() else None)
@@ -81,7 +83,8 @@ def make_client(cfg: LLMConfig, role: str) -> LLMClient:
     """role is "creator" or "player"; each has its own model, thinking level and cache folder."""
     model = cfg.creator_model if role == "creator" else cfg.player_model
     thinking = cfg.creator_thinking if role == "creator" else cfg.player_thinking
-    common = dict(thinking=thinking, temperature=cfg.temperature, timeout=cfg.timeout_seconds,
+    temperature = cfg.creator_temperature if role == "creator" else cfg.player_temperature
+    common = dict(thinking=thinking, temperature=temperature, timeout=cfg.timeout_seconds,
                   max_retries=cfg.max_retries, max_output_tokens=cfg.max_output_tokens, cache_dir=Path(resolve(cfg.cache_dir)) / role)
     if cfg.provider == "gemini":
         return GeminiClient(model, requests_per_minute=cfg.requests_per_minute, **common)

@@ -91,3 +91,10 @@ def test_refuses_training_days_in_the_final_run(run, settings):
 def test_refuses_repeated_days(settings, tmp_path):
     with pytest.raises(ValueError, match="different"):
         Engine(settings, tmp_path).train([TRAIN[0]] * 5)
+
+
+def test_training_can_start_earlier_but_not_overlap_the_finals():
+    training, finals = schedule(date(2027, 1, 3), date(2026, 12, 21))
+    assert training == [date(2026, 12, d) for d in range(21, 26)] and finals == FINAL
+    with pytest.raises(ValueError, match="before the final days"):
+        schedule(date(2027, 1, 3), date(2026, 12, 29))

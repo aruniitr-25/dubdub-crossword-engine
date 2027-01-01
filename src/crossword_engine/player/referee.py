@@ -53,9 +53,10 @@ class Session:
 
     def __init__(self, settings: Settings):
         llm = settings.llm.model_copy(update={"cache_dir": str(resolve(settings.llm.cache_dir)),
-                                              "creator_model": "", "creator_thinking": None})
+                                              "creator_model": "", "creator_thinking": None, "creator_temperature": None})
         env = {k: os.environ[k] for k in ENV_ALLOWED if k in os.environ}
         env["CROSSWORD_PLAYER_LLM"] = llm.model_dump_json()
+        env["CROSSWORD_PLAYER_VOTES"] = str(settings.player.votes)
         env["PYTHONPATH"] = str(Path(__file__).resolve().parents[2])
         self._dir = tempfile.TemporaryDirectory()
         self._p = subprocess.Popen([sys.executable, "-m", "crossword_engine.player.worker"], env=env,
@@ -139,6 +140,6 @@ def fingerprint(settings: Settings) -> str:
     for name in ("personas.py", "worker.py", "referee.py"):
         h.update((Path(__file__).parent / name).read_bytes())
     llm = settings.llm
-    h.update(json.dumps([llm.provider, llm.player_model, llm.player_thinking, llm.temperature,
+    h.update(json.dumps([llm.provider, llm.player_model, llm.player_thinking, llm.player_temperature,
                          settings.player.model_dump()]).encode())
     return h.hexdigest()[:16]
