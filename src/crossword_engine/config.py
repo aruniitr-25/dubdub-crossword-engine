@@ -22,8 +22,10 @@ class LLMConfig(_Cfg):
     player_thinking: str | None = None
     temperature: float | None = None
     base_url: str = ""
+    json_mode: Literal["json_schema", "json_object"] = "json_schema"
     requests_per_minute: float = 8
     timeout_seconds: float = 180
+    max_output_tokens: int = 16000
     max_retries: int = 5
     cache_dir: str = ".cache/llm"
 
@@ -44,7 +46,7 @@ class CreatorConfig(_Cfg):
     layouts: int = 1200
     refine_steps: int = 400
     max_words_per_article: int = 1
-    review_attempts: int = 3
+    review_attempts: int = 8
 
 
 class PlayerConfig(_Cfg):

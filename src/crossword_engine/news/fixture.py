@@ -25,8 +25,12 @@ STORIES = {
     "other": [
         ("{p} residents welcome {n} after {thing}", "storm eclipse blizzard flood heatwave".split())],
 }
-DETAILS = ["orchard", "lantern", "harbour", "stadium", "committee", "captain", "engineer", "violin", "teacher",
-           "railway", "telescope", "garden", "minister", "referee", "orchestra", "satellite", "notebook", "bridge"]
+DETAILS = ("orchard lantern harbour stadium committee captain engineer violin teacher railway telescope garden "
+           "minister referee orchestra satellite notebook bridge bakery carpenter compass dentist elevator "
+           "fountain gardener hospital island journal kettle library magnet needle ocean painter quarry rocket "
+           "sculptor tailor umbrella village whistle archer blanket candle diamond engine feather guitar helmet "
+           "insect jacket kitchen ladder mirror nurse oven piano rabbit saddle tunnel valley window "
+           "anchor beacon chimney dagger easel falcon gallery hammer iceberg jungle kayak lagoon meadow nectar").split()
 
 
 class FixtureProvider(NewsProvider):
@@ -35,12 +39,13 @@ class FixtureProvider(NewsProvider):
     def fetch(self, day: date) -> list[Article]:
         rng = random.Random(f"fixture-{day}")
         names, places = rng.sample(NAMES, len(NAMES)), PLACES[:]
+        details = rng.sample(DETAILS, len(DETAILS))
         out = []
         for category, stories in STORIES.items():
             for i in range(9 if category != "other" else 6):
                 template, things = stories[i % len(stories)]
                 n, p, thing = names.pop(), rng.choice(places), rng.choice(things)
-                a, b = rng.sample(DETAILS, 2)
+                a, b = details.pop(), details.pop()
                 coach = rng.choice(NAMES)
                 title = template.format(n=n, p=p, thing=thing).capitalize()
                 title = title.replace(n.lower(), n).replace(p.lower(), p)

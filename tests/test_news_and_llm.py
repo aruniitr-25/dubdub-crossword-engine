@@ -67,8 +67,13 @@ def test_guardian_parsing(monkeypatch):
         calls.append(params)
         return response({"response": {"results": [item, live] if "sport" in params["section"] else []}})
     monkeypatch.setattr(providers.httpx, "get", get)
+    monkeypatch.delenv("GUARDIAN_API_KEY", raising=False)
+    with pytest.raises(NewsError, match="GUARDIAN_API_KEY is not set"):
+        GuardianProvider().fetch(DAY)
+    monkeypatch.setenv("GUARDIAN_API_KEY", "k")
     arts = GuardianProvider().fetch(DAY)
     assert [(a.title, a.category, a.published_date) for a in arts] == [("A & B", "sports", DAY)]
+    assert all("api-key" not in c for c in calls)
     assert all(c["from-date"] == c["to-date"] == "2026-12-26" for c in calls)
 
 

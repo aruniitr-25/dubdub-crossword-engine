@@ -23,5 +23,5 @@ def parser(description: str) -> argparse.ArgumentParser:
 
 def setup(args) -> tuple[Settings, Path]:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s", stream=sys.stderr)
-    logging.getLogger("httpx").setLevel(logging.WARNING)    # its request log would print the news API key
+    logging.getLogger("httpx").setLevel(logging.WARNING)
     return load_settings(args.config, llm={"provider": args.llm}, news={"provider": args.news}), resolve(str(args.out))

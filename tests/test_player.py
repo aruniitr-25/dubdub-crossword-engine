@@ -7,7 +7,7 @@ from crossword_engine.player import referee
 from crossword_engine.player.personas import BY_NAME, PERSONAS
 from crossword_engine.player.referee import Session, build_view, fingerprint, play_all, play_persona, to_play
 from crossword_engine.player.worker import PlayerView
-from crossword_engine.schemas import Puzzle
+from crossword_engine.schemas import Puzzle, tokens
 
 
 @pytest.fixture
@@ -64,7 +64,7 @@ def test_view_cannot_carry_answers_or_sources(draft, edition):
     data = json.loads(view.model_dump_json())
     assert set(data) == {"persona", "description", "grid", "clues", "headlines", "articles"}
     assert set(data["clues"][0]) == {"id", "direction", "length", "pattern", "clue"}
-    own_text = json.dumps({k: data[k] for k in ("grid", "clues")}).upper()
+    own_text = tokens(json.dumps({k: data[k] for k in ("grid", "clues")}))
     assert not [w.answer for w in draft.puzzle.words if w.answer in own_text]
     assert not [w.source.url for w in draft.puzzle.words if w.source.url in json.dumps(data)]
     with pytest.raises(ValidationError):

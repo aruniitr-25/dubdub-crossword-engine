@@ -47,10 +47,11 @@ def inline_schema(model: type[BaseModel]) -> dict:
 
 class LLMClient(ABC):
     def __init__(self, model: str, *, thinking: str | None = None, temperature: float | None = None,
-                 timeout: float = 180, max_retries: int = 5, requests_per_minute: float = 0,
+                 timeout: float = 180, max_output_tokens: int = 16000, max_retries: int = 5, requests_per_minute: float = 0,
                  cache_dir: Path | None = None, sleep=time.sleep):
         self.model, self.thinking, self.temperature = model, thinking, temperature
         self.timeout, self.max_retries = timeout, max_retries
+        self.max_output_tokens = max_output_tokens
         self.interval = 60 / requests_per_minute if requests_per_minute else 0
         self.cache_dir = cache_dir
         self._sleep, self._last = sleep, 0.0

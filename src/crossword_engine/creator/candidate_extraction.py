@@ -27,7 +27,7 @@ Answer rules:
 - Central to the story and recognisable: a person's surname, team, place, company, product, work or
   key term. Never filler such as SAID, YEAR, PEOPLE, and never half of a name that means nothing alone.
 - `from_title` entries use a word that is in the title. `from_text` entries use a word that is in the
-  text but NOT in the title. Follow the requested count of each.
+  text but NOT in the title. Return exactly the requested count of each for every article, no more.
 
 Clue rules:
 - Every fact in a clue must be stated in that article. Add nothing from your own knowledge.
@@ -37,6 +37,9 @@ Clue rules:
   direct: names the story plainly and includes its most identifying detail.
   standard: identifies the answer by what happened, with fewer names.
   oblique: a fair but sideways hint from a secondary detail of the same story.
+  For MEDAL in a story about sprinter Ana Cole, 17, winning her first in Lima:
+  direct "Ana Cole, 17, won her first one in the Lima sprint"; standard "A teenage sprinter's first
+  prize"; oblique "New item around a 17-year-old's neck".
 
 Also give for each entry:
 - evidence: one sentence or clause copied word for word from the article that contains the answer and
@@ -123,6 +126,7 @@ def extract(articles: list[Article], headline_share: float, llm: LLMClient,
         except LLMError as exc:
             log.warning("batch of %d articles failed: %s", len(batch), exc)
             failures.append(str(exc))
+            rejected["failed_batches"] += 1
             continue
         for e in reply.entries:
             article = by_id.get(e.article_id)

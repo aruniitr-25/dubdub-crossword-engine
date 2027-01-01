@@ -29,12 +29,12 @@ def article_id(url: str) -> str:
     return hashlib.sha1(url.encode()).hexdigest()[:10]
 
 
-def http_get(url: str, *, params: dict | None = None, retries: int = 4, sleep=time.sleep) -> httpx.Response:
+def http_get(url: str, *, params: dict | None = None, headers: dict | None = None, retries: int = 4, sleep=time.sleep) -> httpx.Response:
     last = ""
     for attempt in range(retries):
         try:
             r = httpx.get(url, params=params, timeout=30, follow_redirects=True,
-                          headers={"User-Agent": USER_AGENT})
+                          headers={"User-Agent": USER_AGENT, **(headers or {})})
             if r.status_code < 400:
                 return r
             last = f"HTTP {r.status_code}"
@@ -70,13 +70,17 @@ class GuardianProvider(NewsProvider):
                  "tone/editorials", "tone/livebloglist"}
 
     def fetch(self, day):
+        key = os.environ.get("GUARDIAN_API_KEY", "")
+        if not key:
+            raise NewsError("GUARDIAN_API_KEY is not set. Register a free developer key at "
+                            "https://open-platform.theguardian.com/access/ and add it to .env.")
         out = []
         for category, sections in self.SECTIONS.items():
             r = http_get(self.URL, params={
                 "section": "|".join(sections), "from-date": day.isoformat(), "to-date": day.isoformat(),
                 "use-date": "published", "order-by": "newest", "page-size": 50, "show-tags": "tone",
-                "type": "article", "show-fields": "bodyText",
-                "api-key": os.environ.get("GUARDIAN_API_KEY") or "test"})
+                "type": "article", "show-fields": "bodyText"},
+                headers={"api-key": key})       # a header keeps the key out of URLs and logs
             for item in r.json()["response"]["results"]:
                 if {t["id"] for t in item.get("tags", [])} & self.SKIP_TAGS:
                     continue

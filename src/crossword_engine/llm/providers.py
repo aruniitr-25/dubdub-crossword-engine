@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import os
 from pathlib import Path
 
@@ -30,7 +31,8 @@ class GeminiClient(LLMClient):
         if not key:
             raise LLMError("GEMINI_API_KEY is not set. Copy .env.example to .env and add it, "
                            "or run with --llm offline.")
-        cfg: dict = {"responseMimeType": "application/json", "responseSchema": schema}
+        cfg: dict = {"responseMimeType": "application/json", "responseSchema": schema,
+                     "maxOutputTokens": self.max_output_tokens}
         if self.temperature is not None:
             cfg["temperature"] = self.temperature
         if self.thinking:
@@ -54,16 +56,19 @@ class GeminiClient(LLMClient):
 class OpenAICompatibleClient(LLMClient):
     """Any /chat/completions server: Ollama, llama.cpp, Groq, OpenRouter, OpenAI ..."""
 
-    def __init__(self, *args, base_url: str, **kwargs):
+    def __init__(self, *args, base_url: str, json_mode: str = "json_schema", **kwargs):
         super().__init__(*args, **kwargs)
-        self.base_url = base_url.rstrip("/")
+        self.base_url, self.json_mode = base_url.rstrip("/"), json_mode
 
     def _raw(self, system, user, schema):
         key = os.environ.get("OPENAI_COMPATIBLE_API_KEY") or "none"
-        body = {"model": self.model,
-                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-                "response_format": {"type": "json_schema",
-                                    "json_schema": {"name": "reply", "schema": schema}}}
+        if self.json_mode == "json_schema":
+            reply_format = {"type": "json_schema", "json_schema": {"name": "reply", "schema": schema}}
+        else:       # the server only promises some JSON, so describe the schema in words as well
+            reply_format = {"type": "json_object"}
+            system = f"{system}\n\nReply with one JSON object matching this schema:\n{json.dumps(schema)}"
+        body = {"model": self.model, "response_format": reply_format, "max_tokens": self.max_output_tokens,
+                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
         if self.temperature is not None:
             body["temperature"] = self.temperature
         data = _post(f"{self.base_url}/chat/completions", {"Authorization": f"Bearer {key}"}, body, self.timeout)
@@ -77,11 +82,11 @@ def make_client(cfg: LLMConfig, role: str) -> LLMClient:
     model = cfg.creator_model if role == "creator" else cfg.player_model
     thinking = cfg.creator_thinking if role == "creator" else cfg.player_thinking
     common = dict(thinking=thinking, temperature=cfg.temperature, timeout=cfg.timeout_seconds,
-                  max_retries=cfg.max_retries, cache_dir=Path(resolve(cfg.cache_dir)) / role)
+                  max_retries=cfg.max_retries, max_output_tokens=cfg.max_output_tokens, cache_dir=Path(resolve(cfg.cache_dir)) / role)
     if cfg.provider == "gemini":
         return GeminiClient(model, requests_per_minute=cfg.requests_per_minute, **common)
     if cfg.provider == "openai_compatible":
-        return OpenAICompatibleClient(model, base_url=cfg.base_url,
+        return OpenAICompatibleClient(model, base_url=cfg.base_url, json_mode=cfg.json_mode,
                                       requests_per_minute=cfg.requests_per_minute, **common)
     from .offline import OfflineClient
     return OfflineClient("offline-heuristic")

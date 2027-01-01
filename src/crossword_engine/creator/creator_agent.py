@@ -77,8 +77,11 @@ class CreatorAgent:
         rng = random.Random(f"{self.seed}-{puzzle_id}-{day}")
         articles = {a.id: a for a in edition}
         sent_back = []
+        approved: set[tuple[str, str]] = set()      # (answer, clue) pairs the reviewer has passed
         for attempt in range(1, self.cfg.review_attempts + 1):
-            best = self._search(pool, traits, policy, rng)
+            best = None
+            for per_article in (self.cfg.max_words_per_article, self.cfg.max_words_per_article + 1):
+                best = best or self._search(pool, traits, policy, rng, {a for a, _ in approved}, per_article)
             if best is None:
                 raise PuzzleGenerationError(f"{day}: no valid 9x9 layout of {WORDS} connected words from "
                                             f"{len(pool)} candidates")
@@ -89,7 +92,9 @@ class CreatorAgent:
                 log.error("rejected an invalid puzzle: %s", exc)
                 sent_back.append({"answer": None, "clue": None, "reason": f"invalid: {exc}"})
                 continue
-            bad = self._review(puzzle, articles)
+            todo = [w for w in puzzle.words if (w.answer, w.clue) not in approved]
+            bad = self._review(todo, articles) if todo else {}
+            approved |= {(w.answer, w.clue) for w in todo if w.id not in bad}
             if not bad:
                 value, expected = Scorer(policy).evaluate(
                     np.array([Scorer(policy).logits(t) for t in by_id.values()]))
@@ -107,24 +112,26 @@ class CreatorAgent:
                     del pool[word.answer]
         raise PuzzleGenerationError(f"{day}: clue review still failing after {attempt} attempts: {sent_back}")
 
-    def _review(self, puzzle: Puzzle, articles: dict[str, Article]) -> dict[str, str]:
+    def _review(self, words: list[Word], articles: dict[str, Article]) -> dict[str, str]:
         by_url = {a.url: a for a in articles.values()}
         reply = self.llm.complete(REVIEW, {"task": "review", "items": [
             {"id": w.id, "answer": w.answer, "clue": w.clue, "title": w.source.title,
-             "text": by_url[w.source.url].text} for w in puzzle.words]}, Verdicts)
+             "text": by_url[w.source.url].text} for w in words]}, Verdicts)
         verdicts = {v.id: v for v in reply.verdicts}
-        missing = [w.id for w in puzzle.words if w.id not in verdicts]
+        missing = [w.id for w in words if w.id not in verdicts]
         if missing:
             raise LLMError(f"clue reviewer skipped {missing}")
         return {i: v.reason for i, v in verdicts.items()
-                if i in {w.id for w in puzzle.words} and not (v.supported and v.specific)}
+                if i in {w.id for w in words} and not (v.supported and v.specific)}
 
     # --- grid search -------------------------------------------------------------------------
 
-    def _search(self, pool, traits, policy: Policy, rng: random.Random) -> _Scored | None:
+    def _search(self, pool, traits, policy: Policy, rng: random.Random,
+                approved: set[str] = frozenset(), per_article: int = 1) -> _Scored | None:
         scorer = Scorer(policy)
         groups = {a: c.article_id for a, c in pool.items()}
-        weights = {a: plan_weight(traits[a], policy) for a in pool}
+        # Words that already passed review are favoured, so repeated reviews converge.
+        weights = {a: plan_weight(traits[a], policy) * (3 if a in approved else 1) for a in pool}
         cache: dict[tuple[str, int, float], np.ndarray] = {}
 
         clue_words = {a: [set(tokens(c)) if c else None for c in pool[a].clues] for a in pool}
@@ -178,7 +185,7 @@ class CreatorAgent:
         for _ in range(self.cfg.layouts * 5):       # bounded: many tries get stuck
             if built >= self.cfg.layouts:
                 break
-            layout = fill(Layout(), weights, groups, rng, self.cfg.max_words_per_article)
+            layout = fill(Layout(), weights, groups, rng, per_article)
             if layout is None:
                 continue
             built += 1
@@ -186,12 +193,13 @@ class CreatorAgent:
             if scored:
                 top = sorted(top + [scored], key=lambda s: -s.value)[:12]
         if not top:
+            log.warning("no usable layout with %d word(s) per article from %d candidates", per_article, len(pool))
             return None
         for _ in range(self.cfg.refine_steps):      # take out one to three words and refill
             base = rng.choice(top)
             drop = set(rng.sample([p.answer for p in base.layout.placed], rng.randint(1, 3)))
             partial = base.layout.without(drop)
-            layout = partial and fill(partial, weights, groups, rng, self.cfg.max_words_per_article)
+            layout = partial and fill(partial, weights, groups, rng, per_article)
             scored = rate(layout) if layout else None
             if scored and all(scored.layout.letters != t.layout.letters for t in top):
                 top = sorted(top + [scored], key=lambda s: -s.value)[:12]
