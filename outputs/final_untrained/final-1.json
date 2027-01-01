@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#POLICE#B",
+    "######N#R",
+    "######C#I",
+    "#G##LEEDS",
+    "PARTY#L#T",
+    "#M##O#A#O",
+    "#E##N#D#L",
+    "#S####U##",
+    "####YUSUF"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "POLICE",
+      "clue": "Forces that dispersed crowds and issued warnings about mog battles",
+      "topic": "other",
+      "source": {
+        "title": "Police issue warning as viral ‘mog battles’ descend on Britain’s high streets",
+        "url": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ENCELADUS",
+      "clue": "Distant sphere where hidden microbes are searched for",
+      "topic": "other",
+      "source": {
+        "title": "Scientists taking ingenious steps in search for aliens",
+        "url": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BRISTOL",
+      "clue": "Western terminus for a reduced-fare railway journey",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "GAMES",
+      "clue": "A major multi-sport event targeted by an alleged terror plot",
+      "topic": "other",
+      "source": {
+        "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+        "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "LEEDS",
+      "clue": "Football club whose striker Dominic Calvert-Lewin joined on a free transfer",
+      "topic": "sports",
+      "source": {
+        "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
+        "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "LYON",
+      "clue": "Veteran spinner with 577 Test wickets",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PARTY",
+      "clue": "Celebration featured in television lineups to bring in 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Year’s Eve TV: which party will you bring in 2027 with?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "YUSUF",
+      "clue": "Figure who suggested selling Channel 4 to fund a slimmed-down public broadcaster",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK challenged over BBC paywall plans",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "LYON"
+        },
+        {
+          "word": "5A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "4D",
+          "guess": "PERTH"
+        },
+        {
+          "word": "1A",
+          "guess": "POLICE"
+        },
+        {
+          "word": "6A",
+          "guess": "PARTY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "POLICE"
+        },
+        {
+          "word": "2D",
+          "guess": "EXOPLANET"
+        },
+        {
+          "word": "4D",
+          "guess": "GAMES"
+        },
+        {
+          "word": "6A",
+          "guess": "PARTY"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "LYON"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "POLICE"
+        },
+        {
+          "word": "7A",
+          "guess": "YUSUF"
+        },
+        {
+          "word": "6A",
+          "guess": "PARTY"
+        },
+        {
+          "word": "3D",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "5D",
+          "guess": "LYON"
+        },
+        {
+          "word": "5A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "4D",
+          "guess": "GAMES"
+        },
+        {
+          "word": "2D",
+          "guess": "EXOPLANET"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

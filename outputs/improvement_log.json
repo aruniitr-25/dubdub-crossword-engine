@@ -1,0 +1,605 @@
+{
+  "run": {
+    "started_at": "2027-01-01T04:09:07+00:00",
+    "seed": 20270103,
+    "llm_provider": "gemini",
+    "creator_model": "gemini-3.5-flash-lite",
+    "player_model": "gemini-3.5-flash-lite",
+    "player_fingerprint": "138b1d4bdc56d432",
+    "news_provider": "guardian",
+    "settings": {
+      "seed": 20270103,
+      "llm": {
+        "provider": "gemini",
+        "creator_model": "gemini-3.5-flash-lite",
+        "player_model": "gemini-3.5-flash-lite",
+        "creator_thinking": "medium",
+        "player_thinking": "minimal",
+        "temperature": null,
+        "base_url": "http://127.0.0.1:8089/v1",
+        "json_mode": "json_schema",
+        "requests_per_minute": 8.0,
+        "timeout_seconds": 180.0,
+        "max_output_tokens": 16000,
+        "max_retries": 8,
+        "cache_dir": ".cache/llm"
+      },
+      "news": {
+        "provider": "guardian",
+        "per_category": 8,
+        "other": 6,
+        "max_chars": 2500,
+        "min_chars": 500,
+        "cache_dir": "data/raw",
+        "rss_feeds": {
+          "sports": [
+            "https://feeds.bbci.co.uk/sport/rss.xml"
+          ],
+          "entertainment": [
+            "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"
+          ],
+          "current_affairs": [
+            "https://feeds.bbci.co.uk/news/politics/rss.xml",
+            "https://feeds.bbci.co.uk/news/business/rss.xml",
+            "https://feeds.bbci.co.uk/news/technology/rss.xml"
+          ],
+          "other": [
+            "https://feeds.bbci.co.uk/news/rss.xml"
+          ]
+        }
+      },
+      "creator": {
+        "articles_per_call": 6,
+        "candidates_per_article": 4,
+        "layouts": 1200,
+        "refine_steps": 400,
+        "max_words_per_article": 1,
+        "review_attempts": 8
+      },
+      "player": {
+        "guesses_per_turn": 3
+      }
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "news_date": "2026-12-26",
+      "policy_version_used": 0,
+      "plan_used": {
+        "headline_words": 5,
+        "body_words": {
+          "sports": 1,
+          "entertainment": 1,
+          "current_affairs": 1
+        },
+        "clue_level": 1
+      },
+      "metrics": {
+        "words_solved": {
+          "sports_fan": 5,
+          "entertainment_fan": 2,
+          "current_affairs_fan": 5
+        },
+        "gave_up": {
+          "sports_fan": true,
+          "entertainment_fan": true,
+          "current_affairs_fan": false
+        },
+        "assessment": {
+          "sports_fan": "on_target",
+          "entertainment_fan": "too_hard",
+          "current_affairs_fan": "on_target"
+        },
+        "mean_words_solved": 4.0,
+        "mean_distance_from_target": 1.0,
+        "share_on_target": 0.67,
+        "share_too_hard": 0.33,
+        "share_too_easy": 0.0
+      },
+      "predicted_words_solved": {
+        "sports_fan": 4.71,
+        "entertainment_fan": 4.61,
+        "current_affairs_fan": 4.72
+      },
+      "prediction": {
+        "attempts": 24,
+        "log_loss_policy": 0.525,
+        "log_loss_untrained": 0.525
+      },
+      "observed_issues": [
+        "sports_fan solved 5 (on_target): 4 of 4 answers they had read about in full, 1 of 1 answers seen only in a headline, 0 of 3 answers missing from everything they read; gave up with 0 words untried",
+        "entertainment_fan solved 2 (too_hard): 1 of 2 answers they had read about in full, 1 of 4 answers seen only in a headline, 0 of 2 answers missing from everything they read; gave up with 0 words untried",
+        "current_affairs_fan solved 5 (on_target): 2 of 2 answers they had read about in full, 3 of 4 answers seen only in a headline, 0 of 2 answers missing from everything they read",
+        "8 of 12 misses were blanks (no idea), 4 were wrong guesses (clue pointed elsewhere)"
+      ],
+      "parameters_changed": [
+        {
+          "parameter": "plan.headline_words",
+          "from": 5,
+          "to": 6,
+          "reason": "best predicted chance of all three personas landing on 5 or 6 under the updated beliefs below"
+        },
+        {
+          "parameter": "plan.body_only_words.sports",
+          "from": 1,
+          "to": 0,
+          "reason": "best predicted chance of all three personas landing on 5 or 6 under the updated beliefs below"
+        },
+        {
+          "parameter": "plan.body_only_words.entertainment",
+          "from": 1,
+          "to": 2,
+          "reason": "best predicted chance of all three personas landing on 5 or 6 under the updated beliefs below"
+        },
+        {
+          "parameter": "plan.body_only_words.current_affairs",
+          "from": 1,
+          "to": 0,
+          "reason": "best predicted chance of all three personas landing on 5 or 6 under the updated beliefs below"
+        },
+        {
+          "parameter": "plan.clue_level",
+          "from": "standard",
+          "to": "direct",
+          "reason": "best predicted chance of all three personas landing on 5 or 6 under the updated beliefs below"
+        },
+        {
+          "parameter": "belief.base",
+          "from": -0.5,
+          "to": -1.13,
+          "reason": "attempts where this applies: 12 of 24 solved, 14.2 expected"
+        },
+        {
+          "parameter": "belief.read_article",
+          "from": 1.5,
+          "to": 2.0,
+          "reason": "attempts where this applies: 7 of 8 solved, 6.2 expected"
+        },
+        {
+          "parameter": "belief.in_headline",
+          "from": 1.0,
+          "to": 0.83,
+          "reason": "attempts where this applies: 10 of 15 solved, 11.1 expected"
+        },
+        {
+          "parameter": "belief.sports_fan",
+          "from": 0.0,
+          "to": 0.1,
+          "reason": "attempts where this applies: 5 of 8 solved, 4.8 expected"
+        },
+        {
+          "parameter": "belief.entertainment_fan",
+          "from": 0.0,
+          "to": -0.44,
+          "reason": "attempts where this applies: 2 of 8 solved, 4.7 expected"
+        },
+        {
+          "parameter": "belief.current_affairs_fan",
+          "from": 0.0,
+          "to": 0.24,
+          "reason": "attempts where this applies: 5 of 8 solved, 4.7 expected"
+        }
+      ],
+      "policy_version_after": 1,
+      "plan_after": {
+        "headline_words": 6,
+        "body_words": {
+          "sports": 0,
+          "entertainment": 2,
+          "current_affairs": 0
+        },
+        "clue_level": 0
+      },
+      "next_round": {
+        "distance_from_target_now": 1.0,
+        "distance_from_target_next": 0.0,
+        "result": "closer to target"
+      }
+    },
+    {
+      "round": 2,
+      "news_date": "2026-12-27",
+      "policy_version_used": 1,
+      "plan_used": {
+        "headline_words": 6,
+        "body_words": {
+          "sports": 0,
+          "entertainment": 2,
+          "current_affairs": 0
+        },
+        "clue_level": 0
+      },
+      "metrics": {
+        "words_solved": {
+          "sports_fan": 5,
+          "entertainment_fan": 6,
+          "current_affairs_fan": 6
+        },
+        "gave_up": {
+          "sports_fan": false,
+          "entertainment_fan": false,
+          "current_affairs_fan": false
+        },
+        "assessment": {
+          "sports_fan": "on_target",
+          "entertainment_fan": "on_target",
+          "current_affairs_fan": "on_target"
+        },
+        "mean_words_solved": 5.67,
+        "mean_distance_from_target": 0.0,
+        "share_on_target": 1.0,
+        "share_too_hard": 0.0,
+        "share_too_easy": 0.0
+      },
+      "predicted_words_solved": {
+        "sports_fan": 4.94,
+        "entertainment_fan": 4.83,
+        "current_affairs_fan": 4.91
+      },
+      "prediction": {
+        "attempts": 24,
+        "log_loss_policy": 0.559,
+        "log_loss_untrained": 0.484
+      },
+      "observed_issues": [
+        "sports_fan solved 5 (on_target): 2 of 4 answers they had read about in full, 2 of 2 answers seen only in a headline, 1 of 2 answers missing from everything they read",
+        "entertainment_fan solved 6 (on_target): 4 of 5 answers they had read about in full, 2 of 2 answers seen only in a headline, 0 of 1 answers missing from everything they read",
+        "current_affairs_fan solved 6 (on_target): 2 of 3 answers they had read about in full, 3 of 3 answers seen only in a headline, 1 of 2 answers missing from everything they read",
+        "4 of 7 misses were blanks (no idea), 3 were wrong guesses (clue pointed elsewhere)"
+      ],
+      "parameters_changed": [
+        {
+          "parameter": "belief.read_article",
+          "from": 2.0,
+          "to": 1.21,
+          "reason": "attempts where this applies: 8 of 12 solved, 9.6 expected"
+        },
+        {
+          "parameter": "belief.in_headline",
+          "from": 0.83,
+          "to": 1.33,
+          "reason": "attempts where this applies: 14 of 15 solved, 10.5 expected"
+        },
+        {
+          "parameter": "belief.familiarity",
+          "from": 0.36,
+          "to": 0.63,
+          "reason": "attempts where this applies: 17 of 18 solved, 12.4 expected"
+        },
+        {
+          "parameter": "belief.length",
+          "from": 0.02,
+          "to": 0.42,
+          "reason": "attempts where this applies: 9 of 9 solved, 5.8 expected"
+        },
+        {
+          "parameter": "belief.crossings",
+          "from": 0.24,
+          "to": 0.46,
+          "reason": "attempts where this applies: 11 of 15 solved, 10.4 expected"
+        },
+        {
+          "parameter": "belief.sports_fan",
+          "from": 0.1,
+          "to": -0.02,
+          "reason": "attempts where this applies: 5 of 8 solved, 5.0 expected"
+        }
+      ],
+      "policy_version_after": 2,
+      "plan_after": {
+        "headline_words": 6,
+        "body_words": {
+          "sports": 0,
+          "entertainment": 2,
+          "current_affairs": 0
+        },
+        "clue_level": 0
+      },
+      "next_round": {
+        "distance_from_target_now": 0.0,
+        "distance_from_target_next": 0.33,
+        "result": "further from target"
+      }
+    },
+    {
+      "round": 3,
+      "news_date": "2026-12-28",
+      "policy_version_used": 2,
+      "plan_used": {
+        "headline_words": 6,
+        "body_words": {
+          "sports": 0,
+          "entertainment": 2,
+          "current_affairs": 0
+        },
+        "clue_level": 0
+      },
+      "metrics": {
+        "words_solved": {
+          "sports_fan": 6,
+          "entertainment_fan": 4,
+          "current_affairs_fan": 6
+        },
+        "gave_up": {
+          "sports_fan": false,
+          "entertainment_fan": true,
+          "current_affairs_fan": false
+        },
+        "assessment": {
+          "sports_fan": "on_target",
+          "entertainment_fan": "too_hard",
+          "current_affairs_fan": "on_target"
+        },
+        "mean_words_solved": 5.33,
+        "mean_distance_from_target": 0.33,
+        "share_on_target": 0.67,
+        "share_too_hard": 0.33,
+        "share_too_easy": 0.0
+      },
+      "predicted_words_solved": {
+        "sports_fan": 5.1,
+        "entertainment_fan": 5.19,
+        "current_affairs_fan": 5.56
+      },
+      "prediction": {
+        "attempts": 24,
+        "log_loss_policy": 0.351,
+        "log_loss_untrained": 0.389
+      },
+      "observed_issues": [
+        "sports_fan solved 6 (on_target): 2 of 2 answers they had read about in full, 4 of 5 answers seen only in a headline, 0 of 1 answers missing from everything they read",
+        "entertainment_fan solved 4 (too_hard): 4 of 4 answers they had read about in full, 0 of 2 answers seen only in a headline, 0 of 2 answers missing from everything they read; gave up with 0 words untried",
+        "current_affairs_fan solved 6 (on_target): 3 of 3 answers they had read about in full, 3 of 3 answers seen only in a headline, 0 of 2 answers missing from everything they read",
+        "2 of 8 misses were blanks (no idea), 6 were wrong guesses (clue pointed elsewhere)"
+      ],
+      "parameters_changed": [
+        {
+          "parameter": "belief.base",
+          "from": -1.16,
+          "to": -1.36,
+          "reason": "attempts where this applies: 16 of 24 solved, 15.9 expected"
+        },
+        {
+          "parameter": "belief.read_article",
+          "from": 1.21,
+          "to": 1.63,
+          "reason": "attempts where this applies: 9 of 9 solved, 7.6 expected"
+        },
+        {
+          "parameter": "belief.crossings",
+          "from": 0.46,
+          "to": 0.62,
+          "reason": "attempts where this applies: 12 of 15 solved, 10.8 expected"
+        },
+        {
+          "parameter": "belief.sports_fan",
+          "from": -0.02,
+          "to": 0.09,
+          "reason": "attempts where this applies: 6 of 8 solved, 5.2 expected"
+        },
+        {
+          "parameter": "belief.entertainment_fan",
+          "from": -0.35,
+          "to": -0.56,
+          "reason": "attempts where this applies: 4 of 8 solved, 5.2 expected"
+        }
+      ],
+      "policy_version_after": 3,
+      "plan_after": {
+        "headline_words": 6,
+        "body_words": {
+          "sports": 0,
+          "entertainment": 2,
+          "current_affairs": 0
+        },
+        "clue_level": 0
+      },
+      "next_round": {
+        "distance_from_target_now": 0.33,
+        "distance_from_target_next": 0.33,
+        "result": "same distance"
+      }
+    },
+    {
+      "round": 4,
+      "news_date": "2026-12-29",
+      "policy_version_used": 3,
+      "plan_used": {
+        "headline_words": 6,
+        "body_words": {
+          "sports": 0,
+          "entertainment": 2,
+          "current_affairs": 0
+        },
+        "clue_level": 0
+      },
+      "metrics": {
+        "words_solved": {
+          "sports_fan": 5,
+          "entertainment_fan": 7,
+          "current_affairs_fan": 6
+        },
+        "gave_up": {
+          "sports_fan": false,
+          "entertainment_fan": false,
+          "current_affairs_fan": false
+        },
+        "assessment": {
+          "sports_fan": "on_target",
+          "entertainment_fan": "too_easy",
+          "current_affairs_fan": "on_target"
+        },
+        "mean_words_solved": 6.0,
+        "mean_distance_from_target": 0.33,
+        "share_on_target": 0.67,
+        "share_too_hard": 0.0,
+        "share_too_easy": 0.33
+      },
+      "predicted_words_solved": {
+        "sports_fan": 5.51,
+        "entertainment_fan": 5.09,
+        "current_affairs_fan": 5.36
+      },
+      "prediction": {
+        "attempts": 24,
+        "log_loss_policy": 0.462,
+        "log_loss_untrained": 0.439
+      },
+      "observed_issues": [
+        "sports_fan solved 5 (on_target): 3 of 4 answers they had read about in full, 2 of 2 answers seen only in a headline, 0 of 2 answers missing from everything they read",
+        "entertainment_fan solved 7 (too_easy): 4 of 4 answers they had read about in full, 3 of 3 answers seen only in a headline, 0 of 1 answers missing from everything they read",
+        "current_affairs_fan solved 6 (on_target): 1 of 1 answers they had read about in full, 4 of 5 answers seen only in a headline, 1 of 2 answers missing from everything they read",
+        "5 of 6 misses were blanks (no idea), 1 were wrong guesses (clue pointed elsewhere)"
+      ],
+      "parameters_changed": [
+        {
+          "parameter": "belief.base",
+          "from": -1.36,
+          "to": -1.19,
+          "reason": "attempts where this applies: 18 of 24 solved, 16.0 expected"
+        },
+        {
+          "parameter": "belief.familiarity",
+          "from": 0.62,
+          "to": 0.5,
+          "reason": "attempts where this applies: 17 of 21 solved, 15.6 expected"
+        },
+        {
+          "parameter": "belief.sports_fan",
+          "from": 0.09,
+          "to": -0.07,
+          "reason": "attempts where this applies: 5 of 8 solved, 5.5 expected"
+        },
+        {
+          "parameter": "belief.entertainment_fan",
+          "from": -0.56,
+          "to": -0.38,
+          "reason": "attempts where this applies: 7 of 8 solved, 5.1 expected"
+        }
+      ],
+      "policy_version_after": 4,
+      "plan_after": {
+        "headline_words": 6,
+        "body_words": {
+          "sports": 0,
+          "entertainment": 2,
+          "current_affairs": 0
+        },
+        "clue_level": 0
+      },
+      "next_round": {
+        "distance_from_target_now": 0.33,
+        "distance_from_target_next": 0.67,
+        "result": "further from target"
+      }
+    },
+    {
+      "round": 5,
+      "news_date": "2026-12-30",
+      "policy_version_used": 4,
+      "plan_used": {
+        "headline_words": 6,
+        "body_words": {
+          "sports": 0,
+          "entertainment": 2,
+          "current_affairs": 0
+        },
+        "clue_level": 0
+      },
+      "metrics": {
+        "words_solved": {
+          "sports_fan": 3,
+          "entertainment_fan": 5,
+          "current_affairs_fan": 5
+        },
+        "gave_up": {
+          "sports_fan": true,
+          "entertainment_fan": false,
+          "current_affairs_fan": false
+        },
+        "assessment": {
+          "sports_fan": "too_hard",
+          "entertainment_fan": "on_target",
+          "current_affairs_fan": "on_target"
+        },
+        "mean_words_solved": 4.33,
+        "mean_distance_from_target": 0.67,
+        "share_on_target": 0.67,
+        "share_too_hard": 0.33,
+        "share_too_easy": 0.0
+      },
+      "predicted_words_solved": {
+        "sports_fan": 5.52,
+        "entertainment_fan": 4.94,
+        "current_affairs_fan": 5.65
+      },
+      "prediction": {
+        "attempts": 23,
+        "log_loss_policy": 0.624,
+        "log_loss_untrained": 0.578
+      },
+      "observed_issues": [
+        "sports_fan solved 3 (too_hard): 2 of 4 answers they had read about in full, 1 of 2 answers seen only in a headline, 0 of 1 answers missing from everything they read; gave up with 1 words untried",
+        "entertainment_fan solved 5 (on_target): 3 of 3 answers they had read about in full, 2 of 4 answers seen only in a headline, 0 of 1 answers missing from everything they read",
+        "current_affairs_fan solved 5 (on_target): 3 of 3 answers they had read about in full, 2 of 3 answers seen only in a headline, 0 of 2 answers missing from everything they read",
+        "2 of 10 misses were blanks (no idea), 8 were wrong guesses (clue pointed elsewhere)"
+      ],
+      "parameters_changed": [
+        {
+          "parameter": "plan.body_only_words.sports",
+          "from": 0,
+          "to": 1,
+          "reason": "best predicted chance of all three personas landing on 5 or 6 under the updated beliefs below"
+        },
+        {
+          "parameter": "plan.body_only_words.entertainment",
+          "from": 2,
+          "to": 1,
+          "reason": "best predicted chance of all three personas landing on 5 or 6 under the updated beliefs below"
+        },
+        {
+          "parameter": "belief.base",
+          "from": -1.19,
+          "to": -1.08,
+          "reason": "attempts where this applies: 13 of 23 solved, 15.4 expected"
+        },
+        {
+          "parameter": "belief.in_headline",
+          "from": 1.35,
+          "to": 1.05,
+          "reason": "attempts where this applies: 11 of 17 solved, 13.8 expected"
+        },
+        {
+          "parameter": "belief.clue_obliqueness",
+          "from": -0.47,
+          "to": -0.62,
+          "reason": "attempts where this applies: 2 of 6 solved, 1.6 expected"
+        },
+        {
+          "parameter": "belief.sports_fan",
+          "from": -0.07,
+          "to": -0.18,
+          "reason": "attempts where this applies: 3 of 7 solved, 4.7 expected"
+        },
+        {
+          "parameter": "belief.entertainment_fan",
+          "from": -0.38,
+          "to": -0.27,
+          "reason": "attempts where this applies: 5 of 8 solved, 5.0 expected"
+        }
+      ],
+      "policy_version_after": 5,
+      "plan_after": {
+        "headline_words": 6,
+        "body_words": {
+          "sports": 1,
+          "entertainment": 1,
+          "current_affairs": 0
+        },
+        "clue_level": 0
+      },
+      "next_round": null
+    }
+  ]
+}

@@ -5,7 +5,7 @@
 | Learning method | Bayesian logistic model, refitted each round | Reinforcement learning or bandits: five rounds are far too few. An LLM rewriting its own prompt: cannot be measured or explained, and drifts |
 | Grid | Randomised construction with restarts, then remove-and-refill | LLM-drawn grids: unreliable. Exact constraint solver: finds *a* grid, but the need is many valid grids to choose from by difficulty |
 | News | The Guardian's archive API | RSS only: holds a day or two, so five past days are unreachable. Scraping: fragile |
-| Models | Gemini 3.8 Flash creates, 3.5 Flash-Lite plays | One large model for both: most calls are player calls, which are simple and need to be cheap |
+| Models | Gemini 3.5 Flash-Lite for both, more thinking for the creator | Gemini 3.8 Flash as creator, the first plan: its free tier was reported as about 20 requests a day, and training needs more than 30 creator calls |
 | Orchestration | Plain Python | LangGraph, LangChain: the flow is one fixed loop, so a framework adds dependencies and no capability |
 | Clues | Written in the same call as answers, at three levels | A separate clue call: resends the same articles. Three levels also give the learner a difficulty dial that costs no extra call |
 
@@ -60,6 +60,17 @@ of distance remains even with correct beliefs, because solving is random. So the
 the wrong way by chance, and the real run is judged on prediction loss as well.
 
 This is a test of the algorithm, not evidence about the real creator.
+
+## What the real run showed
+
+No measurable improvement; the numbers are in the README. Two causes are visible in the data:
+
+- **The starting beliefs were already close.** Over five rounds the untrained policy expected 38.8 of 48 solves on words a
+  persona had read about, and 40 happened. For words seen only in a headline it expected 31.3 of 45, and 33 happened. Its clear error was
+  words the persona had not seen at all: 8.0 of 26 expected, 3 solved. The simulation above shows that learning gains nothing when beliefs start out right.
+- **The player is noisy.** It runs at the provider's default temperature. Identical puzzles gave scores up to 5 words apart.
+
+Clue rules were tightened before round 1 on December 19 and 20, days outside the experiment. Nothing was edited during the five rounds.
 
 ## Alternatives for the player
 

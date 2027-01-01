@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-29",
+  "grid": [
+    "CHELSEA##",
+    "#O#I#####",
+    "#LONDON##",
+    "#M#N###I#",
+    "#EVERTON#",
+    "#S#Y#O#E#",
+    "#####S#O#",
+    "#####C#S#",
+    "#JARMAN##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CHELSEA",
+      "clue": "Premier League football team that played Charlton in an FA Cup third round match",
+      "topic": "sports",
+      "source": {
+        "title": "Tom Jenkins’s best sport photographs of 2026",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/29/tom-jenkinss-best-sport-photographs-of-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "HOLMES",
+      "clue": "Jailed Theranos founder serving a 10-year sentence",
+      "topic": "other",
+      "source": {
+        "title": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "LINNEY",
+      "clue": "An actress sparkling in a droll drama about life after a Parkinson's diagnosis",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Rhys Ifans and Laura Linney star in a deeply touching Parkinson’s story",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/tv-tonight-rhys-ifans-and-laura-linney-star-in-a-deeply-touching-parkinsons-story",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "LONDON",
+      "clue": "Capital city with a net loss of about 1.8 million domestic residents",
+      "topic": "current_affairs",
+      "source": {
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "INEOS",
+      "clue": "Major chemical polluter linked significantly to ethylene oxide manufacturing",
+      "topic": "other",
+      "source": {
+        "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "EVERTON",
+      "clue": "Merseyside football club managed by David Moyes",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "TOSCA",
+      "clue": "Work presented by the NBC Opera Theater in January 1955",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "JARMAN",
+      "clue": "Impey, the player Sam Mitchell held a soft spot for",
+      "topic": "sports",
+      "source": {
+        "title": "Jarman Impey: outpouring of grief is testament to him as a human and an athlete | Jonathan Horn",
+        "url": "https://www.theguardian.com/sport/blog/2026/dec/30/jarman-impey-outpouring-grief-testament-human-athlete",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "6A",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "8A",
+          "guess": "JARMAN"
+        },
+        {
+          "word": "4A",
+          "guess": "LONDONN"
+        },
+        {
+          "word": "2D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "3D",
+          "guess": "LINNEY"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "LINNEY"
+        },
+        {
+          "word": "7D",
+          "guess": "TOSCA"
+        },
+        {
+          "word": "2D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "4A",
+          "guess": "LONDON"
+        },
+        {
+          "word": "8A",
+          "guess": "JARMAN"
+        },
+        {
+          "word": "1A",
+          "guess": "CHELSEA"
+        },
+        {
+          "word": "6A",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "LONDON"
+        },
+        {
+          "word": "2D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "3D",
+          "guess": "LINNEY"
+        },
+        {
+          "word": "8A",
+          "guess": "JARMAN"
+        },
+        {
+          "word": "6A",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "INEOS"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

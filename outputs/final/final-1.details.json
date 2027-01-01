@@ -1,0 +1,356 @@
+{
+  "policy_version": 5,
+  "predicted_words_solved": {
+    "sports_fan": 5.08,
+    "entertainment_fan": 5.05,
+    "current_affairs_fan": 5.66
+  },
+  "predicted_chance_on_target": 0.607,
+  "creation": {
+    "candidates": 88,
+    "rejected_candidates": {
+      "evidence_not_verbatim": 8,
+      "bad_answer": 10,
+      "duplicate_answer": 2
+    },
+    "clues_sent_back": [
+      {
+        "answer": "RACE",
+        "clue": "Artificial intelligence competition that Google pushed children into joining",
+        "reason": "Article states children were subjected to AI, not joining competitions."
+      }
+    ],
+    "review_attempts": 2
+  },
+  "word_traits": {
+    "1D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.4
+    },
+    "2D": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 0,
+      "crossed_share": 0.33
+    },
+    "3A": {
+      "in_headline": true,
+      "read_in_full_by": [],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.25
+    },
+    "4A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan",
+        "sports_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 1,
+      "crossed_share": 0.5
+    },
+    "5D": {
+      "in_headline": false,
+      "read_in_full_by": [],
+      "familiarity": 3,
+      "clue_level": 1,
+      "crossed_share": 0.17
+    },
+    "6A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 2,
+      "clue_level": 2,
+      "crossed_share": 0.4
+    },
+    "7D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.67
+    },
+    "8A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "entertainment_fan",
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.25
+    }
+  },
+  "play_records": [
+    {
+      "persona": "sports_fan",
+      "miss_limit": 3,
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BROOKS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "BOOT",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "SHOOTING",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "GLASS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "BRABY",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "7D",
+          "guess": "EVE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "TEXT",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "TALYSN",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 4,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "miss_limit": 4,
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GLASS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "BOOT",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "SCOTTISH",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "7D",
+          "guess": "EVE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "ROSSO",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "LIST",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 3,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 4,
+          "words_solved": 3,
+          "gave_up": true
+        }
+      ],
+      "unattempted": [],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "miss_limit": 6,
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MOSEY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "7D",
+          "guess": "EVE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "BOOT",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "GLASS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "SCRAMBLE",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "TARREN",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "BEST",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  "player_usage": {
+    "calls": 9,
+    "cache_hits": 0,
+    "input_tokens": 50277,
+    "output_tokens": 1804
+  },
+  "creator_usage_so_far": {
+    "calls": 7,
+    "cache_hits": 0,
+    "input_tokens": 27417,
+    "output_tokens": 29266
+  }
+}

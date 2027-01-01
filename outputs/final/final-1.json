@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##G###B##",
+    "MILITARY#",
+    "##A###O##",
+    "##S##BOOT",
+    "MOSEY#K#R",
+    "###V##S#Y",
+    "##BEST##F",
+    "########A",
+    "########N"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "GLASS",
+      "clue": "Philip, composer whose music the author seeks out",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "BROOKS",
+      "clue": "Player who provided the breakthrough in the 2-0 win",
+      "topic": "sports",
+      "source": {
+        "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
+        "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "MILITARY",
+      "clue": "Commanders were authorised by coalition ministers to intercept aircraft",
+      "topic": "other",
+      "source": {
+        "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+        "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 6,
+      "answer": "BOOT",
+      "clue": "Award pursued by leading goalscorers in the 2026-27 season",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League top scorers 2026-27: who is leading race for the golden boot?",
+        "url": "https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "TRYFAN",
+      "clue": "Welsh mountain featured in the author's local landscape",
+      "topic": "other",
+      "source": {
+        "title": "Country diary: Every time I come home, the slate heaps are a little bit smaller | Eben Muse",
+        "url": "https://www.theguardian.com/environment/2026/dec/31/country-diary-every-time-i-come-home-the-slate-heaps-are-a-little-bit-smaller",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "MOSEY",
+      "clue": "Ex-broadcaster perplexed by putting traditional radio behind a digital paywall",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK challenged over BBC paywall plans",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "EVE",
+      "clue": "Night before the start of a new year",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Year’s Eve TV: which party will you bring in 2027 with?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "BEST",
+      "clue": "The top, worst, and weirdest moments of 2026 athletics were cataloged",
+      "topic": "sports",
+      "source": {
+        "title": "The best, worst and weirdest of American sports in 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BROOKS"
+        },
+        {
+          "word": "4A",
+          "guess": "BOOT"
+        },
+        {
+          "word": "3A",
+          "guess": "SHOOTING"
+        },
+        {
+          "word": "1D",
+          "guess": "GLASS"
+        },
+        {
+          "word": "6A",
+          "guess": "BRABY"
+        },
+        {
+          "word": "7D",
+          "guess": "EVE"
+        },
+        {
+          "word": "8A",
+          "guess": "TEXT"
+        },
+        {
+          "word": "5D",
+          "guess": "TALYSN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GLASS"
+        },
+        {
+          "word": "4A",
+          "guess": "BOOT"
+        },
+        {
+          "word": "3A",
+          "guess": "SCOTTISH"
+        },
+        {
+          "word": "7D",
+          "guess": "EVE"
+        },
+        {
+          "word": "6A",
+          "guess": "ROSSO"
+        },
+        {
+          "word": "8A",
+          "guess": "LIST"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MOSEY"
+        },
+        {
+          "word": "7D",
+          "guess": "EVE"
+        },
+        {
+          "word": "4A",
+          "guess": "BOOT"
+        },
+        {
+          "word": "1D",
+          "guess": "GLASS"
+        },
+        {
+          "word": "3A",
+          "guess": "SCRAMBLE"
+        },
+        {
+          "word": "5D",
+          "guess": "TARREN"
+        },
+        {
+          "word": "8A",
+          "guess": "BEST"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

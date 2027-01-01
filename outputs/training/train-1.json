@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "CORTONA##",
+    "##O######",
+    "#FOREST#F",
+    "##T##O##A",
+    "###CENSUS",
+    "#####G##H",
+    "#SPURS##I",
+    "########O",
+    "CHRISTIAN"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CORTONA",
+      "clue": "Location whose provincial capital for prosecutors is Arezzo",
+      "topic": "other",
+      "source": {
+        "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+        "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ROOT",
+      "clue": "Cricket captain who returned to action after a precautionary scan",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "FOREST",
+      "clue": "Football club facing Mauricio Pochettino's squad",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+        "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "SONGS",
+      "clue": "Musical tracks highlighted in a year-end review",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best songs of 2026 … you might not have heard",
+        "url": "https://www.theguardian.com/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "FASHION",
+      "clue": "Industry bankrolled by Silicon Valley tech moguls",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "CENSUS",
+      "clue": "Statistical counts revealing how few companies use the technology comprehensively",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "SPURS",
+      "clue": "North London football team that secured a scrappy win",
+      "topic": "sports",
+      "source": {
+        "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+        "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "CHRISTIAN",
+      "clue": "Shy student who found school unresponsive before joining a music program",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "3A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "7A",
+          "guess": "SPURS"
+        },
+        {
+          "word": "4D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "5D",
+          "guess": "FASHION"
+        },
+        {
+          "word": "6A",
+          "guess": "METRICS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "CHRISTIAN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "FASHION"
+        },
+        {
+          "word": "6A",
+          "guess": "CENSUS"
+        },
+        {
+          "word": "7A",
+          "guess": "SPURS"
+        },
+        {
+          "word": "3A",
+          "guess": "SPURS"
+        },
+        {
+          "word": "1A",
+          "guess": "TUSCANY"
+        },
+        {
+          "word": "2D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "4D",
+          "guess": "SONGS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

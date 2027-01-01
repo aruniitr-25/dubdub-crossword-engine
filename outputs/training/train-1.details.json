@@ -1,0 +1,366 @@
+{
+  "policy_version": 0,
+  "predicted_words_solved": {
+    "sports_fan": 4.71,
+    "entertainment_fan": 4.61,
+    "current_affairs_fan": 4.72
+  },
+  "predicted_chance_on_target": 0.468,
+  "creation": {
+    "candidates": 74,
+    "rejected_candidates": {
+      "clue_leaks_answer": 1,
+      "bad_answer": 6,
+      "evidence_not_verbatim": 2,
+      "duplicate_answer": 1
+    },
+    "clues_sent_back": [
+      {
+        "answer": "HARJO",
+        "clue": "Writer-director whose series star Ethan Hawke and Tommy Lee Jones",
+        "reason": "Article calls him a showrunner, not writer-director."
+      },
+      {
+        "answer": "BOXING",
+        "clue": "Day after Christmas associated with major UK high street sales",
+        "reason": "Article does not state it is a day after Christmas."
+      },
+      {
+        "answer": "ISLINGTON",
+        "clue": "Borough featuring a grand assembly hall lined with Hogwarts-like tables",
+        "reason": "Article does not state it is a borough."
+      }
+    ],
+    "review_attempts": 2
+  },
+  "word_traits": {
+    "1A": {
+      "in_headline": false,
+      "read_in_full_by": [],
+      "familiarity": 3,
+      "clue_level": 2,
+      "crossed_share": 0.14
+    },
+    "2D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.5
+    },
+    "3A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.33
+    },
+    "4D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.6
+    },
+    "5D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.29
+    },
+    "6A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 2,
+      "crossed_share": 0.33
+    },
+    "7A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.2
+    },
+    "8A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 3,
+      "clue_level": 2,
+      "crossed_share": 0.11
+    }
+  },
+  "play_records": [
+    {
+      "persona": "sports_fan",
+      "miss_limit": 3,
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ROOT",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "FOREST",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "SPURS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "SONGS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "FASHION",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "METRICS",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 2,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 3,
+          "words_solved": 5,
+          "gave_up": true
+        }
+      ],
+      "unattempted": [],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "miss_limit": 4,
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "CHRISTIAN",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 2,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "FOREST",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 2,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "FOREST",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 3,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 4,
+          "words_solved": 2,
+          "gave_up": true
+        }
+      ],
+      "unattempted": [],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "miss_limit": 6,
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "FASHION",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "CENSUS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "SPURS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "SPURS",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "TUSCANY",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "ROOT",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "SONGS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  "player_usage": {
+    "calls": 9,
+    "cache_hits": 0,
+    "input_tokens": 49534,
+    "output_tokens": 1751
+  },
+  "creator_usage_so_far": {
+    "calls": 7,
+    "cache_hits": 0,
+    "input_tokens": 28020,
+    "output_tokens": 24829
+  }
+}

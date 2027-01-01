@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##FULHAM#",
+    "#######E#",
+    "##W#DEATH",
+    "##I##C#A#",
+    "##L#WORLD",
+    "##D##N###",
+    "#NETWORK#",
+    "#####M###",
+    "GURNEY###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "FULHAM",
+      "clue": "Team that suffered a 2-1 defeat against Arsenal",
+      "topic": "sports",
+      "source": {
+        "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+        "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "METAL",
+      "clue": "Loud, heavy musical genre featured in a retrospective discovery list",
+      "topic": "entertainment",
+      "source": {
+        "title": "Midwest emo, jazz manouche and innards-wobbling metal: the best old music we discovered in 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/30/the-best-old-music-we-discovered-in-2026",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "WILDE",
+      "clue": "Performer playing a couple in crisis with 44-year-old Rogen",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "DEATH",
+      "clue": "Passing of a music legend that prompted nostalgic reader recollections",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+        "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "ECONOMY",
+      "clue": "National financial system facing a cost of living squeeze",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "WORLD",
+      "clue": "Global chess tournament featuring lightning-fast calculation",
+      "topic": "sports",
+      "source": {
+        "title": "British chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "NETWORK",
+      "clue": "Infrastructure being upgraded in the biggest shift since analogue TV",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Landline users to be moved on to emergency backups as BT switches off copper network",
+        "url": "https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GURNEY",
+      "clue": "Darts player who previously burned himself out against Gian",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "8A",
+          "guess": "GURNEY"
+        },
+        {
+          "word": "6A",
+          "guess": "BLITZ"
+        },
+        {
+          "word": "2D",
+          "guess": "METAL"
+        },
+        {
+          "word": "4A",
+          "guess": "SOUL"
+        },
+        {
+          "word": "7A",
+          "guess": "LANDLINE"
+        },
+        {
+          "word": "3D",
+          "guess": "EFIRA"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DEATH"
+        },
+        {
+          "word": "3D",
+          "guess": "WILDE"
+        },
+        {
+          "word": "2D",
+          "guess": "METAL"
+        },
+        {
+          "word": "1A",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "6A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "7A",
+          "guess": "NETWORKS"
+        },
+        {
+          "word": "8A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "NETWORK"
+        },
+        {
+          "word": "1A",
+          "guess": "FULHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "ECONOMY"
+        },
+        {
+          "word": "8A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "6A",
+          "guess": "WORLD"
+        },
+        {
+          "word": "4A",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "2D",
+          "guess": "METAL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

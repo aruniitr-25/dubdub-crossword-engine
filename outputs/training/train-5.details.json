@@ -1,0 +1,346 @@
+{
+  "policy_version": 4,
+  "predicted_words_solved": {
+    "sports_fan": 5.52,
+    "entertainment_fan": 4.94,
+    "current_affairs_fan": 5.65
+  },
+  "predicted_chance_on_target": 0.591,
+  "creation": {
+    "candidates": 84,
+    "rejected_candidates": {
+      "evidence_not_verbatim": 6,
+      "duplicate_answer": 6,
+      "clue_leaks_answer": 1,
+      "bad_answer": 3
+    },
+    "clues_sent_back": [],
+    "review_attempts": 1
+  },
+  "word_traits": {
+    "1A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.17
+    },
+    "2D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.6
+    },
+    "3D": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 2,
+      "crossed_share": 0.2
+    },
+    "4A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan",
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.4
+    },
+    "5D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.57
+    },
+    "6A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.4
+    },
+    "7A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.29
+    },
+    "8A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 3,
+      "clue_level": 2,
+      "crossed_share": 0.17
+    }
+  },
+  "play_records": [
+    {
+      "persona": "sports_fan",
+      "miss_limit": 3,
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FULHAM",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "GURNEY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "BLITZ",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "METAL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "SOUL",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "LANDLINE",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "EFIRA",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 3,
+          "words_solved": 3,
+          "gave_up": true
+        }
+      ],
+      "unattempted": [
+        "5D"
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "miss_limit": 4,
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DEATH",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "WILDE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "METAL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "FULHAM",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "WORLD",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "NETWORKS",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "ANDERSON",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 3,
+          "words_solved": 5,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "miss_limit": 6,
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "NETWORK",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "FULHAM",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "ECONOMY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "ANDERSON",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "WORLD",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "MUSIC",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "METAL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  "player_usage": {
+    "calls": 9,
+    "cache_hits": 0,
+    "input_tokens": 49217,
+    "output_tokens": 1792
+  },
+  "creator_usage_so_far": {
+    "calls": 33,
+    "cache_hits": 0,
+    "input_tokens": 132655,
+    "output_tokens": 124685
+  }
+}

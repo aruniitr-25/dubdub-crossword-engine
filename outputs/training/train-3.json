@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-28",
+  "grid": [
+    "#########",
+    "E########",
+    "NATURE##T",
+    "G#####S#I",
+    "L###D#T#D",
+    "ANIME#R#B",
+    "N###X#I#A",
+    "DRURY#K#L",
+    "####STEEL"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "ENGLAND",
+      "clue": "Team batting through the third day to end on 405 for nine against South Africa",
+      "topic": "sports",
+      "source": {
+        "title": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "NATURE",
+      "clue": "Field paired with climate in a proposed national service",
+      "topic": "other",
+      "source": {
+        "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "TIDBALL",
+      "clue": "Commons representative highlighting a system that is not working",
+      "topic": "other",
+      "source": {
+        "title": "Labour MP urges quick rollout of employment schemes for young disabled people",
+        "url": "https://www.theguardian.com/society/2026/dec/28/labour-mp-marie-tidball-employment-young-disabled-people-milburn-report",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "STRIKE",
+      "clue": "US military operation on Cuba that caused UK government concern",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "DEXYS",
+      "clue": "Band questioning if this is their last stand in five-star albums",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
+        "url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "ANIME",
+      "clue": "Japanese entertainment form seeing a surge in popularity among British teenagers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Popularity of Japanese anime and manga surges among British teenagers",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "DRURY",
+      "clue": "Former West Brom staff member currently leading a League One team",
+      "topic": "sports",
+      "source": {
+        "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+        "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "STEEL",
+      "clue": "Sector struggling with high energy costs and trade disruptions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Steel industry calls on UK government for £2.5bn promised investment",
+        "url": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "7A",
+          "guess": "DRURY"
+        },
+        {
+          "word": "2A",
+          "guess": "NATURE"
+        },
+        {
+          "word": "5D",
+          "guess": "DEXYS"
+        },
+        {
+          "word": "6A",
+          "guess": "ANIME"
+        },
+        {
+          "word": "8A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "4D",
+          "guess": "MANGOE"
+        },
+        {
+          "word": "3D",
+          "guess": "LABOURP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "DEXYS"
+        },
+        {
+          "word": "6A",
+          "guess": "ANIME"
+        },
+        {
+          "word": "8A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "2A",
+          "guess": "NATURE"
+        },
+        {
+          "word": "4D",
+          "guess": "ORANGE"
+        },
+        {
+          "word": "1D",
+          "guess": "PAKISTAN"
+        },
+        {
+          "word": "3D",
+          "guess": "LABOURP"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "4D",
+          "guess": "STRIKE"
+        },
+        {
+          "word": "6A",
+          "guess": "ANIME"
+        },
+        {
+          "word": "5D",
+          "guess": "DEXYS"
+        },
+        {
+          "word": "2A",
+          "guess": "NATURE"
+        },
+        {
+          "word": "7A",
+          "guess": "CORBERAN"
+        },
+        {
+          "word": "1D",
+          "guess": "ENGLAND"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

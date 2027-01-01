@@ -96,11 +96,28 @@ level) and the score that picks the grid.
 | `outputs/final/final-N.json` | **The three puzzles to submit** |
 | `outputs/final_untrained/` | The same three days made by the untrained policy v0, for comparison |
 | `outputs/final_report.md` | Trained against untrained |
+| `outputs/noise.json` | Replays of finished puzzles, from `scripts/replay_noise.py` |
 | `*.details.json` | Per-attempt records, predictions, word traits, LLM usage |
 
 ## Is the improvement real?
 
-Three scores per round are very noisy, so the project measures improvement in three ways:
+**In the real run of January 1, 2027: no measurable improvement.** Real Guardian news, Gemini 3.5 Flash-Lite for both agents.
+
+| Round | News date | Sports | Entertainment | Current affairs | Mean distance from 5 to 6 | Prediction loss (untrained) |
+|---|---|---|---|---|---|---|
+| 1 | Dec 26 | 5 | 2 | 5 | 1.00 | 0.525 (0.525) |
+| 2 | Dec 27 | 5 | 6 | 6 | 0.00 | 0.559 (0.484) |
+| 3 | Dec 28 | 6 | 4 | 6 | 0.33 | 0.351 (0.389) |
+| 4 | Dec 29 | 5 | 7 | 6 | 0.33 | 0.462 (0.439) |
+| 5 | Dec 30 | 3 | 5 | 5 | 0.67 | 0.624 (0.578) |
+
+- Rounds 2 to 5 were closer to target than round 1, but the trained policy did not predict the player better than the
+  untrained one: its loss over those rounds was 0.026 higher, with a standard error of 0.020.
+- Replaying the same puzzle with the same player changes the score. On `train-1` the entertainment fan scored 2, 5, 7 and 3
+  (`outputs/noise.json`). That spread is larger than the differences between rounds.
+- On December 31, the trained creator scored 4, 3, 5 and the untrained one 4, 4, 7. Both are 1.0 from target.
+
+The project measures improvement in three ways:
 
 1. **Distance from target** per round, in the improvement log.
 2. **Prediction loss.** Before each puzzle is played, the current policy and the untrained one both predict every
@@ -117,7 +134,9 @@ Set `llm.provider` in `config/settings.yaml`. `gemini` is the default. `openai_c
 needs one class with a `fetch(day)` method. Responses are cached in `.cache/llm`, so repeating a run with the same
 settings costs no calls.
 
-A puzzle takes about 5 creator calls for reading, 1 or more for clue review, and at most 9 player calls.
+A puzzle takes about 5 creator calls for reading, 1 or more for clue review, and at most 9 player calls. It takes about two
+minutes. The default uses Flash-Lite for both agents because the free tier for Gemini 3.8 Flash was reported as about 20 requests a day, too few for
+five rounds. With a paid key, a larger `creator_model` should write better clues.
 
 ## Tests
 
@@ -132,6 +151,8 @@ impossible grids.
 - Answers are single words of 3 to 9 letters, because the grid is 9 wide. Names such as "New York" are left out.
 - "Politics, business, tech" is read strictly: world, science and UK general news count as "other", headlines only.
 - Five rounds give at most 120 attempts. That calibrates a small model; it cannot prove a trend in the scores.
+- Creator and player use the same model, so the player may find the creator's wording easier than a person would.
+- Some clues are still vague or clumsy. The automatic reviewer uses the same small model and lets some through.
 - An LLM player knows more than a real fan and never gets bored. See the one-page note.
 - LLM output varies between uncached runs, so a fresh run will not reproduce the same puzzles. Grid search, learning and
   scoring are deterministic given the same LLM output.

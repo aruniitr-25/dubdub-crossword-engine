@@ -1,0 +1,349 @@
+{
+  "policy_version": 3,
+  "predicted_words_solved": {
+    "sports_fan": 5.51,
+    "entertainment_fan": 5.09,
+    "current_affairs_fan": 5.36
+  },
+  "predicted_chance_on_target": 0.616,
+  "creation": {
+    "candidates": 79,
+    "rejected_candidates": {
+      "bad_answer": 6,
+      "evidence_not_verbatim": 5,
+      "duplicate_answer": 4
+    },
+    "clues_sent_back": [],
+    "review_attempts": 1
+  },
+  "word_traits": {
+    "1A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.29
+    },
+    "2D": {
+      "in_headline": true,
+      "read_in_full_by": [],
+      "familiarity": 4,
+      "clue_level": 1,
+      "crossed_share": 0.5
+    },
+    "3D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.5
+    },
+    "4A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "entertainment_fan",
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.33
+    },
+    "5D": {
+      "in_headline": false,
+      "read_in_full_by": [],
+      "familiarity": 3,
+      "clue_level": 2,
+      "crossed_share": 0.2
+    },
+    "6A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.57
+    },
+    "7D": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 2,
+      "crossed_share": 0.4
+    },
+    "8A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan",
+        "sports_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 0,
+      "crossed_share": 0.17
+    }
+  },
+  "play_records": [
+    {
+      "persona": "sports_fan",
+      "miss_limit": 3,
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "CHELSEA",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "EVERTON",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "JARMAN",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "LONDONN",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "HOLMES",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "LINNEY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "7D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 2,
+          "words_solved": 5,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "miss_limit": 4,
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "LINNEY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "7D",
+          "guess": "TOSCA",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "HOLMES",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "LONDON",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "JARMAN",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "CHELSEA",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "EVERTON",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 7,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 7,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "miss_limit": 6,
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "LONDON",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "HOLMES",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "LINNEY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "JARMAN",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "EVERTON",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "INEOS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "7D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 6,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "player_usage": {
+    "calls": 9,
+    "cache_hits": 0,
+    "input_tokens": 50111,
+    "output_tokens": 1808
+  },
+  "creator_usage_so_far": {
+    "calls": 27,
+    "cache_hits": 0,
+    "input_tokens": 107920,
+    "output_tokens": 94834
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "policy_version": 1,
+  "predicted_words_solved": {
+    "sports_fan": 4.94,
+    "entertainment_fan": 4.83,
+    "current_affairs_fan": 4.91
+  },
+  "predicted_chance_on_target": 0.509,
+  "creation": {
+    "candidates": 63,
+    "rejected_candidates": {
+      "bad_answer": 8,
+      "evidence_not_verbatim": 7,
+      "duplicate_answer": 2
+    },
+    "clues_sent_back": [
+      {
+        "answer": "TRACK",
+        "clue": "A speedy path for a railway line",
+        "reason": "Definition of track not stated in the text."
+      },
+      {
+        "answer": "TRACK",
+        "clue": "Iron path where an international fleet prepares",
+        "reason": "Track is not mentioned in the article text."
+      },
+      {
+        "answer": "YORK",
+        "clue": "City where Paul Skenes proposed to Livvy Dunne on a holiday-decorated rooftop",
+        "reason": "The city is New York, not just York."
+      }
+    ],
+    "review_attempts": 3
+  },
+  "word_traits": {
+    "1A": {
+      "in_headline": false,
+      "read_in_full_by": [],
+      "familiarity": 3,
+      "clue_level": 2,
+      "crossed_share": 0.2
+    },
+    "1D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 2,
+      "crossed_share": 0.67
+    },
+    "2D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.14
+    },
+    "3A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "entertainment_fan",
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.33
+    },
+    "4D": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.43
+    },
+    "5A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 1,
+      "crossed_share": 0.22
+    },
+    "6D": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "entertainment_fan",
+        "sports_fan"
+      ],
+      "familiarity": 2,
+      "clue_level": 1,
+      "crossed_share": 0.33
+    },
+    "7A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.33
+    }
+  },
+  "play_records": [
+    {
+      "persona": "sports_fan",
+      "miss_limit": 3,
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ARSENAL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "GUS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "BOXING",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "GALIT",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "NETFLIX",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "5A",
+          "guess": "WHITTAKER",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 2,
+          "words_solved": 5,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "miss_limit": 4,
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SARAH",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 0,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "NETFLIX",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "5A",
+          "guess": "WHITTAKER",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "GUS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "ARSENAL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "BOXING",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "SYDNEY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "6D",
+          "guess": "BOB",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 6,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "miss_limit": 6,
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SYDNEY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "BOXING",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "5A",
+          "guess": "WHITTAKER",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "GUS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "ARSENAL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "NETFLIX",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 6,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "player_usage": {
+    "calls": 9,
+    "cache_hits": 0,
+    "input_tokens": 48471,
+    "output_tokens": 1830
+  },
+  "creator_usage_so_far": {
+    "calls": 15,
+    "cache_hits": 0,
+    "input_tokens": 58952,
+    "output_tokens": 46258
+  }
+}

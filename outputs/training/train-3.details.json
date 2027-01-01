@@ -1,0 +1,350 @@
+{
+  "policy_version": 2,
+  "predicted_words_solved": {
+    "sports_fan": 5.1,
+    "entertainment_fan": 5.19,
+    "current_affairs_fan": 5.56
+  },
+  "predicted_chance_on_target": 0.648,
+  "creation": {
+    "candidates": 78,
+    "rejected_candidates": {
+      "bad_answer": 13,
+      "evidence_not_verbatim": 4,
+      "duplicate_answer": 1
+    },
+    "clues_sent_back": [],
+    "review_attempts": 1
+  },
+  "word_traits": {
+    "1D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.43
+    },
+    "2A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.17
+    },
+    "3D": {
+      "in_headline": false,
+      "read_in_full_by": [],
+      "familiarity": 2,
+      "clue_level": 2,
+      "crossed_share": 0.14
+    },
+    "4D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.17
+    },
+    "5D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 0,
+      "crossed_share": 0.6
+    },
+    "6A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.4
+    },
+    "7A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 2,
+      "clue_level": 2,
+      "crossed_share": 0.4
+    },
+    "8A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.6
+    }
+  },
+  "play_records": [
+    {
+      "persona": "sports_fan",
+      "miss_limit": 3,
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ENGLAND",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "DRURY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "2A",
+          "guess": "NATURE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "DEXYS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "ANIME",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "STEEL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "MANGOE",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "LABOURP",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 6,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "miss_limit": 4,
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "DEXYS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "ANIME",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "STEEL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "2A",
+          "guess": "NATURE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "ORANGE",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "PAKISTAN",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "LABOURP",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 3,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 4,
+          "words_solved": 4,
+          "gave_up": true
+        }
+      ],
+      "unattempted": [],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "miss_limit": 6,
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "STEEL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "STRIKE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "ANIME",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "DEXYS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "2A",
+          "guess": "NATURE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "CORBERAN",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "ENGLAND",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 6,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "player_usage": {
+    "calls": 9,
+    "cache_hits": 0,
+    "input_tokens": 48591,
+    "output_tokens": 1945
+  },
+  "creator_usage_so_far": {
+    "calls": 21,
+    "cache_hits": 0,
+    "input_tokens": 83188,
+    "output_tokens": 72288
+  }
+}
