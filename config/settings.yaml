@@ -4,9 +4,9 @@ seed: 20270103
 
 llm:
   provider: gemini            # gemini | openai_compatible | offline (no LLM, heuristic stand-in)
-  creator_model: gemini-3.8-flash
+  creator_model: gemini-3.5-flash-lite
   player_model: gemini-3.5-flash-lite
-  creator_thinking: low       # Gemini only. 3.8 Flash accepts low/medium/high
+  creator_thinking: medium    # Gemini only. 3.5 Flash-Lite accepts minimal/low/medium/high
   player_thinking: minimal    # Gemini only. 3.5 Flash-Lite accepts minimal/low/medium/high
   temperature: null           # null = provider default
   base_url: http://127.0.0.1:8089/v1   # openai_compatible only
@@ -14,7 +14,7 @@ llm:
   requests_per_minute: 8      # client-side throttle, per process
   timeout_seconds: 180
   max_output_tokens: 16000    # stops a runaway reply; includes thinking tokens
-  max_retries: 5
+  max_retries: 8
   cache_dir: .cache/llm       # identical request -> stored response, so re-runs cost nothing
 
 news:

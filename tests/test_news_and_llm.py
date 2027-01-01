@@ -177,6 +177,11 @@ def test_one_bad_clue_does_not_sink_the_entry(edition):
     assert c.clues[2] is None and c.clues[0]
 
 
+def test_clues_about_the_newspaper_are_dropped(edition):
+    c, _ = check(entry(edition[0], oblique="Word that opens the headline of this story"), edition[0])
+    assert c.clues[2] is None and c.clues[0]
+
+
 def test_failed_batches_and_empty_candidates(settings, edition):
     down = Scripted([LLMError("HTTP 400")] * 99)
     with pytest.raises(LLMError):

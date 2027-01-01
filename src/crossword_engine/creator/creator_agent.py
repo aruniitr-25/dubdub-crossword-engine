@@ -40,8 +40,10 @@ For each item in INPUT_JSON you get an answer, its clue and the article it came 
 - supported: true only if everything the clue says is stated in the article AND the clue describes the
   answer itself (not some other person or thing in the story).
 - specific: true only if someone who read the article would settle on this answer rather than many others.
+  false if the clue has no concrete detail of the story, so that it would fit many other stories
+  ("Player who scored a goal"), if it talks about the article or headline instead of the event, or if it reads as nonsense or does not fit the answer grammatically.
 - reason: at most 12 words.
-Judge every item."""
+Judge every item on its own and be strict: a rejected clue is simply replaced."""
 
 
 @dataclass

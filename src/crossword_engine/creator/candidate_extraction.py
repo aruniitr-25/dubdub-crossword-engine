@@ -27,16 +27,22 @@ Answer rules:
 - Central to the story and recognisable: a person's surname, team, place, company, product, work or
   key term. Never filler such as SAID, YEAR, PEOPLE, and never half of a name that means nothing alone.
 - `from_title` entries use a word that is in the title. `from_text` entries use a word that is in the
-  text but NOT in the title. Return exactly the requested count of each for every article, no more.
+  text but NOT in the title. Aim for the requested count of each for every article and never exceed
+  it. Return fewer rather than an incidental word such as REASON, SPOILERS or CONTROL.
 
 Clue rules:
 - Every fact in a clue must be stated in that article. Add nothing from your own knowledge.
 - Never use the answer, part of it, or a word from the same family.
 - At most 14 words. A phrase, not a question. It must point to one answer, not hundreds.
+- Every clue, the oblique one too, carries at least one concrete detail of the story: a name, number,
+  place, title or distinctive event. "Player who scored a goal" or "Aide who offered a choice" is useless.
+- Clue the event, never the newspaper: do not mention the article, headline, title, guide or list.
+- The clue describes the answer itself and fits it grammatically: a person's clue describes a person,
+  a place's clue a place.
 - Write three clues for each answer, all accurate:
   direct: names the story plainly and includes its most identifying detail.
   standard: identifies the answer by what happened, with fewer names.
-  oblique: a fair but sideways hint from a secondary detail of the same story.
+  oblique: a playful, sideways hint from a secondary but distinctive detail of the same story.
   For MEDAL in a story about sprinter Ana Cole, 17, winning her first in Lima:
   direct "Ana Cole, 17, won her first one in the Lima sprint"; standard "A teenage sprinter's first
   prize"; oblique "New item around a 17-year-old's neck".
@@ -66,7 +72,8 @@ class Entries(BaseModel):
 STOPWORDS = set("""THE AND FOR THAT THIS WITH FROM HAVE HAS HAD WAS WERE WILL WOULD SAID SAYS YEAR YEARS PEOPLE
 AFTER BEFORE ABOUT THEIR THERE THEY THEM WHEN WHAT WHICH WHO WHILE ALSO MORE MOST OVER INTO THAN THEN ONE TWO THREE
 FIRST LAST NEW NOT BUT HIS HER HERS ITS OUR YOUR SHE HIM YOU ARE BEEN BEING COULD SHOULD MANY SOME SUCH ONLY VERY JUST
-DAY DAYS WEEK MONTH TIME MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY SUNDAY""".split())
+DAY DAYS WEEK MONTH TIME MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY SUNDAY
+KEEP FEARS REASON SPOILERS OBITUARY REVIEW TONIGHT GUIDE""".split())      # headline furniture, never the story
 
 
 def squash(text: str) -> str:
@@ -79,6 +86,8 @@ def clue_problem(answer: str, clue: str, article: Article) -> str | None:
         return "clue_length"
     if leaks(answer, clue):
         return "clue_leaks_answer"
+    if {"HEADLINE", "HEADLINES", "ARTICLE", "NEWSPAPER"} & set(tokens(clue)):
+        return "clue_about_the_newspaper"
     source = f"{article.title} {article.text}"
     if set(re.findall(r"\d+", clue)) - set(re.findall(r"\d+", source)):
         return "clue_number_not_in_source"
