@@ -61,11 +61,13 @@ def test_guardian_parsing(monkeypatch):
     item = {"webUrl": "https://www.theguardian.com/a", "webTitle": "A &amp; B", "sectionId": "sport",
             "webPublicationDate": "2026-12-26T09:00:00Z", "fields": {"bodyText": "Text."}, "tags": []}
     live = {**item, "webUrl": "https://www.theguardian.com/b", "tags": [{"id": "tone/minutebyminute"}]}
+    updated = {**item, "webUrl": "https://www.theguardian.com/c",
+               "fields": {"bodyText": "Text.", "firstPublicationDate": "2026-09-10T13:43:28Z"}}
     calls = []
 
     def get(url, params=None, **kw):
         calls.append(params)
-        return response({"response": {"results": [item, live] if "sport" in params["section"] else []}})
+        return response({"response": {"results": [item, live, updated] if "sport" in params["section"] else []}})
     monkeypatch.setattr(providers.httpx, "get", get)
     monkeypatch.delenv("GUARDIAN_API_KEY", raising=False)
     with pytest.raises(NewsError, match="GUARDIAN_API_KEY is not set"):

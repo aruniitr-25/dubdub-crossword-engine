@@ -28,13 +28,21 @@ For the real thing, copy `.env.example` to `.env` and add two free keys: [Gemini
 and [The Guardian](https://open-platform.theguardian.com/access/). Then:
 
 ```bash
-python scripts/train.py --submission 2027-01-03            # five rounds, one command, no input
-python scripts/generate_final.py --submission 2027-01-03   # final-1, final-2, final-3
-python scripts/validate_outputs.py                         # original checker plus stricter checks
-python check_puzzle.py outputs/final/final-1.json outputs/final/final-2.json outputs/final/final-3.json
+python scripts/train.py --submission 2027-01-03 --out my-run            # five rounds, one command, no input
+python scripts/generate_final.py --submission 2027-01-03 --out my-run   # final-1, final-2, final-3
+python scripts/validate_outputs.py my-run                               # original checker plus stricter checks
 ```
 
-The reported run used `train.py --submission 2027-01-03 --training-start 2026-12-21`. `--submission` sets the dates: the final puzzles use the three days before it, and training uses the five days
+`--out` keeps your run apart from the submitted one in `outputs/`. Without it `train.py` stops, because that folder already holds a finished run.
+
+To check the submitted puzzles, with no keys:
+
+```bash
+python check_puzzle.py outputs/final/final-1.json outputs/final/final-2.json outputs/final/final-3.json
+python scripts/audit_submission.py                 # grid, plays, dates and improvement log
+```
+
+The submitted run used `train.py --submission 2027-01-03 --training-start 2026-12-21`. `--submission` sets the dates: the final puzzles use the three days before it, and training uses the five days
 before those. A day that is not over yet (UTC) is refused, because its news is incomplete. If the last day is
 not over, run `generate_final.py` with `--only 1 --only 2` first and `--only 3` later. `train.py --resume`
 continues an interrupted run. Starting over needs a new `--out` folder, so a run is never overwritten.
@@ -162,6 +170,8 @@ impossible grids.
 - Answers are single words of 3 to 9 letters, because the grid is 9 wide. Names such as "New York" are left out.
 - "Politics, business, tech" is read strictly: world, science and UK general news count as "other", headlines only.
 - Five rounds give at most 120 attempts. That calibrates a small model; it cannot prove a trend in the scores.
+- The Guardian gives an updated article a new publication date. In the two runs, 3 of 80 training answers and one answer in run 1's final-1 came from stories
+  first published earlier and updated on the news date. Since final-2 the first publication date must match too. The submitted final-1 is not affected.
 - Creator and player use the same model, so the player may find the creator's wording easier than a person would.
 - News can be grim, and nothing filters it: final-1 has a clue about the Epstein case.
 - Some clues are still vague or clumsy. The automatic reviewer uses the same small model and lets some through.

@@ -75,3 +75,20 @@ measurable benefit expected. The last two puzzles use the frozen run 2 creator.
 
 With more time, in this order: have the reviewer try to solve each clue without seeing the answer, which would likely have caught RANCH; record access by the clue's own story;
 learn a few solve rates instead of ten effects; and compare creators over dozens of days.
+
+## Appendix: the two runs as measured
+
+Added during the submission audit, copied by script from the two improvement logs.
+
+| Run | Round | News date | Sports | Entertainment | Current affairs | Distance from target | Loss, policy in use | Loss, untrained |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | 2026-12-26 | 5 (gave up) | 2 (gave up) | 5 | 1.0 | 0.525 | 0.525 |
+| 1 | 2 | 2026-12-27 | 5 | 6 | 6 | 0.0 | 0.559 | 0.484 |
+| 1 | 3 | 2026-12-28 | 6 | 4 (gave up) | 6 | 0.33 | 0.351 | 0.389 |
+| 1 | 4 | 2026-12-29 | 5 | 7 | 6 | 0.33 | 0.462 | 0.439 |
+| 1 | 5 | 2026-12-30 | 3 (gave up) | 5 | 5 | 0.67 | 0.624 | 0.578 |
+| 2 | 1 | 2026-12-21 | 6 | 6 | 4 | 0.33 | 0.377 | 0.377 |
+| 2 | 2 | 2026-12-22 | 5 (gave up) | 5 | 6 | 0.0 | 0.412 | 0.416 |
+| 2 | 3 | 2026-12-23 | 5 | 5 | 4 | 0.33 | 0.435 | 0.445 |
+| 2 | 4 | 2026-12-24 | 7 | 7 | 4 | 1.0 | 0.408 | 0.435 |
+| 2 | 5 | 2026-12-25 | 5 | 6 | 6 | 0.0 | 0.546 | 0.561 |

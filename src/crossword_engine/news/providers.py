@@ -79,10 +79,15 @@ class GuardianProvider(NewsProvider):
             r = http_get(self.URL, params={
                 "section": "|".join(sections), "from-date": day.isoformat(), "to-date": day.isoformat(),
                 "use-date": "published", "order-by": "newest", "page-size": 50, "show-tags": "tone",
-                "type": "article", "show-fields": "bodyText"},
+                "type": "article", "show-fields": "bodyText,firstPublicationDate"},
                 headers={"api-key": key})       # a header keeps the key out of URLs and logs
             for item in r.json()["response"]["results"]:
                 if {t["id"] for t in item.get("tags", [])} & self.SKIP_TAGS:
+                    continue
+                # An updated article gets a new publication date; its first one shows it is older news.
+                first = item.get("fields", {}).get("firstPublicationDate", item["webPublicationDate"])[:10]
+                if first != day.isoformat():
+                    log.info("skipped, first published on %s: %s", first, item["webUrl"])
                     continue
                 out.append(Article(
                     id=article_id(item["webUrl"]), title=clean(item["webTitle"]), url=item["webUrl"],

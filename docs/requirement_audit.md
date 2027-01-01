@@ -8,7 +8,7 @@ Status is **Done** only where the evidence has been run. **Waiting** means the e
 | Crossword numbering and coordinates | `grid_builder.number` | `test_numbering_shares_a_number...`, original checker | Done |
 | Independent validation | `creator/validator.py` | `test_validator_catches_disconnected_words` and others | Done |
 | Every answer and clue from that day's news | `candidate_extraction.check`, `validator.grounding_errors` | `test_ungrounded_entries_are_rejected`, `test_created_puzzle_is_valid_and_grounded` | Done: code checks on all real puzzles; clue wording is uneven |
-| Strict publication date, no substitution | `news/acquisition.py` | `test_edition_drops_wrong_dates...`, `test_missing_news_is_an_error...` | Done |
+| Strict publication date, no substitution | `news/acquisition.py`, `news/providers.py` (first publication date too, added after training; see README limitations) | `test_edition_drops_wrong_dates...`, `test_missing_news_is_an_error...` | Done |
 | Swappable news source | `news/providers.py` | Live Guardian calls for 7 days; RSS tested on mocked responses only | Done |
 | Three personas, right articles, 3/4/6 miss limits | `player/personas.py`, `player/referee.py` | `test_miss_limits`, `test_each_persona_reads_only_its_category` | Done |
 | Empty guess is a miss, correct guess resets | `referee.play_persona` | `test_blanks_and_skipped_clues...`, `test_correct_guess_resets...` | Done |
