@@ -69,7 +69,7 @@ is a supported observation and not proof. It shows that one decision was sensibl
 
 ## What was changed as a result
 
-Nothing in the creator, the player or the settings. The modelling mistake in question 3 is real, but correcting it in the same test gave 0.687 for the untrained
+Nothing in the creator, the player or the settings. The modelling mistake in question 3 is real, but correcting it in the same test (a one-off check, not in the script) gave 0.687 for the untrained
 policy and 0.651 for the trained one, so no gain can be claimed. Changing the creator now would also mean restarting all five rounds, a third attempt with no
 measurable benefit expected. The last two puzzles use the frozen run 2 creator.
 
