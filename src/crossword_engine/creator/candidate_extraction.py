@@ -87,7 +87,7 @@ def clue_problem(answer: str, clue: str, article: Article) -> str | None:
         return "clue_length"
     if leaks(answer, clue):
         return "clue_leaks_answer"
-    if {"HEADLINE", "HEADLINES", "ARTICLE", "NEWSPAPER"} & set(tokens(clue)):
+    if {"HEADLINE", "HEADLINES", "ARTICLE", "NEWSPAPER", "FAMILIARITY"} & set(tokens(clue)):
         return "clue_about_the_newspaper"
     source = f"{article.title} {article.text}"
     if set(re.findall(r"\d+", clue)) - set(re.findall(r"\d+", source)):

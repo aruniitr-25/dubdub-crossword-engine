@@ -122,13 +122,15 @@ class CreatorAgent:
         reply = self.llm.complete(REVIEW, {"task": "review", "items": [
             {"id": w.id, "answer": w.answer, "clue": w.clue, "title": w.source.title,
              "text": by_url[w.source.url].text} for w in words]}, Verdicts)
-        verdicts = {v.id: v for v in reply.verdicts}
-        missing = [w.id for w in words if w.id not in verdicts]
-        if missing:
-            raise LLMError(f"clue reviewer skipped {missing}")
         ours = {w.id for w in words}
-        return {i: v for i, v in verdicts.items()
-                if i in ours and not (v.good_answer and v.supported and v.specific)}
+        verdicts = {v.id: v for v in reply.verdicts if v.id in ours}
+        missing = [w for w in words if w.id not in verdicts]
+        if len(missing) == len(words):
+            raise LLMError(f"clue reviewer skipped {[w.id for w in missing]}")
+        if missing:     # ask again about just those; an unreviewed clue is never printed
+            log.warning("clue reviewer skipped %s, asking again", [w.id for w in missing])
+        bad = {i: v for i, v in verdicts.items() if not (v.good_answer and v.supported and v.specific)}
+        return {**bad, **self._review(missing, articles)} if missing else bad
 
     # --- grid search -------------------------------------------------------------------------
 

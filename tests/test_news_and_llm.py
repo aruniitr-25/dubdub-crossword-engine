@@ -226,3 +226,15 @@ def test_a_poor_answer_is_dropped_with_all_its_clues(settings, edition, draft):
             return out
     d = CreatorAgent(Picky("x"), settings.creator, 1).create("t", edition, initial_policy())
     assert victim.answer not in [w.answer for w in d.puzzle.words]
+
+
+def test_a_skipped_clue_is_reviewed_again(settings, edition):
+    asked = []
+
+    class Forgetful(OfflineClient):
+        def _review(self, data):
+            out = super()._review(data)
+            asked.append([i["id"] for i in data["items"]])
+            return {"verdicts": out["verdicts"][:-1]} if len(asked) == 1 else out
+    CreatorAgent(Forgetful("x"), settings.creator, 1).create("t", edition, initial_policy())
+    assert asked[1] == asked[0][-1:]

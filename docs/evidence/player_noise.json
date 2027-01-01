@@ -174,5 +174,30 @@
    ]
   },
   "mean_sd": 0.38
+ },
+ {
+  "puzzle": "trial1 2026-12-20",
+  "setting": "null,minimal,3",
+  "scores": {
+   "sports_fan": [
+    3,
+    5,
+    4,
+    5
+   ],
+   "entertainment_fan": [
+    4,
+    5,
+    5,
+    5
+   ],
+   "current_affairs_fan": [
+    6,
+    6,
+    4,
+    5
+   ]
+  },
+  "mean_sd": 0.8
  }
 ]
