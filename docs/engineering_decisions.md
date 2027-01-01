@@ -65,3 +65,8 @@ This is a test of the algorithm, not evidence about the real creator.
 
 One call per guess would be closest to a person but needs 24 calls per puzzle. One call for all eight words would
 ignore crossing letters. Three guesses per turn keeps crossings useful with at most 9 calls.
+
+The player writes a short `recall` note before each guess. In a development check with a small local model (Qwen3 4B, made-up news),
+the first prompt left every clue blank even when the answer was in an article it had read; asking for the note first
+fixed that. This was settled before training, on a day outside the experiment. `recall` stays in the player process
+and is never sent to the creator.

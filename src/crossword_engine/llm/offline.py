@@ -51,5 +51,5 @@ class OfflineClient(LLMClient):
             fits = re.compile(c["pattern"] + r"\Z")
             best = max(((len(clue & set(s)), w) for s in sentences for w in s
                         if fits.match(w) and w not in clue), default=(0, ""))
-            out.append((best[0], {"word": c["id"], "guess": best[1] if best[0] >= 2 else ""}))
+            out.append((best[0], {"clue_id": c["id"], "recall": "offline", "guess": best[1] if best[0] >= 2 else ""}))
         return {"guesses": [g for _, g in sorted(out, key=lambda x: -x[0])]}

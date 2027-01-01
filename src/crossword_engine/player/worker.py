@@ -39,7 +39,8 @@ class PlayerView(Strict):
 
 
 class Guess(BaseModel):
-    word: str
+    clue_id: str
+    recall: str         # what the persona remembers; makes the model look before it answers
     guess: str
 
 
@@ -53,7 +54,10 @@ This morning you read the articles in `articles` in full and only glanced at the
 Solve like that person. Use what you read, the clue, the word length, the letters already in the
 pattern, and ordinary general knowledge. Do not pretend to have read more than you did.
 
-- Answer every clue listed, in the order you would write them in: surest first.
+- For every clue, first search your articles and headlines for the story it describes. In `recall`, note
+  in at most 12 words what you remember, or "nothing". Then write the guess.
+- Return every clue listed, in the order you would write them in: surest first.
+  `clue_id` is the clue's `id`, such as 4D.
 - A guess is one word, letters only, exactly `length` letters, agreeing with `pattern`.
 - If nothing you read or know points to an answer, leave the guess as an empty string. Do not
   write a word just because it fits."""
@@ -71,7 +75,7 @@ def main() -> None:
     for line in sys.stdin:
         try:
             guesses = play_turn(PlayerView.model_validate_json(line), llm)
-            reply = {"guesses": [g.model_dump() for g in guesses], "usage": llm.usage}
+            reply = {"guesses": [{"word": g.clue_id, "guess": g.guess} for g in guesses], "usage": llm.usage}
         except Exception as exc:        # reported to the referee, which aborts the round
             reply = {"error": f"{type(exc).__name__}: {exc}"}
         print(json.dumps(reply), flush=True)
