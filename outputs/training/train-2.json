@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#F#C#####",
+    "#I#AMAZON",
+    "#F#M#N###",
+    "GAMBLING#",
+    "###R#M#I#",
+    "D##I#A#L#",
+    "R##D#L#L#",
+    "E##G#S###",
+    "WALES####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "FIFA",
+      "clue": "A standard used to name an interval running test at the FA camp",
+      "topic": "sports",
+      "source": {
+        "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+        "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "CAMBRIDGE",
+      "clue": "City where an Olympian's car was broken into and medals were stolen",
+      "topic": "sports",
+      "source": {
+        "title": "Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/alice-sharpe-irish-olympian-medals-stolen-cambridge",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "AMAZON",
+      "clue": "Retail giant dominating the Christmas No 1 chart race",
+      "topic": "entertainment",
+      "source": {
+        "title": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
+        "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "ANIMALS",
+      "clue": "Creatures rising up with a manifesto in a play at Sam Wanamaker Playhouse",
+      "topic": "entertainment",
+      "source": {
+        "title": "What do you get if you cross a chicken, a rat and a snow leopard? A wild new play, The Animals Come to the Table",
+        "url": "https://www.theguardian.com/stage/2026/dec/22/the-animals-come-to-the-table-wanamaker-playhouse-timberlake-wertenbaker",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "GAMBLING",
+      "clue": "Activity involving vouchers sold for the crypto casino Rainbet",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Children may have been given access to underage gambling for Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/22/children-access-gambling-christmas-video-games-rainbet",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "GILL",
+      "clue": "Official who noted that senior officials were ready to travel for talks",
+      "topic": "other",
+      "source": {
+        "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "DREW",
+      "clue": "First name of a medical staff member criticizing hospital management software",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "WALES",
+      "clue": "Country origin of a deaf teenager in a trench warfare musical",
+      "topic": "entertainment",
+      "source": {
+        "title": "Private Jones review: star sniper sets his sights on Nurse Gwenolyn in a stirring trench warfare musical",
+        "url": "https://www.theguardian.com/stage/2026/dec/22/private-jones-star-sniper-nurse-gwenolyn-bsl",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FIFA"
+        },
+        {
+          "word": "2D",
+          "guess": "CAMBRIDGE"
+        },
+        {
+          "word": "3A",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "4D",
+          "guess": "ANIMALS"
+        },
+        {
+          "word": "5A",
+          "guess": "GAMBLING"
+        },
+        {
+          "word": "8A",
+          "guess": "WELSH"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "8A",
+          "guess": "WALES"
+        },
+        {
+          "word": "4D",
+          "guess": "ANIMALS"
+        },
+        {
+          "word": "5A",
+          "guess": "GAMBLING"
+        },
+        {
+          "word": "2D",
+          "guess": "CAMBRIDGE"
+        },
+        {
+          "word": "1D",
+          "guess": "MILE"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "DREW"
+        },
+        {
+          "word": "5A",
+          "guess": "GAMBLING"
+        },
+        {
+          "word": "2D",
+          "guess": "CAMBRIDGE"
+        },
+        {
+          "word": "3A",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "8A",
+          "guess": "WELSH"
+        },
+        {
+          "word": "1D",
+          "guess": "FIFA"
+        },
+        {
+          "word": "4D",
+          "guess": "ANIMALS"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

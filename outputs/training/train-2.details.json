@@ -1,0 +1,370 @@
+{
+  "policy_version": 1,
+  "predicted_words_solved": {
+    "sports_fan": 5.63,
+    "entertainment_fan": 5.42,
+    "current_affairs_fan": 5.14
+  },
+  "predicted_chance_on_target": 0.636,
+  "creation": {
+    "candidates": 84,
+    "rejected_candidates": {
+      "bad_answer": 9,
+      "evidence_not_verbatim": 7,
+      "duplicate_answer": 3
+    },
+    "clues_sent_back": [
+      {
+        "answer": "ROSES",
+        "clue": "England's women's team beaten in the 2026 rugby moments",
+        "reason": "Red Roses is the team's full name."
+      },
+      {
+        "answer": "JEFFREY",
+        "clue": "Disgraced former MP whose time in the UUP was investigated",
+        "reason": "First name alone is incomplete for a full name."
+      },
+      {
+        "answer": "TOP",
+        "clue": "A reader's highest-ranked television choice for 2026",
+        "reason": "Clue references the article headline instead of the event."
+      },
+      {
+        "answer": "MILES",
+        "clue": "Imperial unit asking if teams are better",
+        "reason": "Clue relies on a wordplay pun from the article headline."
+      }
+    ],
+    "review_attempts": 3
+  },
+  "word_traits": {
+    "1D": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.25
+    },
+    "2D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.33
+    },
+    "3A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.33
+    },
+    "4D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.29
+    },
+    "5A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.5
+    },
+    "6D": {
+      "in_headline": false,
+      "read_in_full_by": [],
+      "familiarity": 2,
+      "clue_level": 2,
+      "crossed_share": 0.25
+    },
+    "7D": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 2,
+      "clue_level": 2,
+      "crossed_share": 0.25
+    },
+    "8A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan",
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.4
+    }
+  },
+  "play_records": [
+    {
+      "persona": "sports_fan",
+      "miss_limit": 3,
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FIFA",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "CAMBRIDGE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "AMAZON",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "ANIMALS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "5A",
+          "guess": "GAMBLING",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "WELSH",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 2,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "7D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 3,
+          "words_solved": 5,
+          "gave_up": true
+        }
+      ],
+      "unattempted": [],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "miss_limit": 4,
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "AMAZON",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "WALES",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "ANIMALS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "5A",
+          "guess": "GAMBLING",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "CAMBRIDGE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "MILE",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 2,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "7D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 3,
+          "words_solved": 5,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "miss_limit": 6,
+      "attempts": [
+        {
+          "word": "7D",
+          "guess": "DREW",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "5A",
+          "guess": "GAMBLING",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "CAMBRIDGE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "AMAZON",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "WELSH",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "FIFA",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "ANIMALS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 6,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "player_usage": {
+    "calls": 27,
+    "cache_hits": 0,
+    "input_tokens": 148734,
+    "output_tokens": 5471
+  },
+  "creator_usage_so_far": {
+    "calls": 14,
+    "cache_hits": 0,
+    "input_tokens": 54356,
+    "output_tokens": 55818
+  }
+}

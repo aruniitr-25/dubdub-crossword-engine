@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-25",
+  "grid": [
+    "##S#####S",
+    "META#NASA",
+    "##A#L#U#I",
+    "##TROUT#L",
+    "##E#N#U#I",
+    "####D#M#N",
+    "####O#N#G",
+    "#BURNS###",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "STATE",
+      "clue": "Government entity that AI could transform",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+        "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SAILING",
+      "clue": "Sport involving offshore racing on open water",
+      "topic": "sports",
+      "source": {
+        "title": "Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "META",
+      "clue": "Firm behind Ray-Bans smartglasses technology push",
+      "topic": "other",
+      "source": {
+        "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "NASA",
+      "clue": "Agency facing a tight timeline for moon missions",
+      "topic": "other",
+      "source": {
+        "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
+        "url": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "AUTUMN",
+      "clue": "Season when tax authority was owed twenty-seven billion pounds",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+        "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "LONDON",
+      "clue": "Capital city facing warnings of a silent housing crash",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "TROUT",
+      "clue": "Fish substituted for turkey in the review's festive TV comparison",
+      "topic": "entertainment",
+      "source": {
+        "title": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "BURNS",
+      "clue": "Town housing the parking lot of a country store",
+      "topic": "other",
+      "source": {
+        "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+        "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SAILING"
+        },
+        {
+          "word": "4A",
+          "guess": "NASA"
+        },
+        {
+          "word": "1D",
+          "guess": "STATE"
+        },
+        {
+          "word": "3A",
+          "guess": "NASA"
+        },
+        {
+          "word": "5D",
+          "guess": "AUTUMN"
+        },
+        {
+          "word": "7A",
+          "guess": "TROUT"
+        },
+        {
+          "word": "8A",
+          "guess": "TROUT"
+        },
+        {
+          "word": "6D",
+          "guess": "HOBART"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "TROUT"
+        },
+        {
+          "word": "1D",
+          "guess": "STATE"
+        },
+        {
+          "word": "2D",
+          "guess": "SAILING"
+        },
+        {
+          "word": "5D",
+          "guess": "AUTUMN"
+        },
+        {
+          "word": "4A",
+          "guess": "NASA"
+        },
+        {
+          "word": "3A",
+          "guess": "META"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "WHITE"
+        },
+        {
+          "word": "5D",
+          "guess": "AUTUMN"
+        },
+        {
+          "word": "6D",
+          "guess": "LONDON"
+        },
+        {
+          "word": "7A",
+          "guess": "TROUT"
+        },
+        {
+          "word": "4A",
+          "guess": "NASA"
+        },
+        {
+          "word": "2D",
+          "guess": "SAILING"
+        },
+        {
+          "word": "3A",
+          "guess": "META"
+        },
+        {
+          "word": "8A",
+          "guess": "ACTON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

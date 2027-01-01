@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "V########",
+    "I###G####",
+    "CYBER####",
+    "A#A#E#Y#D",
+    "R#K#M#A#U",
+    "#DEAL#R#T",
+    "##R#I#R#I",
+    "####N#A#E",
+    "CHRISTMAS"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "VICAR",
+      "clue": "Harmless religious figure murdered at an actor's dinner party",
+      "topic": "entertainment",
+      "source": {
+        "title": "Impossible puzzles, love triangles and corpses in the library: Agatha Christie’s greatest mysteries … ranked!",
+        "url": "https://www.theguardian.com/culture/2026/dec/21/impossible-puzzles-love-triangles-and-corpses-in-the-library-agatha-christies-greatest-mysteries-ranked",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "GREMLINS",
+      "clue": "Movie partly responsible for the creation of the PG-13 certificate",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sick of Home Alone and Mariah Carey? Guardian writers share their alternative Christmas favourites",
+        "url": "https://www.theguardian.com/culture/2026/dec/21/alternative-christmas-film-tv-and-music-bjork-fantasia-sopranos-gremlins",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CYBER",
+      "clue": "Digital or computer-based network attacks affecting major companies",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "BAKER",
+      "clue": "Replacement bowler who took four wickets in Johannesburg",
+      "topic": "sports",
+      "source": {
+        "title": "Root closes on run record plus a series-defining face-off: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-joe-root-record-sachin-tendulkar-first-test",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "YARRAM",
+      "clue": "Victorian spot far from necessary specialized workers",
+      "topic": "other",
+      "source": {
+        "title": "With more NDIS cuts looming, Australians living with disabilities question the human toll of cost savings",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/22/with-more-ndis-cuts-looming-australians-living-with-disabilities-question-the-human-toll-of-cost-savings",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "DUTIES",
+      "clue": "Official responsibilities that a chancellor was asked to abandon",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
+        "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "DEAL",
+      "clue": "Arrangement worth €10m plus €2m involving Richarlison",
+      "topic": "sports",
+      "source": {
+        "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
+        "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "CHRISTMAS",
+      "clue": "Festive holiday benchmark used to assess Premier League survival odds",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
+        "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BAKER"
+        },
+        {
+          "word": "7A",
+          "guess": "DEAL"
+        },
+        {
+          "word": "8A",
+          "guess": "CHRISTMAS"
+        },
+        {
+          "word": "3A",
+          "guess": "CYBER"
+        },
+        {
+          "word": "6D",
+          "guess": "DUTIES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "GREMLINS"
+        },
+        {
+          "word": "5D",
+          "guess": "LYNDUM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "VICAR"
+        },
+        {
+          "word": "2D",
+          "guess": "GREMLINS"
+        },
+        {
+          "word": "7A",
+          "guess": "DEAL"
+        },
+        {
+          "word": "3A",
+          "guess": "CYBER"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "DUTIES"
+        },
+        {
+          "word": "8A",
+          "guess": "CHRISTMAS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "DUTIES"
+        },
+        {
+          "word": "3A",
+          "guess": "CYBER"
+        },
+        {
+          "word": "7A",
+          "guess": "DEAL"
+        },
+        {
+          "word": "8A",
+          "guess": "CHRISTMAS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

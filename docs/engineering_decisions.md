@@ -61,21 +61,33 @@ the wrong way by chance, and the real run is judged on prediction loss as well.
 
 This is a test of the algorithm, not evidence about the real creator.
 
-## What the real run showed
+## What the real runs showed
 
-No measurable improvement; the numbers are in the README. Two causes are visible in the data:
+No measurable improvement in either run; the numbers are in the README. What the data shows:
 
-- **The starting beliefs were already close.** Over five rounds the untrained policy expected 38.8 of 48 solves on words a
-  persona had read about, and 40 happened. For words seen only in a headline it expected 31.3 of 45, and 33 happened. Its clear error was
-  words the persona had not seen at all: 8.0 of 26 expected, 3 solved. The simulation above shows that learning gains nothing when beliefs start out right.
-- **The player is noisy.** It runs at the provider's default temperature. Identical puzzles gave scores up to 5 words apart.
+- **The starting beliefs were already close.** In run 2 the untrained policy expected 35.7 of 43 solves on words a
+  persona had read about, and 35 happened. The simulation above shows that learning gains little when beliefs start out right.
+- **One belief was wrong in both runs.** Words a persona had not seen anywhere were solved 3 of 26 times in run 1 (8.0 expected) and 5
+  of 34 in run 2 (11.4 expected). The model has no separate term for them, so it could only partly correct this.
+- **The player is noisy**, which 15 scores cannot average out.
 
-Clue rules were tightened before round 1 on December 19 and 20, days outside the experiment. Nothing was edited during the five rounds.
+### Making the player steadier
+
+Measured only on trial puzzles from December 19 and 20, as the standard deviation of words solved over repeated plays
+(`docs/evidence/player_noise.json`):
+
+| Change | Before | After | Decision |
+|---|---|---|---|
+| Temperature 0 (two puzzles) | 0.38 and 0.19 | 0.58 and 0.38 | Rejected |
+| More thinking (two puzzles) | 0.96 and 0.00 | 0.72 and 0.38 | Rejected: better on one, worse on the other |
+| Majority of three replies (one puzzle) | 0.96 | 0.80 | Adopted, because the rule set beforehand was "adopt if lower" |
+
+With three or four plays per setting these estimates are rough, and the gain from voting may itself be chance.
 
 ## Alternatives for the player
 
 One call per guess would be closest to a person but needs 24 calls per puzzle. One call for all eight words would
-ignore crossing letters. Three guesses per turn keeps crossings useful with at most 9 calls.
+ignore crossing letters. Three guesses per turn keeps crossings useful with at most 9 turns. Each turn is asked three times and the most common guess counts.
 
 The player writes a short `recall` note before each guess. In a development check with a small local model (Qwen3 4B, made-up news),
 the first prompt left every clue blank even when the answer was in an article it had read; asking for the note first

@@ -1,0 +1,158 @@
+{
+  "trained": [
+    {
+      "puzzle_id": "final-1",
+      "news_date": "2026-12-31",
+      "policy_version": 5,
+      "metrics": {
+        "words_solved": {
+          "sports_fan": 3,
+          "entertainment_fan": 3,
+          "current_affairs_fan": 5
+        },
+        "gave_up": {
+          "sports_fan": false,
+          "entertainment_fan": false,
+          "current_affairs_fan": false
+        },
+        "assessment": {
+          "sports_fan": "too_hard",
+          "entertainment_fan": "too_hard",
+          "current_affairs_fan": "on_target"
+        },
+        "mean_words_solved": 3.67,
+        "mean_distance_from_target": 1.33,
+        "share_on_target": 0.33,
+        "share_too_hard": 0.67,
+        "share_too_easy": 0.0
+      },
+      "predicted_words_solved": {
+        "sports_fan": 5.72,
+        "entertainment_fan": 5.73,
+        "current_affairs_fan": 5.41
+      },
+      "prediction": {
+        "attempts": 24,
+        "log_loss_policy": 0.798,
+        "log_loss_untrained": 0.684
+      }
+    }
+  ],
+  "untrained": [
+    {
+      "puzzle_id": "final-1",
+      "news_date": "2026-12-31",
+      "policy_version": 0,
+      "metrics": {
+        "words_solved": {
+          "sports_fan": 6,
+          "entertainment_fan": 6,
+          "current_affairs_fan": 6
+        },
+        "gave_up": {
+          "sports_fan": false,
+          "entertainment_fan": false,
+          "current_affairs_fan": false
+        },
+        "assessment": {
+          "sports_fan": "on_target",
+          "entertainment_fan": "on_target",
+          "current_affairs_fan": "on_target"
+        },
+        "mean_words_solved": 6.0,
+        "mean_distance_from_target": 0.0,
+        "share_on_target": 1.0,
+        "share_too_hard": 0.0,
+        "share_too_easy": 0.0
+      },
+      "predicted_words_solved": {
+        "sports_fan": 4.76,
+        "entertainment_fan": 5.22,
+        "current_affairs_fan": 5.06
+      },
+      "prediction": {
+        "attempts": 24,
+        "log_loss_policy": 0.391,
+        "log_loss_untrained": 0.391
+      }
+    }
+  ],
+  "run": {
+    "started_at": "2027-01-01T08:49:24+00:00",
+    "seed": 20270103,
+    "llm_provider": "gemini",
+    "creator_model": "gemini-3.5-flash-lite",
+    "player_model": "gemini-3.5-flash-lite",
+    "player_fingerprint": "5b8c4438aeeb88b5",
+    "news_provider": "guardian",
+    "settings": {
+      "seed": 20270103,
+      "llm": {
+        "provider": "gemini",
+        "creator_model": "gemini-3.5-flash-lite",
+        "player_model": "gemini-3.5-flash-lite",
+        "creator_thinking": "medium",
+        "player_thinking": "minimal",
+        "creator_temperature": null,
+        "player_temperature": null,
+        "base_url": "http://127.0.0.1:8089/v1",
+        "json_mode": "json_schema",
+        "requests_per_minute": 9.0,
+        "timeout_seconds": 180.0,
+        "max_output_tokens": 16000,
+        "max_retries": 8,
+        "cache_dir": ".cache/llm"
+      },
+      "news": {
+        "provider": "guardian",
+        "per_category": 8,
+        "other": 6,
+        "max_chars": 2500,
+        "min_chars": 500,
+        "cache_dir": "data/raw",
+        "rss_feeds": {
+          "sports": [
+            "https://feeds.bbci.co.uk/sport/rss.xml"
+          ],
+          "entertainment": [
+            "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"
+          ],
+          "current_affairs": [
+            "https://feeds.bbci.co.uk/news/politics/rss.xml",
+            "https://feeds.bbci.co.uk/news/business/rss.xml",
+            "https://feeds.bbci.co.uk/news/technology/rss.xml"
+          ],
+          "other": [
+            "https://feeds.bbci.co.uk/news/rss.xml"
+          ]
+        }
+      },
+      "creator": {
+        "articles_per_call": 6,
+        "candidates_per_article": 4,
+        "layouts": 1200,
+        "refine_steps": 400,
+        "max_words_per_article": 1,
+        "review_attempts": 8
+      },
+      "player": {
+        "guesses_per_turn": 3,
+        "votes": 3
+      }
+    }
+  },
+  "trained_mean": {
+    "mean_words_solved": 3.67,
+    "mean_distance_from_target": 1.33,
+    "share_on_target": 0.33,
+    "share_too_hard": 0.67,
+    "share_too_easy": 0.0
+  },
+  "untrained_mean": {
+    "mean_words_solved": 6.0,
+    "mean_distance_from_target": 0.0,
+    "share_on_target": 1.0,
+    "share_too_hard": 0.0,
+    "share_too_easy": 0.0
+  }
+}

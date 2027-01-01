@@ -1,0 +1,349 @@
+{
+  "policy_version": 0,
+  "predicted_words_solved": {
+    "sports_fan": 4.76,
+    "entertainment_fan": 5.22,
+    "current_affairs_fan": 5.06
+  },
+  "predicted_chance_on_target": 0.494,
+  "creation": {
+    "candidates": 104,
+    "rejected_candidates": {
+      "evidence_not_verbatim": 9,
+      "bad_answer": 2,
+      "duplicate_answer": 4
+    },
+    "clues_sent_back": [],
+    "review_attempts": 1
+  },
+  "word_traits": {
+    "1A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 3,
+      "clue_level": 2,
+      "crossed_share": 0.17
+    },
+    "2D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.5
+    },
+    "3D": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 2,
+      "crossed_share": 0.11
+    },
+    "4A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 2,
+      "crossed_share": 0.17
+    },
+    "5A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.57
+    },
+    "5D": {
+      "in_headline": true,
+      "read_in_full_by": [],
+      "familiarity": 4,
+      "clue_level": 1,
+      "crossed_share": 0.5
+    },
+    "6D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "sports_fan"
+      ],
+      "familiarity": 3,
+      "clue_level": 0,
+      "crossed_share": 0.5
+    },
+    "7A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.4
+    }
+  },
+  "play_records": [
+    {
+      "persona": "sports_fan",
+      "miss_limit": 3,
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MURPHY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "6D",
+          "guess": "ROSE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "BELL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "GLASS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "5A",
+          "guess": "BEDROOM",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "PARAMOUNT",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 6,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "miss_limit": 4,
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "GLASS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "PARAMOUNT",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "5A",
+          "guess": "BEDROOM",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "BELL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "6D",
+          "guess": "ROSE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "SPINNY",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "POLARIS",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "POLICE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "miss_limit": 6,
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "GEMINI",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "SPINNER",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "GLASS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "5A",
+          "guess": "BEDROOM",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "BELL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "6D",
+          "guess": "ROSE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "POLICE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "DISNEYPLUS",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 6,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "player_usage": {
+    "calls": 27,
+    "cache_hits": 0,
+    "input_tokens": 150936,
+    "output_tokens": 5638
+  },
+  "creator_usage_so_far": {
+    "calls": 12,
+    "cache_hits": 0,
+    "input_tokens": 49826,
+    "output_tokens": 84795
+  }
+}

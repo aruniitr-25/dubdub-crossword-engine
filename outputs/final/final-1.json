@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##RANCH##",
+    "##E######",
+    "MOTH##S##",
+    "##E###E##",
+    "##N#PARTY",
+    "##T#L#E##",
+    "BRITAIN##",
+    "##O#N#Y##",
+    "JONES####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "RANCH",
+      "clue": "Zorro property in New Mexico where abuse was allegedly documented in 1996",
+      "topic": "other",
+      "source": {
+        "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "RETENTION",
+      "clue": "Key operational challenge heading into the new year",
+      "topic": "sports",
+      "source": {
+        "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
+        "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MOTH",
+      "clue": "Company whose name stands for Mix of Total Happiness",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+        "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "SERENY",
+      "clue": "Writer who defended her decision by asking why a child kills",
+      "topic": "other",
+      "source": {
+        "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "PARTY",
+      "clue": "Celebration brought in for 2027 on television",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Year’s Eve TV: which party will you bring in 2027 with?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "PLANS",
+      "clue": "Prime minister's 2027 roadmap focused on the cost of living",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BRITAIN",
+      "clue": "Country where teenagers gathered for viral jawline-flexing events",
+      "topic": "other",
+      "source": {
+        "title": "Police issue warning as viral ‘mog battles’ descend on Britain’s high streets",
+        "url": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "JONES",
+      "clue": "Surname of the retailer that temporarily paused gift card redemptions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+        "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "JONES"
+        },
+        {
+          "word": "1A",
+          "guess": "ZORRO"
+        },
+        {
+          "word": "3D",
+          "guess": "SHUTTA"
+        },
+        {
+          "word": "5A",
+          "guess": "BRITAIN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "PARTY"
+        },
+        {
+          "word": "4D",
+          "guess": "ATLAS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ZORRO"
+        },
+        {
+          "word": "3D",
+          "guess": "SERITA"
+        },
+        {
+          "word": "6A",
+          "guess": "JONES"
+        },
+        {
+          "word": "4A",
+          "guess": "PARTY"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "BRITAIN"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MOTH"
+        },
+        {
+          "word": "6A",
+          "guess": "JONES"
+        },
+        {
+          "word": "3D",
+          "guess": "SERNYA"
+        },
+        {
+          "word": "4D",
+          "guess": "HOPE"
+        },
+        {
+          "word": "1A",
+          "guess": "ZORRO"
+        },
+        {
+          "word": "4A",
+          "guess": "PARTY"
+        },
+        {
+          "word": "5A",
+          "guess": "BRITAIN"
+        },
+        {
+          "word": "1D",
+          "guess": "RETENTION"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

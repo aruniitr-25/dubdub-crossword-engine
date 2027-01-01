@@ -1,0 +1,351 @@
+{
+  "policy_version": 5,
+  "predicted_words_solved": {
+    "sports_fan": 5.72,
+    "entertainment_fan": 5.73,
+    "current_affairs_fan": 5.41
+  },
+  "predicted_chance_on_target": 0.631,
+  "creation": {
+    "candidates": 98,
+    "rejected_candidates": {
+      "clue_leaks_answer": 1,
+      "evidence_not_verbatim": 6,
+      "bad_answer": 4,
+      "duplicate_answer": 6
+    },
+    "clues_sent_back": [],
+    "review_attempts": 1
+  },
+  "word_traits": {
+    "1A": {
+      "in_headline": true,
+      "read_in_full_by": [],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.2
+    },
+    "1D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 3,
+      "clue_level": 2,
+      "crossed_share": 0.44
+    },
+    "2A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 3,
+      "clue_level": 2,
+      "crossed_share": 0.25
+    },
+    "3D": {
+      "in_headline": false,
+      "read_in_full_by": [],
+      "familiarity": 3,
+      "clue_level": 2,
+      "crossed_share": 0.33
+    },
+    "4A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "entertainment_fan",
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.4
+    },
+    "4D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "sports_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 0,
+      "crossed_share": 0.6
+    },
+    "5A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.43
+    },
+    "6A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.4
+    }
+  },
+  "play_records": [
+    {
+      "persona": "sports_fan",
+      "miss_limit": 3,
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "JONES",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "ZORRO",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "SHUTTA",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "5A",
+          "guess": "BRITAIN",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "2A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 2,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "PARTY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "ATLAS",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 3,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "miss_limit": 4,
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ZORRO",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 0,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "SERITA",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 0,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "JONES",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "PARTY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "BURNS",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 2,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "5A",
+          "guess": "BRITAIN",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "2A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 3,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "miss_limit": 6,
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "MOTH",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "JONES",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "SERNYA",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "HOPE",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "ZORRO",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 3,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "PARTY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "5A",
+          "guess": "BRITAIN",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "RETENTION",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  "player_usage": {
+    "calls": 27,
+    "cache_hits": 0,
+    "input_tokens": 150810,
+    "output_tokens": 5676
+  },
+  "creator_usage_so_far": {
+    "calls": 6,
+    "cache_hits": 0,
+    "input_tokens": 24952,
+    "output_tokens": 40632
+  }
+}

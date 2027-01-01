@@ -34,7 +34,7 @@ python scripts/validate_outputs.py                         # original checker pl
 python check_puzzle.py outputs/final/final-1.json outputs/final/final-2.json outputs/final/final-3.json
 ```
 
-`--submission` sets the dates: the final puzzles use the three days before it, and training uses the five days
+The reported run used `train.py --submission 2027-01-03 --training-start 2026-12-21`. `--submission` sets the dates: the final puzzles use the three days before it, and training uses the five days
 before those. A day that is not over yet (UTC) is refused, because its news is incomplete. If the last day is
 not over, run `generate_final.py` with `--only 1 --only 2` first and `--only 3` later. `train.py --resume`
 continues an interrupted run. Starting over needs a new `--out` folder, so a run is never overwritten.
@@ -96,26 +96,35 @@ level) and the score that picks the grid.
 | `outputs/final/final-N.json` | **The three puzzles to submit** |
 | `outputs/final_untrained/` | The same three days made by the untrained policy v0, for comparison |
 | `outputs/final_report.md` | Trained against untrained |
-| `outputs/noise.json` | Replays of finished puzzles, from `scripts/replay_noise.py` |
+| `runs/run-1/` | The first complete run, with `noise.json` (replays of its puzzles) |
+| `docs/evidence/` | Trial puzzles and player noise measurements from December 19 and 20 |
 | `*.details.json` | Per-attempt records, predictions, word traits, LLM usage |
 
 ## Is the improvement real?
 
-**In the real run of January 1, 2027: no measurable improvement.** Real Guardian news, Gemini 3.5 Flash-Lite for both agents.
+**Not measurably.** There were two complete runs on real Guardian news on January 1, 2027, with Gemini 3.5 Flash-Lite for both agents.
+Both are kept in full. Run 2 (`outputs/`) makes the final puzzles; run 1 is in `runs/run-1`.
 
-| Round | News date | Sports | Entertainment | Current affairs | Mean distance from 5 to 6 | Prediction loss (untrained) |
-|---|---|---|---|---|---|---|
-| 1 | Dec 26 | 5 | 2 | 5 | 1.00 | 0.525 (0.525) |
-| 2 | Dec 27 | 5 | 6 | 6 | 0.00 | 0.559 (0.484) |
-| 3 | Dec 28 | 6 | 4 | 6 | 0.33 | 0.351 (0.389) |
-| 4 | Dec 29 | 5 | 7 | 6 | 0.33 | 0.462 (0.439) |
-| 5 | Dec 30 | 3 | 5 | 5 | 0.67 | 0.624 (0.578) |
+| Round | Run 1: sports, entertainment, current affairs | Distance | Run 2: sports, entertainment, current affairs | Distance |
+|---|---|---|---|---|
+| 1 | Dec 26: 5, 2, 5 | 1.00 | Dec 21: 6, 6, 4 | 0.33 |
+| 2 | Dec 27: 5, 6, 6 | 0.00 | Dec 22: 5, 5, 6 | 0.00 |
+| 3 | Dec 28: 6, 4, 6 | 0.33 | Dec 23: 5, 5, 4 | 0.33 |
+| 4 | Dec 29: 5, 7, 6 | 0.33 | Dec 24: 7, 7, 4 | 1.00 |
+| 5 | Dec 30: 3, 5, 5 | 0.67 | Dec 25: 5, 6, 6 | 0.00 |
 
-- Rounds 2 to 5 were closer to target than round 1, but the trained policy did not predict the player better than the
-  untrained one: its loss over those rounds was 0.026 higher, with a standard error of 0.020.
-- Replaying the same puzzle with the same player changes the score. On `train-1` the entertainment fan scored 2, 5, 7 and 3
-  (`outputs/noise.json`). That spread is larger than the differences between rounds.
-- On December 31, the trained creator scored 4, 3, 5 and the untrained one 4, 4, 7. Both are 1.0 from target.
+Distance is the mean number of words away from the 5 to 6 target.
+
+- **No trend.** Scores on target: 11 of 15 in run 1, 10 of 15 in run 2.
+- **Prediction.** In run 1 the trained policy predicted the player slightly worse than the untrained one (loss 0.026 higher, standard error 0.020).
+  In run 2 it was slightly better (0.014 lower, standard error 0.027). Neither is distinguishable from zero. `python scripts/compare_runs.py runs/run-1 outputs` recomputes this.
+- **Unseen day, December 31.** Run 2's trained creator scored 3, 3, 5; the untrained one scored 6, 6, 6. In run 1 it was 4, 3, 5 against 4, 4, 7.
+
+**Why there are two runs.** After run 1, replaying one unchanged puzzle gave the entertainment fan 2, 5, 7 and 3, so
+chance hid any learning. Run 2 changed the player (each answer is now the majority of three replies), the clue and answer rules, and the
+training days. These were settled on December 19 and 20, outside both runs, and frozen before round 1. Because the
+player changed, scores in the two runs are not directly comparable. December 31 had already been used for run 1's final puzzle, so for the
+project as a whole it is not a fresh day. The run 2 creator had not seen it.
 
 The project measures improvement in three ways:
 
@@ -134,8 +143,8 @@ Set `llm.provider` in `config/settings.yaml`. `gemini` is the default. `openai_c
 needs one class with a `fetch(day)` method. Responses are cached in `.cache/llm`, so repeating a run with the same
 settings costs no calls.
 
-A puzzle takes about 5 creator calls for reading, 1 or more for clue review, and at most 9 player calls. It takes about two
-minutes. The default uses Flash-Lite for both agents because the free tier for Gemini 3.8 Flash was reported as about 20 requests a day, too few for
+A puzzle takes about 5 creator calls for reading, 1 or more for clue review, and at most 27 player calls
+(9 turns, three votes each). It takes about five minutes on the free tier, which allows 500 Flash-Lite requests a day. The default uses Flash-Lite for both agents because the free tier for Gemini 3.8 Flash was reported as about 20 requests a day, too few for
 five rounds. With a paid key, a larger `creator_model` should write better clues.
 
 ## Tests
@@ -152,6 +161,7 @@ impossible grids.
 - "Politics, business, tech" is read strictly: world, science and UK general news count as "other", headlines only.
 - Five rounds give at most 120 attempts. That calibrates a small model; it cannot prove a trend in the scores.
 - Creator and player use the same model, so the player may find the creator's wording easier than a person would.
+- News can be grim, and nothing filters it: final-1 has a clue about the Epstein case.
 - Some clues are still vague or clumsy. The automatic reviewer uses the same small model and lets some through.
 - An LLM player knows more than a real fan and never gets bored. See the one-page note.
 - LLM output varies between uncached runs, so a fresh run will not reproduce the same puzzles. Grid search, learning and

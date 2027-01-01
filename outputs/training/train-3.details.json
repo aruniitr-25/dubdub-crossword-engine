@@ -1,0 +1,372 @@
+{
+  "policy_version": 2,
+  "predicted_words_solved": {
+    "sports_fan": 5.0,
+    "entertainment_fan": 5.19,
+    "current_affairs_fan": 5.05
+  },
+  "predicted_chance_on_target": 0.641,
+  "creation": {
+    "candidates": 94,
+    "rejected_candidates": {
+      "evidence_not_verbatim": 2,
+      "bad_answer": 5,
+      "duplicate_answer": 2,
+      "answer_not_in_source": 1
+    },
+    "clues_sent_back": [
+      {
+        "answer": "LUCY",
+        "clue": "London scholar who published extensive research on medical commercialization",
+        "reason": "First name used alone instead of full name."
+      },
+      {
+        "answer": "PRICE",
+        "clue": "UK house metric showing a narrowing divide",
+        "reason": "Too generic; house price applies to many contexts."
+      },
+      {
+        "answer": "MAJOR",
+        "clue": "Adjective used on social media to describe the win from immigration policies",
+        "reason": "Answer is an adjective, not a noun."
+      },
+      {
+        "answer": "BORA",
+        "clue": "Distant tropical paradise setting for a romantic question",
+        "reason": "Clue says 'Bora' instead of 'Bora Bora'."
+      }
+    ],
+    "review_attempts": 4
+  },
+  "word_traits": {
+    "1A": {
+      "in_headline": false,
+      "read_in_full_by": [],
+      "familiarity": 1,
+      "clue_level": 2,
+      "crossed_share": 0.25
+    },
+    "2D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.6
+    },
+    "3A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 3,
+      "clue_level": 0,
+      "crossed_share": 0.14
+    },
+    "4A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 0,
+      "crossed_share": 0.38
+    },
+    "4D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 0,
+      "crossed_share": 0.4
+    },
+    "5D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.4
+    },
+    "6A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.2
+    },
+    "7A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 2,
+      "clue_level": 2,
+      "crossed_share": 0.2
+    }
+  },
+  "play_records": [
+    {
+      "persona": "sports_fan",
+      "miss_limit": 3,
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "FLEMING",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "PAYROLL",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "FRAUD",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "SULT",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "ACCOUNTS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "ABUSE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "miss_limit": 4,
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ABUSE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "LOUIS",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "WAGES",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "ACCOUNTS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "FRAUD",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "miss_limit": 6,
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "TRUMP",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "ACCOUNTS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "FRAUD",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "ABUSE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "DEBTS",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 2,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "ELMOE",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 3,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 4,
+          "words_solved": 4,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "player_usage": {
+    "calls": 27,
+    "cache_hits": 0,
+    "input_tokens": 149880,
+    "output_tokens": 5435
+  },
+  "creator_usage_so_far": {
+    "calls": 23,
+    "cache_hits": 0,
+    "input_tokens": 87628,
+    "output_tokens": 90852
+  }
+}

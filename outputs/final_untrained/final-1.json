@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-31",
+  "grid": [
+    "MURPHY#P#",
+    "###O###A#",
+    "###L###R#",
+    "GEMINI#A#",
+    "###C###M#",
+    "##BEDROOM",
+    "##E##O#U#",
+    "#GLASS#N#",
+    "##L##E#T#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "MURPHY",
+      "clue": "Slow bowler stepping up after an injury sidelines a fellow teammate",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "POLICE",
+      "clue": "Law enforcement agencies that dispersed crowds amid public safety concerns",
+      "topic": "other",
+      "source": {
+        "title": "Police issue warning as viral ‘mog battles’ descend on Britain’s high streets",
+        "url": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "PARAMOUNT",
+      "clue": "Network associated with a plus sign hosting a mundane bank raid",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Day review – Minnie Driver’s heist thriller is utterly mesmerising … and will leave you agog",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "GEMINI",
+      "clue": "Constellation-named software that became a default option for a million school administrators",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+        "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "BEDROOM",
+      "clue": "Domestic space where D’Leesa creates her club-track music",
+      "topic": "entertainment",
+      "source": {
+        "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
+        "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "BELL",
+      "clue": "Britain’s youngest female killer who died at age 69",
+      "topic": "other",
+      "source": {
+        "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "ROSE",
+      "clue": "Manager whose Bournemouth side ended the year with a 2-0 win",
+      "topic": "sports",
+      "source": {
+        "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
+        "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "GLASS",
+      "clue": "Philip whose minimalist music the author sought out",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MURPHY"
+        },
+        {
+          "word": "6D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "5D",
+          "guess": "BELL"
+        },
+        {
+          "word": "7A",
+          "guess": "GLASS"
+        },
+        {
+          "word": "5A",
+          "guess": "BEDROOM"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "PARAMOUNT"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "GLASS"
+        },
+        {
+          "word": "3D",
+          "guess": "PARAMOUNT"
+        },
+        {
+          "word": "5A",
+          "guess": "BEDROOM"
+        },
+        {
+          "word": "5D",
+          "guess": "BELL"
+        },
+        {
+          "word": "6D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "1A",
+          "guess": "SPINNY"
+        },
+        {
+          "word": "4A",
+          "guess": "POLARIS"
+        },
+        {
+          "word": "2D",
+          "guess": "POLICE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "1A",
+          "guess": "SPINNER"
+        },
+        {
+          "word": "7A",
+          "guess": "GLASS"
+        },
+        {
+          "word": "5A",
+          "guess": "BEDROOM"
+        },
+        {
+          "word": "5D",
+          "guess": "BELL"
+        },
+        {
+          "word": "6D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "2D",
+          "guess": "POLICE"
+        },
+        {
+          "word": "3D",
+          "guess": "DISNEYPLUS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

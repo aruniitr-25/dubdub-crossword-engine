@@ -14,8 +14,8 @@ Status is **Done** only where the evidence has been run. **Waiting** means the e
 | Empty guess is a miss, correct guess resets | `referee.play_persona` | `test_blanks_and_skipped_clues...`, `test_correct_guess_resets...` | Done |
 | Player has no memory and never changes | Separate process, `fingerprint` | `test_real_processes_play...`, `test_fingerprint_changes_with_the_player` | Done |
 | Player never sees answers | `PlayerView`, masked grid | `test_view_cannot_carry_answers_or_sources`, `test_only_solved_letters_are_revealed` | Done |
-| Creator updates itself from play | `learning/` | `test_opposite_feedback_gives_opposite_plans`, `test_five_rounds_each_using...`, `outputs/creator_state.json` (v0 to v5) | Done; no measurable improvement |
-| Five rounds, five days, one command | `scripts/train.py` | `outputs/training/run.log`, one uninterrupted run | Done |
+| Creator updates itself from play | `learning/` | `test_opposite_feedback_gives_opposite_plans`, `test_five_rounds_each_using...`, `outputs/creator_state.json` (v0 to v5) | Done; no measurable improvement in either of two runs |
+| Five rounds, five days, one command | `scripts/train.py` | `outputs/training/run.log` and `runs/run-1/training/run.log`, both uninterrupted | Done |
 | Improvement log written by code | `evaluation/reports.py` | `outputs/improvement_log.json` | Done |
 | Three unseen days, policy frozen | `scripts/generate_final.py` | `test_final_run_does_not_learn`, `test_refuses_training_days...`, `outputs/final/` | final-1 done; final-2 and final-3 wait for Jan 1 and 2 to end (UTC) |
 | Output matches the sample exactly | `schemas.Puzzle` | `test_output_has_exactly_the_sample_fields`, `test_all_eight_puzzles_pass...`, `scripts/validate_outputs.py` on all real puzzles | Done |

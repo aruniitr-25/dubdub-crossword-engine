@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#####HOWE",
+    "#######A#",
+    "#FLEMING#",
+    "#######E#",
+    "ACCOUNTS#",
+    "B#####R##",
+    "U##FRAUD#",
+    "S#####M##",
+    "EVANS#P##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "HOWE",
+      "clue": "Scientist who helped push boundaries at the Sanger Institute",
+      "topic": "other",
+      "source": {
+        "title": "Mistletoe claims world record for largest genome ever assembled",
+        "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "WAGES",
+      "clue": "Remuneration missed by ownership prior to suspending operations",
+      "topic": "sports",
+      "source": {
+        "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+        "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "FLEMING",
+      "clue": "Stephen leading the new coaching team for England",
+      "topic": "sports",
+      "source": {
+        "title": "Ollie Robinson says England are a stronger team without Stokes in bowling lineup",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/ollie-robinson-england-stronger-team-without-ben-stokes-cricket",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ACCOUNTS",
+      "clue": "Online ones containing personal data that were breached",
+      "topic": "current_affairs",
+      "source": {
+        "title": "I tried to delete my online accounts to protect myself from cyber-attacks. Here’s what happened",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/data-deletion-cyber-breach-protection-australia",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "ABUSE",
+      "clue": "Alleged mistreatment faced as a toddler by a pop star",
+      "topic": "entertainment",
+      "source": {
+        "title": "Justin Timberlake reflects further on alleged abuse as a toddler: ‘I was having destructive thoughts’",
+        "url": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "TRUMP",
+      "clue": "US president whose immigration policies led to a standstill in numbers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+        "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "FRAUD",
+      "clue": "Crime involving parliamentary expenses committed by Matthew Torbitt",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "EVANS",
+      "clue": "Teenage parachutist whose fictional revival featured time travel",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best theatre, comedy and dance of 2026",
+        "url": "https://www.theguardian.com/stage/2026/dec/23/the-best-theatre-comedy-and-dance-of-2026",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "FLEMING"
+        },
+        {
+          "word": "2D",
+          "guess": "PAYROLL"
+        },
+        {
+          "word": "6A",
+          "guess": "FRAUD"
+        },
+        {
+          "word": "1A",
+          "guess": "SULT"
+        },
+        {
+          "word": "4A",
+          "guess": "ACCOUNTS"
+        },
+        {
+          "word": "4D",
+          "guess": "ABUSE"
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ABUSE"
+        },
+        {
+          "word": "7A",
+          "guess": "LOUIS"
+        },
+        {
+          "word": "2D",
+          "guess": "WAGES"
+        },
+        {
+          "word": "4A",
+          "guess": "ACCOUNTS"
+        },
+        {
+          "word": "6A",
+          "guess": "FRAUD"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "4A",
+          "guess": "ACCOUNTS"
+        },
+        {
+          "word": "6A",
+          "guess": "FRAUD"
+        },
+        {
+          "word": "4D",
+          "guess": "ABUSE"
+        },
+        {
+          "word": "2D",
+          "guess": "DEBTS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "ELMOE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

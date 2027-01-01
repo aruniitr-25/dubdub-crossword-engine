@@ -1,0 +1,36 @@
+2027-01-01 08:49:24,705 INFO crossword_engine.news.acquisition: edition 2026-12-31: 30 articles, dropped {'wrong_date': 0, 'too_short': 0, 'already_used': 0, 'duplicate': 1}
+2027-01-01 08:50:59,679 INFO crossword_engine.creator.creator_agent: grid search: 1200 valid layouts, best value 0.684
+transient LLM failure (HTTP 503), retrying in 3s
+transient LLM failure (HTTP 503), retrying in 3s
+transient LLM failure (HTTP 503), retrying in 2s
+transient LLM failure (HTTP 503), retrying in 4s
+transient LLM failure (HTTP 503), retrying in 2s
+transient LLM failure (HTTP 503), retrying in 2s
+transient LLM failure (HTTP 503), retrying in 3s
+transient LLM failure (HTTP 503), retrying in 5s
+transient LLM failure (HTTP 503), retrying in 2s
+2027-01-01 08:55:00,520 INFO crossword_engine.pipeline: final-1 (2026-12-31): {'sports_fan': 3, 'entertainment_fan': 3, 'current_affairs_fan': 5}
+2027-01-01 08:56:45,886 INFO crossword_engine.creator.creator_agent: grid search: 1200 valid layouts, best value 0.506
+transient LLM failure (HTTP 503), retrying in 3s
+transient LLM failure (HTTP 503), retrying in 5s
+transient LLM failure (HTTP 503), retrying in 2s
+transient LLM failure (HTTP 503), retrying in 2s
+transient LLM failure (HTTP 503), retrying in 4s
+transient LLM failure (HTTP 503), retrying in 2s
+transient LLM failure (HTTP 503), retrying in 4s
+2027-01-01 09:00:41,109 INFO crossword_engine.pipeline: final-1 (2026-12-31): {'sports_fan': 6, 'entertainment_fan': 6, 'current_affairs_fan': 6}
+# Final run report
+
+
+The trained policy is frozen here: nothing below was used for learning.
+
+| Puzzle | News date | Policy | Sports | Entertainment | Current affairs | Distance from target |
+|---|---|---|---|---|---|---|
+| final-1 | 2026-12-31 | trained | 3 | 3 | 5 | 1.33 |
+| final-1 | 2026-12-31 | untrained | 6 | 6 | 6 | 0.0 |
+
+- **Trained**: 33% of persona scores on target, mean distance 1.33
+- **Untrained**: 100% of persona scores on target, mean distance 0.0
+
+Three puzzles and nine persona scores are a small sample; treat differences as indicative.
+
