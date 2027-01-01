@@ -16,13 +16,14 @@ refits on every attempt so far, then changes its plan for the next puzzle and ho
 effect cannot be measured. LLM-drawn grids, because they are unreliable. LangGraph, because the flow is one fixed loop.
 
 **What the creator learned.** In both runs it moved from standard to direct clues after round 1, and to more headline words. In run 2 it
-also learned that being in a headline matters more than it assumed; run 1 did not show that. Words a persona had not seen anywhere were solved only 8 times in 60.
+also learned that being in a headline matters more than it assumed; run 1 did not show that. Words a persona had seen nowhere in the clue's own story were solved only 10 times in 71.
 
 **Did it improve?** Not measurably. In run 1, chance hid any effect: one unchanged puzzle gave the entertainment fan 2, 5, 7 and 3. So I made
 the player take a majority of three replies, tightened the clue rules, froze both and ran five rounds again on other days. Mean distance from
 target in run 2 was 0.33, 0.0, 0.33, 1.0, 0.0. The trained model predicted the player slightly better than the untrained one, but within
-the margin of error. On December 31 the trained creator scored 3, 3, 5 and the untrained one 6, 6, 6. The starting
-beliefs were already close to right, which left little to learn. In simulation the same rule does help when they are wrong.
+the margin of error. On December 31 the trained creator scored 3, 3, 5 and the untrained one 6, 6, 6. That gap
+came mostly from two misleading clues. Given the same candidate words, training changed the puzzles about as much as a new random seed. The
+starting beliefs were already close to right, and five rounds are too few to refine them.
 
 **Where the player is unlike a person.** It recalls every article exactly and never skims. It knows far more than
 a real fan. It gives up by a counter, not from boredom. It shares a model with the creator, so the clues may suit it

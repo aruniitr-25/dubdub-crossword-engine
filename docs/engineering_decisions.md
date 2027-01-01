@@ -71,6 +71,8 @@ No measurable improvement in either run; the numbers are in the README. What the
   of 34 in run 2 (11.4 expected). The model has no separate term for them, so it could only partly correct this.
 - **The player is noisy**, which 15 scores cannot average out.
 
+The full analysis is in [learning_investigation.md](learning_investigation.md).
+
 ### Making the player steadier
 
 Measured only on trial puzzles from December 19 and 20, as the standard deviation of words solved over repeated plays

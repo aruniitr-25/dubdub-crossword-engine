@@ -6,7 +6,6 @@ Usage: python scripts/replay_noise.py training/train-1 final/final-1 --repeats 3
 import argparse
 import json
 import tempfile
-from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
@@ -49,7 +48,6 @@ if __name__ == "__main__":
             scores.append({r.persona: r.words_solved for r in records})
         return {"puzzle": name, "original_then_replays": scores}
 
-    with ThreadPoolExecutor(2) as pool:
-        result = list(pool.map(replay, args.puzzles))
+    result = [replay(name) for name in args.puzzles]      # one at a time, to stay under the request limit
     write_json(out / "noise.json", result)
     print(Path(out / "noise.json").read_text())

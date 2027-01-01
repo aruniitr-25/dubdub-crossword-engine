@@ -120,6 +120,8 @@ Distance is the mean number of words away from the 5 to 6 target.
   In run 2 it was slightly better (0.014 lower, standard error 0.027). Neither is distinguishable from zero. `python scripts/compare_runs.py runs/run-1 outputs` recomputes this.
 - **Unseen day, December 31.** Run 2's trained creator scored 3, 3, 5; the untrained one scored 6, 6, 6. In run 1 it was 4, 3, 5 against 4, 4, 7.
 
+[docs/learning_investigation.md](docs/learning_investigation.md) explains why training did not help.
+
 **Why there are two runs.** After run 1, replaying one unchanged puzzle gave the entertainment fan 2, 5, 7 and 3, so
 chance hid any learning. Run 2 changed the player (each answer is now the majority of three replies), the clue and answer rules, and the
 training days. These were settled on December 19 and 20, outside both runs, and frozen before round 1. Because the
