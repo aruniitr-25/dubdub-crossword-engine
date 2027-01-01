@@ -15,8 +15,8 @@ refits on every attempt so far, then changes its plan for the next puzzle and ho
 **Rejected.** Reinforcement learning, because five rounds are far too few. Letting the LLM rewrite its own prompt, because the
 effect cannot be measured. LLM-drawn grids, because they are unreliable. LangGraph, because the flow is one fixed loop.
 
-**What the creator learned.** In both runs it moved from standard to direct clues after round 1, and later towards more headline words. It learned
-that a word's presence in a headline matters more than it assumed. Words a persona had not seen anywhere were solved only 8 times in 60.
+**What the creator learned.** In both runs it moved from standard to direct clues after round 1, and to more headline words. In run 2 it
+also learned that being in a headline matters more than it assumed; run 1 did not show that. Words a persona had not seen anywhere were solved only 8 times in 60.
 
 **Did it improve?** Not measurably. In run 1, chance hid any effect: one unchanged puzzle gave the entertainment fan 2, 5, 7 and 3. So I made
 the player take a majority of three replies, tightened the clue rules, froze both and ran five rounds again on other days. Mean distance from
