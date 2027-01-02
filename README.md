@@ -104,6 +104,7 @@ level) and the score that picks the grid.
 | `outputs/final/final-N.json` | **The three puzzles to submit** |
 | `outputs/final_untrained/` | The same three days made by the untrained policy v0, for comparison |
 | `outputs/final_report.md` | Trained against untrained |
+| `outputs/noise.json` | Replays of both final-1 puzzles, from `scripts/replay_noise.py` |
 | `runs/run-1/` | The first complete run, with `noise.json` (replays of its puzzles) |
 | `docs/evidence/` | Trial puzzles and player noise measurements from December 19 and 20 |
 | `*.details.json` | Per-attempt records, predictions, word traits, LLM usage |
@@ -126,7 +127,14 @@ Distance is the mean number of words away from the 5 to 6 target.
 - **No trend.** Scores on target: 11 of 15 in run 1, 10 of 15 in run 2.
 - **Prediction.** In run 1 the trained policy predicted the player slightly worse than the untrained one (loss 0.026 higher, standard error 0.020).
   In run 2 it was slightly better (0.014 lower, standard error 0.027). Neither is distinguishable from zero. `python scripts/compare_runs.py runs/run-1 outputs` recomputes this.
-- **Unseen day, December 31.** Run 2's trained creator scored 3, 3, 5; the untrained one scored 6, 6, 6. In run 1 it was 4, 3, 5 against 4, 4, 7.
+- **Unseen days.** Scores are sports, entertainment, current affairs. The trained creator did not beat the untrained one:
+
+  | Final puzzle | Trained (submitted) | Untrained |
+  |---|---|---|
+  | final-1, December 31 | 3, 3, 5 | 6, 6, 6 |
+  | final-2, January 1 | 5, 5, 7 | 6, 6, 4 |
+
+  Replaying both final-1 puzzles twice gave nearly the same scores, so that gap is real for that day. In run 1, December 31 was 4, 3, 5 against 4, 4, 7.
 
 [docs/learning_investigation.md](docs/learning_investigation.md) explains why training did not help.
 

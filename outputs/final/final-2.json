@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2027-01-01",
+  "grid": [
+    "MUSK###M#",
+    "###E###A#",
+    "BEVERLEY#",
+    "R##P#I#O#",
+    "I##E#O#R#",
+    "S#GRANT##",
+    "T####S###",
+    "O########",
+    "LINTOTT##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "MUSK",
+      "clue": "Tech figure whom George Cottrell flew to Florida to meet",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "KEEPER",
+      "clue": "Position played by Gianluigi Donnarumma and Gerónimo Rulli",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
+        "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "MAYOR",
+      "clue": "Office held by Zohran Mamdani in the largest US city",
+      "topic": "other",
+      "source": {
+        "title": "Mamdani’s first year: what the New York mayor delivered on – and where he stumbled",
+        "url": "https://www.theguardian.com/us-news/2027/jan/01/zohran-mamdani-first-year-mayor",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "BEVERLEY",
+      "clue": "Town home to an immense gothic minster and St Mary's church",
+      "topic": "other",
+      "source": {
+        "title": "A role in stone: British teenagers carve out futures in medieval building skills",
+        "url": "https://www.theguardian.com/society/2027/jan/01/british-teenagers-carve-out-futures-in-medieval-building-skills-beverley",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "BRISTOL",
+      "clue": "City whose football club is managed by Aaron Ramsey",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+        "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "LIONS",
+      "clue": "Detroit team facing Chicago in a winner-take-all NFC North clash",
+      "topic": "sports",
+      "source": {
+        "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "GRANT",
+      "clue": "Surname of Richard dropped in a television review",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Traitors review – the nation’s favourite bloodsport is back ... and someone’s dropped a Richard E Grant",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-traitors-review-bbc-season-5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "LINTOTT",
+      "clue": "Broadcaster who noted that the body responsible for the Quadrantids is a mystery",
+      "topic": "other",
+      "source": {
+        "title": "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night",
+        "url": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GOALIE"
+        },
+        {
+          "word": "5D",
+          "guess": "LIONS"
+        },
+        {
+          "word": "4D",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "6A",
+          "guess": "GRANT"
+        },
+        {
+          "word": "3D",
+          "guess": "MAYOR"
+        },
+        {
+          "word": "1A",
+          "guess": "ELON"
+        },
+        {
+          "word": "7A",
+          "guess": "LINDLEY"
+        },
+        {
+          "word": "4A",
+          "guess": "BEVERLEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "GRANT"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "5D",
+          "guess": "LIONS"
+        },
+        {
+          "word": "3D",
+          "guess": "MAYOR"
+        },
+        {
+          "word": "4A",
+          "guess": "BEVERLEY"
+        },
+        {
+          "word": "7A",
+          "guess": "LATIMER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MUSK"
+        },
+        {
+          "word": "3D",
+          "guess": "MAYOR"
+        },
+        {
+          "word": "4D",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "5D",
+          "guess": "LIONS"
+        },
+        {
+          "word": "6A",
+          "guess": "GRANT"
+        },
+        {
+          "word": "7A",
+          "guess": "INGHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "KEEPER"
+        },
+        {
+          "word": "4A",
+          "guess": "BEVERLEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

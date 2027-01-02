@@ -1,0 +1,366 @@
+{
+  "policy_version": 5,
+  "predicted_words_solved": {
+    "sports_fan": 5.57,
+    "entertainment_fan": 5.61,
+    "current_affairs_fan": 5.04
+  },
+  "predicted_chance_on_target": 0.649,
+  "creation": {
+    "candidates": 61,
+    "rejected_candidates": {
+      "evidence_not_verbatim": 9,
+      "bad_answer": 5,
+      "duplicate_answer": 3,
+      "answer_not_in_source": 2
+    },
+    "clues_sent_back": [
+      {
+        "answer": "DOGS",
+        "clue": "ABC television program featuring canine trainees premiering January 3",
+        "reason": "Dogs is only half of the show's title."
+      },
+      {
+        "answer": "ROSE",
+        "clue": "Bowl game postponed due to severe southern California storms",
+        "reason": "Rose is only half of the bowl game name."
+      },
+      {
+        "answer": "CASINO",
+        "clue": "Dancing cathedral once packed with working-class teenagers",
+        "reason": "Incomplete proper name; not used alone in the text."
+      },
+      {
+        "answer": "LOBOS",
+        "clue": "Latin rock band famous for their hit cover of La Bamba",
+        "reason": "Incomplete band name; should be Los Lobos."
+      }
+    ],
+    "review_attempts": 4
+  },
+  "word_traits": {
+    "1A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.25
+    },
+    "2D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.5
+    },
+    "3D": {
+      "in_headline": true,
+      "read_in_full_by": [],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.2
+    },
+    "4A": {
+      "in_headline": false,
+      "read_in_full_by": [],
+      "familiarity": 3,
+      "clue_level": 2,
+      "crossed_share": 0.5
+    },
+    "4D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.29
+    },
+    "5D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.4
+    },
+    "6A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.4
+    },
+    "7A": {
+      "in_headline": false,
+      "read_in_full_by": [],
+      "familiarity": 2,
+      "clue_level": 2,
+      "crossed_share": 0.14
+    }
+  },
+  "play_records": [
+    {
+      "persona": "sports_fan",
+      "miss_limit": 3,
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "GOALIE",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 0,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "LIONS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "BRISTOL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "GRANT",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "MAYOR",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "ELON",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "LINDLEY",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "BEVERLEY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "miss_limit": 4,
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "GRANT",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 2,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "BRISTOL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "LIONS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "MAYOR",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "BEVERLEY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "LATIMER",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "miss_limit": 6,
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MUSK",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "3D",
+          "guess": "MAYOR",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "BRISTOL",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "LIONS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "GRANT",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "INGHAM",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "KEEPER",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "4A",
+          "guess": "BEVERLEY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 7,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "player_usage": {
+    "calls": 27,
+    "cache_hits": 0,
+    "input_tokens": 145428,
+    "output_tokens": 5697
+  },
+  "creator_usage_so_far": {
+    "calls": 9,
+    "cache_hits": 0,
+    "input_tokens": 33101,
+    "output_tokens": 32688
+  }
+}

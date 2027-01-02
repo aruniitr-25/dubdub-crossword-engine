@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2027-01-01",
+  "grid": [
+    "#R######I",
+    "LIONS#S#P",
+    "#C##A#E#H",
+    "#E##F#I#O",
+    "##EVERTON",
+    "####T#I#E",
+    "SULEYMAN#",
+    "######L##",
+    "##PARKER#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "RICE",
+      "clue": "Arsenal midfielder whose body language signals fatigue",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
+        "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "IPHONE",
+      "clue": "Apple device turning 20 after being unveiled by Steve Jobs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The iPhone is turning 20: share your memories",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/the-iphone-is-turning-20-share-your-memories",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "LIONS",
+      "clue": "Detroit team hosting Chicago in the NFC North showdown",
+      "topic": "sports",
+      "source": {
+        "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "SAFETY",
+      "clue": "Protection-focused agreement sought by experts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "SEITIALE",
+      "clue": "Parent who called for better regulations and rules on water craft",
+      "topic": "other",
+      "source": {
+        "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+        "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "EVERTON",
+      "clue": "Football team that suffered a humbling defeat against Leeds",
+      "topic": "sports",
+      "source": {
+        "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+        "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "SULEYMAN",
+      "clue": "Techno-optimist and co-founder of DeepMind",
+      "topic": "entertainment",
+      "source": {
+        "title": "Books to look out for in 2027 – nonfiction",
+        "url": "https://www.theguardian.com/culture/2027/jan/01/books-to-look-out-for-in-2027-nonfiction",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "PARKER",
+      "clue": "Opposing coach who once duelled Ramsey in midfield",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+        "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RICE"
+        },
+        {
+          "word": "3A",
+          "guess": "LIONS"
+        },
+        {
+          "word": "6A",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "8A",
+          "guess": "PARKER"
+        },
+        {
+          "word": "5D",
+          "guess": "MACCALLO"
+        },
+        {
+          "word": "2D",
+          "guess": "IPHONE"
+        },
+        {
+          "word": "4D",
+          "guess": "SAFETY"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SULEYMAN"
+        },
+        {
+          "word": "3A",
+          "guess": "LIONS"
+        },
+        {
+          "word": "1D",
+          "guess": "RICE"
+        },
+        {
+          "word": "2D",
+          "guess": "IPHONE"
+        },
+        {
+          "word": "4D",
+          "guess": "SAFETY"
+        },
+        {
+          "word": "5D",
+          "guess": "CROUCHER"
+        },
+        {
+          "word": "6A",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IPHONE"
+        },
+        {
+          "word": "3A",
+          "guess": "LIONS"
+        },
+        {
+          "word": "1D",
+          "guess": "RICE"
+        },
+        {
+          "word": "4D",
+          "guess": "SAFETY"
+        },
+        {
+          "word": "5D",
+          "guess": "PETERSEN"
+        },
+        {
+          "word": "6A",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "7A",
+          "guess": "HASSABIS"
+        },
+        {
+          "word": "8A",
+          "guess": "LAMPARD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

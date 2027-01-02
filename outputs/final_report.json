@@ -36,6 +36,43 @@
         "log_loss_policy": 0.798,
         "log_loss_untrained": 0.684
       }
+    },
+    {
+      "puzzle_id": "final-2",
+      "news_date": "2027-01-01",
+      "policy_version": 5,
+      "metrics": {
+        "words_solved": {
+          "sports_fan": 5,
+          "entertainment_fan": 5,
+          "current_affairs_fan": 7
+        },
+        "gave_up": {
+          "sports_fan": false,
+          "entertainment_fan": false,
+          "current_affairs_fan": false
+        },
+        "assessment": {
+          "sports_fan": "on_target",
+          "entertainment_fan": "on_target",
+          "current_affairs_fan": "too_easy"
+        },
+        "mean_words_solved": 5.67,
+        "mean_distance_from_target": 0.33,
+        "share_on_target": 0.67,
+        "share_too_hard": 0.0,
+        "share_too_easy": 0.33
+      },
+      "predicted_words_solved": {
+        "sports_fan": 5.57,
+        "entertainment_fan": 5.61,
+        "current_affairs_fan": 5.04
+      },
+      "prediction": {
+        "attempts": 24,
+        "log_loss_policy": 0.559,
+        "log_loss_untrained": 0.539
+      }
     }
   ],
   "untrained": [
@@ -75,10 +112,47 @@
         "log_loss_policy": 0.391,
         "log_loss_untrained": 0.391
       }
+    },
+    {
+      "puzzle_id": "final-2",
+      "news_date": "2027-01-01",
+      "policy_version": 0,
+      "metrics": {
+        "words_solved": {
+          "sports_fan": 6,
+          "entertainment_fan": 6,
+          "current_affairs_fan": 4
+        },
+        "gave_up": {
+          "sports_fan": false,
+          "entertainment_fan": false,
+          "current_affairs_fan": false
+        },
+        "assessment": {
+          "sports_fan": "on_target",
+          "entertainment_fan": "on_target",
+          "current_affairs_fan": "too_hard"
+        },
+        "mean_words_solved": 5.33,
+        "mean_distance_from_target": 0.33,
+        "share_on_target": 0.67,
+        "share_too_hard": 0.33,
+        "share_too_easy": 0.0
+      },
+      "predicted_words_solved": {
+        "sports_fan": 5.14,
+        "entertainment_fan": 4.65,
+        "current_affairs_fan": 4.71
+      },
+      "prediction": {
+        "attempts": 24,
+        "log_loss_policy": 0.357,
+        "log_loss_untrained": 0.357
+      }
     }
   ],
   "run": {
-    "started_at": "2027-01-01T08:49:24+00:00",
+    "started_at": "2027-01-02T08:05:53+00:00",
     "seed": 20270103,
     "llm_provider": "gemini",
     "creator_model": "gemini-3.5-flash-lite",
@@ -142,17 +216,17 @@
     }
   },
   "trained_mean": {
-    "mean_words_solved": 3.67,
-    "mean_distance_from_target": 1.33,
-    "share_on_target": 0.33,
-    "share_too_hard": 0.67,
-    "share_too_easy": 0.0
+    "mean_words_solved": 4.67,
+    "mean_distance_from_target": 0.83,
+    "share_on_target": 0.5,
+    "share_too_hard": 0.34,
+    "share_too_easy": 0.17
   },
   "untrained_mean": {
-    "mean_words_solved": 6.0,
-    "mean_distance_from_target": 0.0,
-    "share_on_target": 1.0,
-    "share_too_hard": 0.0,
+    "mean_words_solved": 5.67,
+    "mean_distance_from_target": 0.17,
+    "share_on_target": 0.83,
+    "share_too_hard": 0.17,
     "share_too_easy": 0.0
   }
 }

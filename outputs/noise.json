@@ -1,0 +1,42 @@
+[
+  {
+    "puzzle": "final/final-1",
+    "original_then_replays": [
+      {
+        "sports_fan": 3,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 5
+      },
+      {
+        "sports_fan": 3,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 4
+      },
+      {
+        "sports_fan": 3,
+        "entertainment_fan": 3,
+        "current_affairs_fan": 6
+      }
+    ]
+  },
+  {
+    "puzzle": "final_untrained/final-1",
+    "original_then_replays": [
+      {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      }
+    ]
+  }
+]

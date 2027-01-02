@@ -1,6 +1,6 @@
 # One page: a crossword engine that learns
 
-*Results so far: two training runs and final-1. To be updated after final-2 and final-3.*
+*Results so far: two training runs, final-1 and final-2. To be updated after final-3.*
 
 **Key choices.** The LLM does only the language work: it reads the day's Guardian articles, proposes answers with a quoted
 source sentence, and writes clues at three levels. Code does everything that can be checked. It confirms the answer and
@@ -21,8 +21,8 @@ also learned that being in a headline matters more than it assumed; run 1 did no
 **Did it improve?** Not measurably. In run 1, chance hid any effect: one unchanged puzzle gave the entertainment fan 2, 5, 7 and 3. So I made
 the player take a majority of three replies, tightened the clue rules, froze both and ran five rounds again on other days. Mean distance from
 target in run 2 was 0.33, 0.0, 0.33, 1.0, 0.0. The trained model predicted the player slightly better than the untrained one, but within
-the margin of error. On December 31 the trained creator scored 3, 3, 5 and the untrained one 6, 6, 6. That gap
-came mostly from two misleading clues. Given the same candidate words, training changed the puzzles about as much as a new random seed. The
+the margin of error. On December 31 the trained creator scored 3, 3, 5 and the untrained one 6, 6, 6,
+mostly because of two misleading clues. On January 1 it was 5, 5, 7 against 6, 6, 4. Given the same candidate words, training changed the puzzles about as much as a new random seed. The
 starting beliefs were already close to right, and five rounds are too few to refine them.
 
 **Where the player is unlike a person.** It recalls every article exactly and never skims. It knows far more than

@@ -58,6 +58,11 @@ Same day, same 30 articles, same player (checked by fingerprint), same excluded 
 
 So the comparison is fair but very noisy: one puzzle per creator cannot rank them.
 
+*Added January 2.* Both December 31 puzzles were then played twice more by the same player (`outputs/noise.json`). The trained one scored 3, 3, 4 and
+3, 3, 6, after 3, 3, 5. The untrained one scored 6, 6, 6 and 6, 5, 6, after 6, 6, 6. So the gap on that day was not luck in the playing: the trained puzzle really was harder,
+which fits the two misleading clues in question 1. What varies by chance is mostly which words and clues a puzzle ends up with. On January 1 the two creators were
+equally close to target (5, 5, 7 trained and 6, 6, 4 untrained).
+
 ## 6. Did any single metric improve?
 
 No performance metric improved reliably. Checked: scores on target, distance from target, prediction loss overall, prediction loss on seen and unseen words.

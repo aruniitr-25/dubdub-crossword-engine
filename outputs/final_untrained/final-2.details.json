@@ -1,0 +1,401 @@
+{
+  "policy_version": 0,
+  "predicted_words_solved": {
+    "sports_fan": 5.14,
+    "entertainment_fan": 4.65,
+    "current_affairs_fan": 4.71
+  },
+  "predicted_chance_on_target": 0.497,
+  "creation": {
+    "candidates": 83,
+    "rejected_candidates": {
+      "evidence_not_verbatim": 5,
+      "bad_answer": 5,
+      "duplicate_answer": 3,
+      "answer_not_in_source": 1
+    },
+    "clues_sent_back": [
+      {
+        "answer": "FANBID",
+        "clue": "Website whose owner, James Linnen, received many toe requests",
+        "reason": "Fanbid is a website, not a noun referring to a person or standalone entity."
+      },
+      {
+        "answer": "DELO",
+        "clue": "Crypto billionaire who gave £36m to a political party in July",
+        "reason": "Delo is only half of a name here (Ben Delo)."
+      },
+      {
+        "answer": "EASY",
+        "clue": "Start-up payments company acquired by a veterinary group in 2020",
+        "reason": "Easy is only the first word of the company Easy Direct Debits."
+      },
+      {
+        "answer": "LOBOS",
+        "clue": "Latin rock band co-founded by Louie Pérez",
+        "reason": "Los Lobos is referred to by just 'Lobos', which is incomplete."
+      },
+      {
+        "answer": "POGBA",
+        "clue": "Paul who defended Manchester United's squad from former players",
+        "reason": "Pogba is only a last name used alone, better to use Paul Pogba."
+      },
+      {
+        "answer": "BAMBA",
+        "clue": "Ritchie Valens hit covered by Los Lobos for a biopic",
+        "reason": "Incomplete half of the song title La Bamba."
+      },
+      {
+        "answer": "ROSE",
+        "clue": "Bowl game postponed until Saturday due to a powerful winter storm",
+        "reason": "Rose is only half of the name Rose Bowl."
+      },
+      {
+        "answer": "SPREE",
+        "clue": "Staffing expansion embarked upon by Reform UK after a massive cash injection",
+        "reason": "Not a noun alone, part of hiring spree."
+      },
+      {
+        "answer": "WHITE",
+        "clue": "Executive mansion housing Donald Trump during his penultimate calendar year",
+        "reason": "White House is the proper noun."
+      },
+      {
+        "answer": "CLIMB",
+        "clue": "Upward movement seen in recent electricity consumption figures",
+        "reason": "Answer is a verb, not a noun."
+      }
+    ],
+    "review_attempts": 6
+  },
+  "word_traits": {
+    "1D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 1,
+      "crossed_share": 0.25
+    },
+    "2D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.17
+    },
+    "3A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 0,
+      "crossed_share": 0.4
+    },
+    "4D": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "current_affairs_fan",
+        "sports_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 1,
+      "crossed_share": 0.5
+    },
+    "5D": {
+      "in_headline": false,
+      "read_in_full_by": [],
+      "familiarity": 1,
+      "clue_level": 2,
+      "crossed_share": 0.38
+    },
+    "6A": {
+      "in_headline": true,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 5,
+      "clue_level": 0,
+      "crossed_share": 0.43
+    },
+    "7A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "entertainment_fan"
+      ],
+      "familiarity": 3,
+      "clue_level": 2,
+      "crossed_share": 0.25
+    },
+    "8A": {
+      "in_headline": false,
+      "read_in_full_by": [
+        "sports_fan"
+      ],
+      "familiarity": 4,
+      "clue_level": 2,
+      "crossed_share": 0.17
+    }
+  },
+  "play_records": [
+    {
+      "persona": "sports_fan",
+      "miss_limit": 3,
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RICE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "LIONS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "EVERTON",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "PARKER",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "MACCALLO",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "IPHONE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "SAFETY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 6,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "miss_limit": 4,
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SULEYMAN",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "LIONS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "RICE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "2D",
+          "guess": "IPHONE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "SAFETY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "CROUCHER",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 5,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "EVERTON",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 6,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "correct": false,
+          "empty": true,
+          "consecutive_misses": 1,
+          "words_solved": 6,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "miss_limit": 6,
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IPHONE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 1,
+          "gave_up": false
+        },
+        {
+          "word": "3A",
+          "guess": "LIONS",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 2,
+          "gave_up": false
+        },
+        {
+          "word": "1D",
+          "guess": "RICE",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 3,
+          "gave_up": false
+        },
+        {
+          "word": "4D",
+          "guess": "SAFETY",
+          "correct": true,
+          "empty": false,
+          "consecutive_misses": 0,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "5D",
+          "guess": "PETERSEN",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 1,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "6A",
+          "guess": "BRISTOL",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 2,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "7A",
+          "guess": "HASSABIS",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 3,
+          "words_solved": 4,
+          "gave_up": false
+        },
+        {
+          "word": "8A",
+          "guess": "LAMPARD",
+          "correct": false,
+          "empty": false,
+          "consecutive_misses": 4,
+          "words_solved": 4,
+          "gave_up": false
+        }
+      ],
+      "unattempted": [],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "player_usage": {
+    "calls": 27,
+    "cache_hits": 0,
+    "input_tokens": 144924,
+    "output_tokens": 6069
+  },
+  "creator_usage_so_far": {
+    "calls": 19,
+    "cache_hits": 0,
+    "input_tokens": 70887,
+    "output_tokens": 60489
+  }
+}

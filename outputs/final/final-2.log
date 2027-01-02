@@ -1,0 +1,40 @@
+2027-01-02 08:05:54,249 INFO crossword_engine.news.providers: skipped, first published on 2026-09-10: https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot
+2027-01-02 08:05:55,081 INFO crossword_engine.news.providers: skipped, first published on 2021-08-27: https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers
+2027-01-02 08:05:55,142 INFO crossword_engine.news.acquisition: edition 2027-01-01: 30 articles, dropped {'wrong_date': 0, 'too_short': 0, 'already_used': 0, 'duplicate': 0}
+2027-01-02 08:06:23,051 WARNING crossword_engine.llm.base: transient LLM failure (HTTP 503), retrying in 3s
+2027-01-02 08:06:36,923 WARNING crossword_engine.llm.base: transient LLM failure (HTTP 503), retrying in 3s
+2027-01-02 08:06:45,550 WARNING crossword_engine.llm.base: transient LLM failure (HTTP 503), retrying in 5s
+2027-01-02 08:06:53,476 WARNING crossword_engine.llm.base: transient LLM failure (HTTP 503), retrying in 8s
+2027-01-02 08:07:46,119 INFO crossword_engine.creator.creator_agent: grid search: 1200 valid layouts, best value 0.690
+2027-01-02 08:08:02,753 INFO crossword_engine.creator.creator_agent: grid search: 1200 valid layouts, best value 0.691
+2027-01-02 08:08:18,293 INFO crossword_engine.creator.creator_agent: grid search: 1200 valid layouts, best value 0.718
+2027-01-02 08:08:21,146 WARNING crossword_engine.llm.base: transient LLM failure (HTTP 503), retrying in 2s
+2027-01-02 08:08:25,863 WARNING crossword_engine.llm.base: transient LLM failure (HTTP 503), retrying in 4s
+2027-01-02 08:08:45,469 INFO crossword_engine.creator.creator_agent: grid search: 1200 valid layouts, best value 0.697
+transient LLM failure (HTTP 503), retrying in 3s
+2027-01-02 08:11:38,555 INFO crossword_engine.pipeline: final-2 (2027-01-01): {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 7}
+2027-01-02 08:12:44,372 INFO crossword_engine.creator.creator_agent: grid search: 1200 valid layouts, best value 0.510
+2027-01-02 08:13:04,218 INFO crossword_engine.creator.creator_agent: grid search: 1200 valid layouts, best value 0.513
+2027-01-02 08:13:27,618 INFO crossword_engine.creator.creator_agent: grid search: 1200 valid layouts, best value 0.515
+2027-01-02 08:13:52,061 INFO crossword_engine.creator.creator_agent: grid search: 1200 valid layouts, best value 0.511
+2027-01-02 08:14:11,402 INFO crossword_engine.creator.creator_agent: grid search: 1200 valid layouts, best value 0.518
+2027-01-02 08:14:34,340 INFO crossword_engine.creator.creator_agent: grid search: 1200 valid layouts, best value 0.515
+2027-01-02 08:17:22,959 INFO crossword_engine.pipeline: final-2 (2027-01-01): {'sports_fan': 6, 'entertainment_fan': 6, 'current_affairs_fan': 4}
+# Final run report
+
+
+The trained policy is frozen here: nothing below was used for learning.
+
+| Puzzle | News date | Policy | Sports | Entertainment | Current affairs | Distance from target |
+|---|---|---|---|---|---|---|
+| final-1 | 2026-12-31 | trained | 3 | 3 | 5 | 1.33 |
+| final-2 | 2027-01-01 | trained | 5 | 5 | 7 | 0.33 |
+| final-1 | 2026-12-31 | untrained | 6 | 6 | 6 | 0.0 |
+| final-2 | 2027-01-01 | untrained | 6 | 6 | 4 | 0.33 |
+
+- **Trained**: 50% of persona scores on target, mean distance 0.83
+- **Untrained**: 83% of persona scores on target, mean distance 0.17
+
+Three puzzles and nine persona scores are a small sample; treat differences as indicative.
+
+exit 0

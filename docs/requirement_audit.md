@@ -17,7 +17,7 @@ Status is **Done** only where the evidence has been run. **Waiting** means the e
 | Creator updates itself from play | `learning/` | `test_opposite_feedback_gives_opposite_plans`, `test_five_rounds_each_using...`, `outputs/creator_state.json` (v0 to v5) | Done; no measurable improvement in either of two runs, explained in `docs/learning_investigation.md` |
 | Five rounds, five days, one command | `scripts/train.py` | `outputs/training/run.log` and `runs/run-1/training/run.log`, both uninterrupted | Done |
 | Improvement log written by code | `evaluation/reports.py` | `outputs/improvement_log.json` | Done |
-| Three unseen days, policy frozen | `scripts/generate_final.py` | `test_final_run_does_not_learn`, `test_refuses_training_days...`, `outputs/final/` | final-1 done; final-2 and final-3 wait for Jan 1 and 2 to end (UTC) |
+| Three unseen days, policy frozen | `scripts/generate_final.py` | `test_final_run_does_not_learn`, `test_refuses_training_days...`, `outputs/final/` | final-1 and final-2 done; final-3 waits for Jan 2 to end (UTC) |
 | Output matches the sample exactly | `schemas.Puzzle` | `test_output_has_exactly_the_sample_fields`, `test_all_eight_puzzles_pass...`, `scripts/validate_outputs.py` on all real puzzles | Done |
 | Original checker unmodified | `check_puzzle.py` | Byte-identical to the supplied file | Done |
 | Provider-independent LLM, keys in `.env` | `llm/` | `test_provider_requests`, `test_missing_api_key_is_explained`, live Gemini run | Done |
