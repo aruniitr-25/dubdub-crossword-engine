@@ -84,7 +84,8 @@ any clue that gives the answer away or contains a name or number the article lac
 An LLM reviewer then checks that each clue is supported and specific. A rejected clue is removed and the search runs again.
 
 **Playing.** Each persona is its own operating-system process. It receives a masked grid, the clues, every
-headline, and full articles only for its category. Three guesses are written in per turn, so later guesses see
+headline, and full articles only for its category. Each turn the model is asked three times and the most common
+guess counts, which makes the player a little steadier. Three guesses are written in per turn, so later guesses see
 crossing letters. A wrong or empty guess is a miss and is not retried. Play stops at 3, 4 or 6 misses in a row.
 
 **Learning.** The policy is a Bayesian logistic model of P(persona solves word). Its inputs are whether the persona
